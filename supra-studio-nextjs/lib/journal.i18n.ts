@@ -3610,6 +3610,182 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
       ]
     }
   },
+  "amenager-combles-appartement-dernier-etage-paris": {
+    "en": {
+      "title": "Converting an Attic in Paris: Turning a Top Floor Under the Roof into Living Space",
+      "metaTitle": "Converting an Attic in Paris: Height, Light, Permits",
+      "excerpt": "Ceiling height, skylights, insulation, built-in joinery, permits and co-ownership: how to convert an attic into a bedroom, office or suite in a top-floor Paris apartment.",
+      "category": "Advice & Expertise",
+      "readingTime": "8 min",
+      "intro": "Beneath the roof of a Parisian building often lies one of an apartment's most endearing volumes: sloping roofs, beams, overhead light, sometimes a view over chimneys and zinc rooftops. Poorly converted, an attic remains a cluttered loft or an uncomfortable spare room. Well designed, it becomes a master suite, an office bathed in light or a lofty living room, with a character found nowhere else. Here is how we approach attic conversion in Paris: what these volumes are really worth, how to light, insulate and design them, and which permits to plan for.",
+      "sections": [
+        {
+          "heading": "What an attic is really worth in Paris",
+          "paragraphs": [
+            "The first question is not aesthetic but geometric: how much genuinely usable floor area does the volume offer? Under a sloping roof, everything depends on the available height. For most calculations, one threshold matters: 1.80 m. Below that height, the area is not counted in the habitable surface or the Carrez-law surface; above it, it is. Two attics with the same footprint can therefore show very different surfaces depending on the pitch of the roof.",
+            "This 1.80 m threshold is also used to define floor area in planning law, which determines which permits are needed. And for a home intended for rent, another benchmark applies: a height of 2.20 m and a surface of at least 9 m², or, failing that, a habitable volume of at least 20 m³ to meet decency criteria.",
+            "Before any design idea, we therefore survey the volume precisely: ridge height, eaves height, section of the trusses, position of the beams. This survey often reveals surprises, good or bad: a volume taller than expected, or on the contrary a roof structure too bulky to be used without rethinking it."
+          ]
+        },
+        {
+          "heading": "Light: the first lever",
+          "paragraphs": [
+            "An attic without light never becomes a pleasant room. Conversely, overhead light is one of the great assets of these volumes: for the same area, a roof window brings noticeably more brightness than a façade window.",
+            "Several solutions exist. Roof windows are the most common: their position is thought through as much for light as for the view, and we avoid aligning them mechanically. A larger dormer or sloping window, where permitted, changes the perception of the space by offering a true framing of the city. In some cases, a skylight or light well brings brightness to a central room, such as a bathroom.",
+            "Colours matter a great deal: pale walls, a warm parquet and natural woodwork reflect the light and give depth beneath the slopes. Exposed roof timbers, when they are beautiful, are kept and showcased rather than hidden."
+          ]
+        },
+        {
+          "heading": "Insulating: winter, but above all summer",
+          "paragraphs": [
+            "The attic is the most exposed part of the building: cold in winter, very hot in summer. Roof insulation is therefore decisive, and it should be designed first for summer comfort, which is often neglected.",
+            "An insulating material's performance is not measured only by its ability to retain heat: its density and thickness also determine how long it takes to let the day's heat pass inside. Dense bio-based insulation, such as wood fibre, is valued for this reason. The detail of the installation matters as much as the material: continuity of the insulation, treatment of the junctions with walls and roof windows, controlled airtightness, suitable ventilation.",
+            "To this are added solar protections for the roof windows (external blinds or shutters), which noticeably limit overheating. Our article on the [energy renovation of an older Paris apartment](/en/journal/renovation-energetique-appartement-ancien-paris) details this overall logic, from the envelope to ventilation."
+          ]
+        },
+        {
+          "heading": "Designing under the slopes: built-in joinery as a principle",
+          "paragraphs": [
+            "In an attic, standard furniture quickly shows its limits: it leaves lost corners, unusable heights, dead space under the slope. This is where bespoke fitting makes the most sense.",
+            "The low areas, below roughly 1.20 m, are not wasted surface: they host deep storage, drawers, a dressing room, a bench or a bookcase that follows the slope. The taller zones are kept for circulation, the bed, the desk, the shower. A bed slips under the slope, a headboard becomes a storage niche, a bathroom is drawn to respect the height needed for the shower.",
+            "Every room is thought through with this logic: a master suite with a dressing room under the slopes, an office with built-in bookcase, a mezzanine living room open to the floor below. Materials follow: light wood, plasters, soft colours, to give coherence to an often irregular volume. We developed this approach in our article on [duplex layout in Paris](/en/journal/amenagement-duplex-paris-exploiter-hauteur)."
+          ],
+          "image": {
+            "src": "/assets/images/salle-de-bains-sous-rampant-fenetre-de-toit-amenagement-combles-paris.jpg",
+            "caption": "A bathroom under the slope: the pitch becomes an asset, the light comes from the roof",
+            "afterParagraph": 1
+          }
+        },
+        {
+          "heading": "Structure, stairs and services: the constraints to anticipate",
+          "paragraphs": [
+            "Behind the design lies technical work. Does the attic floor support human activity, or was it designed for a simple loft? Is the roof structure sound, and can it be modified without compromising the structure? A structural diagnosis, often with an engineer, is one of the first steps of the project.",
+            "When the attic sits above the apartment, the link between the two levels is decisive: a poorly placed staircase spoils the lower floor as much as the upper. Its position, shape and materials are considered from the start, taking into account the stairwell opening and the existing structure. Finally, water, electricity, heating and ventilation must be brought up to the attic: the routing of services must be planned before the works even begin."
+          ]
+        },
+        {
+          "heading": "Permits and co-ownership: what to check",
+          "paragraphs": [
+            "This is the point that holds the most surprises. First, planning. Installing a roof window changes the outward appearance of the building: a prior declaration of works is required, whatever the size of the project. If the conversion creates floor area, for example when the floor or roof structure is altered to make the volume usable, a prior declaration is required above 5 m² created. In Paris, filing is done electronically. In a protected area or near a listed monument, the Architecte des Bâtiments de France may impose requirements on the type of window, its size and position. We detail these procedures in our article on the [prior declaration of works in Paris](/en/journal/declaration-prealable-travaux-paris).",
+            "Then, co-ownership. In many buildings, the roof and roof structure are common parts, even when the attic is used by a single apartment. Working on the roof, installing roof windows or taking over a common volume generally requires a vote of the general meeting. The co-ownership regulations, the descriptive division statement and the property title must be checked before investing in a project.",
+            "A few additional points: installing a roof window must respect the distance rules for views onto neighbours; the area created may also affect property tax. Finally, the project must be covered by the appropriate insurance, including that of the building."
+          ]
+        },
+        {
+          "heading": "Our support",
+          "paragraphs": [
+            "At Supra Studio, we begin with a site visit: survey of the volume, reading of the roof structure, study of light and orientation, checking of the co-ownership documents. We then assess what the attic can become, taking into account your use, your budget and the regulatory constraints.",
+            "We design the whole: plans, bespoke fitting, choice of materials, insulation and summer comfort, integration of the staircase. We prepare the permit files and the presentation to the co-ownership, then coordinate the contractors and follow the works through to handover.",
+            "**Do you have an attic to convert in Paris?** [Book an appointment](https://calendly.com/paul-cohen-suprastudio/30min) for an advisory visit, or [contact us](/en/contact) to discuss it. To place this project within an overall budget, our article on the [cost of renovating an apartment in Paris](/en/journal/cout-renovation-appartement-paris-budget-complet) will give you benchmarks.",
+            "*The information in this article is indicative and reflects the rules in force at the date of publication. Each project must be checked according to the layout of the premises, the co-ownership regulations and the planning rules of the City of Paris.*"
+          ]
+        },
+        {
+          "heading": "Frequently asked questions",
+          "paragraphs": [
+            "**From what height can an attic be converted?** The key benchmark is 1.80 m: below it, the area is not counted in the habitable surface or the Carrez surface. For a living room, in practice you need a sufficiently high part to move around comfortably, and for rental, 2.20 m or a volume of at least 20 m³ are the decency benchmarks.",
+            "**Is a permit needed to convert an attic in Paris?** Yes in most cases. Installing a roof window requires a prior declaration. Creating floor area above 5 m² also requires one, and protected areas may impose additional procedures and the opinion of the Architecte des Bâtiments de France.",
+            "**Can roof windows be installed in a co-owned building?** Yes, but the roof is most often a common part: the project generally requires the agreement of the general meeting. The co-ownership regulations must be checked before starting.",
+            "**How can a bedroom under the roof be kept from overheating in summer?** With dense, carefully installed roof insulation, external solar protection on the roof windows, night ventilation and light colours. Summer comfort must be designed from the outset, not after the first hot summers.",
+            "**How long does an attic conversion take?** It depends on the surface, the state of the roof structure and the permits. Allow several months between design, procedures and works. The most uncertain delay is often that of the co-ownership and the processing of the files, to be anticipated well in advance.",
+            "**Do you need an architect to convert an attic?** It is not compulsory for a limited project, but it is very useful: the architect surveys the volume, designs the bespoke fitting, prepares the permit files and coordinates the contractors, making sure the project is at once beautiful, comfortable and compliant."
+          ]
+        }
+      ],
+      "keywords": [
+        "Attic conversion Paris",
+        "Top-floor apartment attic conversion",
+        "Bedroom under the roof Paris"
+      ]
+    },
+    "it": {
+      "title": "Ristrutturare un sottotetto a Parigi: trasformare un ultimo piano sotto il tetto in spazio abitabile",
+      "metaTitle": "Ristrutturare un Sottotetto a Parigi: Altezza, Luce, Autorizzazioni",
+      "excerpt": "Altezza utile, finestre da tetto, isolamento, arredi su misura, autorizzazioni e condominio: come trasformare un sottotetto in camera, studio o suite in un appartamento all'ultimo piano a Parigi.",
+      "category": "Consigli & competenza",
+      "readingTime": "8 min",
+      "intro": "Sotto il tetto di un edificio parigino si nasconde spesso uno dei volumi più affascinanti di un appartamento: falde inclinate, travi, luce zenitale, a volte una vista su camini e tetti di zinco. Mal sistemato, il sottotetto resta una soffitta ingombra o una camera di fortuna scomoda. Ben progettato, diventa una suite padronale, uno studio inondato di luce o un salotto sospeso, con un carattere che non si trova altrove. Ecco come affrontiamo la sistemazione di un sottotetto a Parigi: quanto valgono davvero questi volumi, come illuminarli, isolarli, disegnarli e quali autorizzazioni prevedere.",
+      "sections": [
+        {
+          "heading": "Quanto vale davvero un sottotetto a Parigi",
+          "paragraphs": [
+            "La prima questione non è estetica, è geometrica: quanta superficie realmente utilizzabile offre il volume? Sotto un tetto inclinato tutto dipende dall'altezza disponibile. Per la maggior parte dei calcoli conta una soglia: 1,80 m. Sotto questa altezza la superficie non viene conteggiata nella superficie abitabile né in quella della legge Carrez; sopra, sì. Due sottotetti con la stessa impronta a terra possono dunque mostrare superfici molto diverse a seconda dell'inclinazione delle falde.",
+            "Questa soglia di 1,80 m serve anche a definire la superficie di calpestio in urbanistica, che condiziona le autorizzazioni. E per un alloggio destinato alla locazione si applica un altro riferimento: un'altezza di 2,20 m e una superficie di almeno 9 m², oppure, in mancanza, un volume abitabile di almeno 20 m³ per rispettare i criteri di decenza.",
+            "Prima di qualsiasi idea di sistemazione rileviamo dunque il volume con precisione: altezza al colmo, altezza alla gronda, sezione delle capriate, posizione delle travi. Questo rilievo rivela spesso sorprese, buone o cattive: un volume più alto di quanto si credesse, o al contrario una struttura del tetto troppo ingombrante per essere sfruttata senza ripensarla."
+          ]
+        },
+        {
+          "heading": "La luce: la prima leva",
+          "paragraphs": [
+            "Un sottotetto senza luce non diventa mai una stanza piacevole. All'inverso, la luce zenitale è uno dei grandi pregi di questi volumi: a parità di superficie, una finestra da tetto porta sensibilmente più luminosità di una finestra di facciata.",
+            "Esistono diverse soluzioni. Le finestre da tetto sono le più comuni: la loro posizione si pensa tanto per la luce quanto per la vista, ed evitiamo di allinearle meccanicamente. Un abbaino o una finestra inclinata più grande, quando è consentita, cambia la percezione dello spazio offrendo una vera inquadratura sulla città. In alcuni casi un lucernario o un pozzo di luce porta chiarezza a una stanza centrale, come un bagno.",
+            "I colori contano molto: pareti chiare, un parquet caldo e boiserie naturali riflettono la luce e danno profondità sotto le falde. La struttura lignea a vista, quando è bella, viene conservata e valorizzata anziché nascosta."
+          ]
+        },
+        {
+          "heading": "Isolare: d'inverno, ma soprattutto d'estate",
+          "paragraphs": [
+            "Il sottotetto è la parte più esposta dell'edificio: freddo d'inverno, molto caldo d'estate. L'isolamento della copertura è dunque determinante, e va pensato mirando in primo luogo al comfort estivo, spesso trascurato.",
+            "La prestazione di un isolante non si misura solo con la sua capacità di trattenere il calore: anche la densità e lo spessore determinano il tempo che impiega a lasciar passare il calore del giorno verso l'interno. Gli isolanti biosostenibili densi, come la fibra di legno, sono apprezzati per questo motivo. Il dettaglio della posa conta quanto il materiale: continuità dell'isolamento, trattamento dei raccordi con i muri e le finestre da tetto, tenuta all'aria controllata, ventilazione adeguata.",
+            "A ciò si aggiungono protezioni solari per le finestre da tetto (tende o persiane esterne), che limitano sensibilmente il surriscaldamento. Il nostro articolo sulla [riqualificazione energetica di un appartamento d'epoca a Parigi](/it/journal/renovation-energetique-appartement-ancien-paris) dettaglia questa logica d'insieme, dall'involucro alla ventilazione."
+          ]
+        },
+        {
+          "heading": "Disegnare sotto le falde: l'arredo su misura come principio",
+          "paragraphs": [
+            "In un sottotetto l'arredo standard mostra presto i suoi limiti: lascia angoli perduti, altezze inutilizzabili, spazi morti sotto la falda. È qui che la progettazione su misura acquista tutto il suo senso.",
+            "Le zone basse, sotto circa 1,20 m, non sono superficie sprecata: ospitano armadiature profonde, cassetti, una cabina armadio, una panca o una libreria che segue la falda. Le zone alte sono riservate alla circolazione, al letto, alla scrivania, alla doccia. Un letto si infila sotto la falda, una testiera diventa nicchia contenitiva, un bagno si disegna rispettando l'altezza necessaria alla doccia.",
+            "Ogni stanza si pensa con questa logica: una suite padronale con cabina armadio sotto le falde, uno studio con libreria integrata, un salotto a soppalco aperto sul livello inferiore. I materiali seguono: legno chiaro, intonaci, colori morbidi, per dare coerenza a un volume spesso irregolare. Abbiamo sviluppato questo approccio nel nostro articolo sulla [sistemazione di un duplex a Parigi](/it/journal/amenagement-duplex-paris-exploiter-hauteur)."
+          ],
+          "image": {
+            "src": "/assets/images/salle-de-bains-sous-rampant-fenetre-de-toit-amenagement-combles-paris.jpg",
+            "caption": "Un bagno sotto la falda: l'inclinazione diventa un pregio, la luce arriva dal tetto",
+            "afterParagraph": 1
+          }
+        },
+        {
+          "heading": "Struttura, scala e impianti: i vincoli da anticipare",
+          "paragraphs": [
+            "Dietro il disegno c'è la tecnica. Il solaio del sottotetto sopporta un'attività umana, o è stato concepito per una semplice soffitta? La struttura del tetto è sana, e può essere modificata senza comprometterne la stabilità? Una diagnosi della struttura, spesso con un ingegnere, è uno dei primi passi del progetto.",
+            "Quando il sottotetto si trova sopra l'appartamento, il collegamento fra i due livelli è decisivo: una scala mal posizionata rovina il livello inferiore quanto quello superiore. La sua posizione, la forma e i materiali si pensano fin dall'inizio, tenendo conto delle aperture nel solaio e della struttura esistente. Infine acqua, elettricità, riscaldamento e ventilazione devono salire fino al sottotetto: il tracciato degli impianti va previsto prima ancora dell'inizio del cantiere."
+          ]
+        },
+        {
+          "heading": "Autorizzazioni e condominio: cosa verificare",
+          "paragraphs": [
+            "È il punto che riserva più sorprese. Innanzitutto l'urbanistica. Installare una finestra da tetto modifica l'aspetto esterno dell'edificio: è necessaria una dichiarazione preventiva dei lavori, qualunque sia la superficie del progetto. Se la sistemazione crea superficie di calpestio, ad esempio quando il solaio o la struttura del tetto vengono modificati per rendere utilizzabile il volume, è richiesta una dichiarazione preventiva oltre i 5 m² creati. A Parigi la presentazione avviene per via telematica. In un'area tutelata o nei pressi di un monumento storico, l'Architecte des Bâtiments de France può imporre prescrizioni sul tipo di finestra, sulla sua dimensione e posizione. Dettagliamo queste pratiche nel nostro articolo sulla [dichiarazione preventiva dei lavori a Parigi](/it/journal/declaration-prealable-travaux-paris).",
+            "Poi il condominio. In molti edifici il tetto e la sua struttura sono parti comuni, anche quando il sottotetto è ad uso di un solo appartamento. Intervenire sulla copertura, installare finestre da tetto o appropriarsi di un volume comune richiede in genere un voto dell'assemblea. Occorre verificare il regolamento di condominio, la tabella descrittiva di divisione e il titolo di proprietà prima di investire in un progetto.",
+            "Alcuni punti complementari: la posa di una finestra da tetto deve rispettare le norme sulle distanze delle vedute rispetto ai vicini; la superficie creata può inoltre incidere sulle imposte sull'immobile. Infine il progetto deve essere coperto da assicurazioni adeguate, compresa quella dell'edificio."
+          ]
+        },
+        {
+          "heading": "Il nostro accompagnamento",
+          "paragraphs": [
+            "In Supra Studio cominciamo con un sopralluogo: rilievo del volume, lettura della struttura del tetto, studio della luce e dell'orientamento, verifica dei documenti del condominio. Valutiamo poi ciò che il sottotetto può diventare, tenendo conto del vostro uso, del vostro budget e dei vincoli normativi.",
+            "Progettiamo l'insieme: piante, arredo su misura, scelta dei materiali, trattamento dell'isolamento e del comfort estivo, integrazione della scala. Prepariamo i dossier di autorizzazione e la presentazione al condominio, poi coordiniamo le imprese e seguiamo il cantiere fino alla consegna.",
+            "**Avete un sottotetto da sistemare a Parigi?** [Prenotate un appuntamento](https://calendly.com/paul-cohen-suprastudio/30min) per un sopralluogo di consulenza, oppure [contattateci](/it/contact) per parlarne. Per inserire questo progetto in un budget complessivo, il nostro articolo sul [costo di una ristrutturazione di un appartamento a Parigi](/it/journal/cout-renovation-appartement-paris-budget-complet) vi darà dei punti di riferimento.",
+            "*Le informazioni di questo articolo sono indicative e riflettono le regole in vigore alla data di pubblicazione. Ogni progetto va verificato in base alla configurazione dei luoghi, al regolamento di condominio e alle norme urbanistiche della Città di Parigi.*"
+          ]
+        },
+        {
+          "heading": "Domande frequenti",
+          "paragraphs": [
+            "**Da quale altezza un sottotetto è sistemabile?** Il riferimento chiave è 1,80 m: sotto questa soglia la superficie non è conteggiata nella superficie abitabile né in quella Carrez. Per una stanza di vita serve in pratica una parte sufficientemente alta per muoversi con comodità e, per la locazione, 2,20 m o un volume di almeno 20 m³ sono i riferimenti di decenza.",
+            "**Serve un'autorizzazione per sistemare un sottotetto a Parigi?** Sì nella maggior parte dei casi. La posa di una finestra da tetto richiede una dichiarazione preventiva. Anche la creazione di superficie di calpestio oltre i 5 m² ne richiede una, e le aree tutelate possono imporre pratiche aggiuntive e il parere dell'Architecte des Bâtiments de France.",
+            "**Si possono installare finestre da tetto in un edificio in condominio?** Sì, ma il tetto è quasi sempre una parte comune: il progetto presuppone in genere l'accordo dell'assemblea. Occorre verificare il regolamento di condominio prima di cominciare.",
+            "**Come evitare che una camera sotto il tetto sia troppo calda d'estate?** Con un isolamento della copertura denso e curato, protezioni solari esterne sulle finestre da tetto, ventilazione notturna e colori chiari. Il comfort estivo va pensato fin dalla progettazione, non dopo le prime estati calde.",
+            "**Quanto dura la sistemazione di un sottotetto?** Dipende dalla superficie, dallo stato della struttura del tetto e dalle autorizzazioni. Occorre prevedere diversi mesi fra studio, pratiche e cantiere. Il tempo più incerto è spesso quello del condominio e dell'istruttoria dei dossier, da anticipare con largo margine.",
+            "**Bisogna rivolgersi a un architetto per sistemare un sottotetto?** Non è obbligatorio per un progetto limitato, ma è molto utile: l'architetto rileva il volume, progetta l'arredo su misura, prepara i dossier di autorizzazione e coordina le imprese, vigilando perché il progetto sia al tempo stesso bello, confortevole e conforme."
+          ]
+        }
+      ],
+      "keywords": [
+        "Sistemazione sottotetto Parigi",
+        "Sottotetto appartamento ultimo piano",
+        "Camera sotto il tetto Parigi"
+      ]
+    }
+  },
 };
 
 export function localizeArticle(article: JournalArticle, lang: Lang): JournalArticle {

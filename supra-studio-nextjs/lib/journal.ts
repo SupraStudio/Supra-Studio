@@ -1915,6 +1915,100 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "maison-kleber"
     ]
   },
+  {
+    "slug": "amenager-combles-appartement-dernier-etage-paris",
+    "title": "Aménager des combles à Paris : transformer un dernier étage sous les toits en espace de vie",
+    "metaTitle": "Aménager des Combles à Paris : Hauteur, Lumière, Autorisations",
+    "excerpt": "Hauteur sous rampant, fenêtres de toit, isolation, sur-mesure, autorisations et copropriété : comment transformer des combles en chambre, bureau ou suite dans un appartement parisien.",
+    "date": "2026-11-30",
+    "category": "Conseils & expertise",
+    "cover": "/assets/images/chambre-mansardee-poutres-fenetre-de-toit-amenagement-combles-paris.jpg",
+    "readingTime": "8 min",
+    "intro": "Sous la charpente d'un immeuble parisien se cache souvent l'un des volumes les plus attachants d'un appartement : des pentes de toit, des poutres, une lumière zénithale, parfois une vue sur les cheminées et les toits de zinc. Mal aménagés, les combles restent un grenier encombré ou une chambre d'appoint inconfortable. Bien pensés, ils deviennent une suite parentale, un bureau baigné de lumière ou un salon haut perché, avec un caractère que l'on ne trouve nulle part ailleurs. Voici comment nous abordons l'aménagement de combles à Paris : ce que valent vraiment ces volumes, comment les éclairer, les isoler, les dessiner, et quelles autorisations prévoir.",
+    "sections": [
+      {
+        "heading": "Ce que valent vraiment des combles à Paris",
+        "paragraphs": [
+          "La première question n'est pas esthétique, elle est géométrique : combien de surface réellement utilisable offre le volume ? Sous un toit en pente, tout dépend de la hauteur disponible. Pour la plupart des calculs, un seuil compte : 1,80 m. Sous cette hauteur, la surface n'est pas comptée dans la surface habitable ni dans la surface loi Carrez ; au-dessus, elle l'est. Deux combles de même emprise au sol peuvent donc afficher des surfaces très différentes selon l'inclinaison des pentes.",
+          "Ce seuil de 1,80 m sert aussi à définir la surface de plancher en urbanisme, qui conditionne les autorisations. Et pour un logement destiné à la location, un autre repère s'applique : la hauteur de 2,20 m et une surface d'au moins 9 m², ou, à défaut, un volume habitable d'au moins 20 m³ pour rester dans les critères de décence.",
+          "Avant toute idée d'aménagement, nous relevons donc le volume précisément : hauteur au faîtage, hauteur à l'égout, section des fermes, emplacement des poutres. Ce relevé révèle souvent des surprises, bonnes ou mauvaises : un volume plus haut qu'on le croyait, ou au contraire une charpente trop encombrante pour être exploitée sans la repenser."
+        ]
+      },
+      {
+        "heading": "La lumière : le premier levier",
+        "paragraphs": [
+          "Des combles sans lumière ne deviennent jamais une pièce agréable. À l'inverse, la lumière zénithale est l'un des grands atouts de ces volumes : à surface égale, une fenêtre de toit apporte nettement plus de clarté qu'une fenêtre de façade.",
+          "Plusieurs solutions existent. Les fenêtres de toit sont les plus courantes : leur position se pense autant pour la lumière que pour la vue, et l'on évite de les aligner mécaniquement. Une lucarne ou une fenêtre rampante plus grande, quand elle est autorisée, change la perception de l'espace, en offrant un véritable cadrage sur la ville. Dans certains cas, une verrière ou un puits de lumière apporte de la clarté à une pièce centrale, comme une salle de bains.",
+          "Les teintes comptent beaucoup : des murs clairs, un parquet chaleureux et des boiseries naturelles réfléchissent la lumière et donnent de la profondeur sous les pentes. La charpente apparente, quand elle est belle, est conservée et mise en valeur plutôt que masquée."
+        ]
+      },
+      {
+        "heading": "Isoler : l'hiver, mais surtout l'été",
+        "paragraphs": [
+          "Les combles sont l'endroit le plus exposé de l'immeuble : froids en hiver, très chauds en été. L'isolation de la toiture est donc déterminante, et elle se pense en visant d'abord le confort d'été, souvent négligé.",
+          "La performance d'un isolant ne se mesure pas seulement à sa capacité à retenir la chaleur : sa densité et son épaisseur déterminent aussi le temps qu'il met à laisser passer la chaleur du jour vers l'intérieur. Les isolants biosourcés denses, comme la fibre de bois, sont appréciés pour cette raison. Le détail de la mise en œuvre compte autant que le matériau : continuité de l'isolation, traitement des jonctions avec les murs et les fenêtres de toit, étanchéité à l'air maîtrisée, ventilation adaptée.",
+          "À cela s'ajoutent des protections solaires pour les fenêtres de toit (stores extérieurs ou volets), qui limitent nettement la surchauffe. Notre article sur [la rénovation énergétique d'un appartement ancien à Paris](/journal/renovation-energetique-appartement-ancien-paris) détaille cette logique d'ensemble, de l'enveloppe à la ventilation."
+        ]
+      },
+      {
+        "heading": "Dessiner sous les pentes : le sur-mesure comme principe",
+        "paragraphs": [
+          "Dans des combles, le mobilier standard montre vite ses limites : il laisse des angles perdus, des hauteurs inexploitables, des espaces morts sous la pente. C'est là que l'agencement sur mesure prend tout son sens.",
+          "Les parties basses, sous 1,20 m environ, ne sont pas de la surface perdue : elles accueillent des rangements profonds, des tiroirs, un dressing, une banquette ou une bibliothèque qui épouse la pente. Les zones hautes sont réservées à la circulation, au lit, au bureau, à la douche. Un lit se glisse sous le rampant, une tête de lit devient niche de rangement, une salle de bains se dessine en respectant la hauteur nécessaire à la douche.",
+          "Chaque pièce se pense avec cette logique : une suite parentale avec dressing sous les pentes, un bureau avec bibliothèque intégrée, un salon-mezzanine ouvert sur le niveau inférieur. Les matériaux suivent : bois clair, enduits, couleurs douces, pour donner de la cohérence à un volume souvent irrégulier. Nous avons développé cette approche dans notre article sur [l'aménagement d'un duplex à Paris](/journal/amenagement-duplex-paris-exploiter-hauteur)."
+        ],
+        "image": {
+          "src": "/assets/images/salle-de-bains-sous-rampant-fenetre-de-toit-amenagement-combles-paris.jpg",
+          "caption": "Une salle de bains sous rampant : la pente devient un atout, la lumière vient du toit",
+          "afterParagraph": 1
+        }
+      },
+      {
+        "heading": "Structure, escalier et réseaux : les contraintes à anticiper",
+        "paragraphs": [
+          "Derrière le dessin, il y a de la technique. Le plancher des combles supporte-t-il une activité humaine, ou a-t-il été conçu pour un simple grenier ? La charpente est-elle saine, et peut-elle être modifiée sans compromettre la structure ? Un diagnostic de la structure, souvent avec un ingénieur, est l'une des premières étapes du projet.",
+          "Quand les combles se situent au-dessus de l'appartement, la liaison entre les deux niveaux est décisive : un escalier mal placé gâche le niveau inférieur comme le niveau supérieur. Sa position, sa forme et ses matériaux se pensent dès le départ, en tenant compte des contraintes de trémie et de la structure existante. Enfin, l'eau, l'électricité, le chauffage et la ventilation doivent monter jusqu'aux combles : le tracé des réseaux est à prévoir avant même le début du chantier."
+        ]
+      },
+      {
+        "heading": "Autorisations et copropriété : ce qu'il faut vérifier",
+        "paragraphs": [
+          "C'est le point qui réserve le plus de surprises. D'abord, l'urbanisme. Poser une fenêtre de toit modifie l'aspect extérieur de l'immeuble : une déclaration préalable est nécessaire, quelle que soit la surface du projet. Si l'aménagement crée de la surface de plancher, par exemple lorsque le plancher ou la charpente sont modifiés pour rendre le volume utilisable, une déclaration préalable est requise au-delà de 5 m² créés. À Paris, le dépôt se fait par voie dématérialisée. Dans un secteur protégé ou aux abords d'un monument historique, l'architecte des Bâtiments de France peut imposer des prescriptions sur le type de fenêtre, sa taille et sa position. Nous détaillons ces démarches dans notre article sur [la déclaration préalable de travaux à Paris](/journal/declaration-prealable-travaux-paris).",
+          "Ensuite, la copropriété. Dans bien des immeubles, la toiture et la charpente sont des parties communes, même lorsque les combles sont à l'usage d'un seul appartement. Toucher à la toiture, poser des fenêtres de toit ou s'approprier un volume commun suppose généralement un vote de l'assemblée générale. Il faut vérifier le règlement de copropriété, l'état descriptif de division et le titre de propriété avant d'investir dans un projet.",
+          "Quelques points complémentaires : la pose d'une fenêtre de toit doit respecter les règles de distance de vue vis-à-vis des voisins ; la surface créée peut aussi avoir une incidence sur la taxe foncière. Le projet doit enfin être couvert par les assurances adéquates, y compris celle de l'immeuble."
+        ]
+      },
+      {
+        "heading": "Notre accompagnement",
+        "paragraphs": [
+          "Chez Supra Studio, nous commençons par une visite sur place : relevé du volume, lecture de la charpente, étude de la lumière et de l'orientation, vérification des documents de copropriété. Nous évaluons ensuite ce que les combles peuvent devenir, en tenant compte de votre usage, de votre budget et des contraintes réglementaires.",
+          "Nous concevons l'ensemble : plans, agencement sur mesure, choix des matériaux, traitement de l'isolation et du confort d'été, intégration de l'escalier. Nous préparons les dossiers d'autorisation et la présentation à la copropriété, puis nous coordonnons les entreprises et suivons le chantier jusqu'à la réception.",
+          "**Vous avez des combles à aménager à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter. Pour situer ce projet dans un budget global, notre article sur [le coût d'une rénovation d'appartement à Paris](/journal/cout-renovation-appartement-paris-budget-complet) vous donnera des repères.",
+          "*Les informations de cet article sont indicatives et reflètent les règles en vigueur à la date de publication. Chaque projet doit être vérifié selon la configuration des lieux, le règlement de copropriété et les règles d'urbanisme de la Ville de Paris.*"
+        ]
+      },
+      {
+        "heading": "Questions fréquentes",
+        "paragraphs": [
+          "**À partir de quelle hauteur des combles sont-ils aménageables ?** Le repère clé est 1,80 m : en dessous, la surface n'est pas comptée dans la surface habitable ni loi Carrez. Pour une pièce de vie, il faut en pratique une partie suffisamment haute pour circuler confortablement, et pour la location, 2,20 m ou un volume d'au moins 20 m³ sont les repères de décence.",
+          "**Faut-il une autorisation pour aménager des combles à Paris ?** Oui dans la plupart des cas. La pose d'une fenêtre de toit nécessite une déclaration préalable. La création de surface de plancher au-delà de 5 m² en nécessite une également, et les secteurs protégés peuvent imposer des démarches supplémentaires et l'avis de l'architecte des Bâtiments de France.",
+          "**Peut-on poser des fenêtres de toit dans un immeuble en copropriété ?** Oui, mais la toiture est le plus souvent une partie commune : le projet suppose généralement l'accord de l'assemblée générale. Il faut vérifier le règlement de copropriété avant de commencer.",
+          "**Comment éviter qu'une chambre sous les toits soit trop chaude l'été ?** Par une isolation de toiture dense et soignée, des protections solaires extérieures sur les fenêtres de toit, une ventilation nocturne et le choix de teintes claires. Le confort d'été doit être pensé dès la conception, pas après les premiers étés chauds.",
+          "**Combien de temps dure l'aménagement de combles ?** Cela dépend de la surface, de l'état de la charpente et des autorisations. Il faut compter plusieurs mois entre l'étude, les démarches et le chantier. Le délai le plus incertain est souvent celui de la copropriété et de l'instruction des dossiers, à anticiper très en amont.",
+          "**Faut-il passer par un architecte pour aménager des combles ?** Ce n'est pas obligatoire pour un projet limité, mais c'est très utile : l'architecte relève le volume, conçoit l'agencement sur mesure, prépare les dossiers d'autorisation et coordonne les entreprises, en veillant à ce que le projet soit à la fois beau, confortable et conforme."
+        ]
+      }
+    ],
+    "keywords": [
+      "Aménagement combles Paris",
+      "Aménager combles appartement dernier étage",
+      "Chambre sous les toits Paris"
+    ],
+    "relatedProjects": [
+      "casa-duy",
+      "maison-kleber"
+    ]
+  },
 ];
 
 export function getArticleBySlug(slug: string) {
