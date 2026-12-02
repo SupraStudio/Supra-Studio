@@ -93,6 +93,8 @@ export default function LeadForm() {
       telephone,
       email,
       code_postal,
+      // La question « propriétaire » n'est plus posée (déc. 2026) : le champ part toujours,
+      // avec une valeur vide, pour conserver les colonnes de la Google Sheet et du Cockpit.
       proprietaire: answers.proprietaire || "",
       type_bien: answers.type_bien || "",
       projet: answers.projet || "",
@@ -156,6 +158,10 @@ export default function LeadForm() {
           <p className="lp-question" tabIndex={-1} ref={headingRef}>
             {current.question}
           </p>
+          {/* Ligne de réassurance, uniquement sur la première question */}
+          {step === 0 && (
+            <p className="lp-reassure">3 questions · 1 minute · Gratuit et sans engagement</p>
+          )}
           <div
             className={`lp-options${current.options.length <= 2 ? " lp-options-two" : ""}`}
             role="group"

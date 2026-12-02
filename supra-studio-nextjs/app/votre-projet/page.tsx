@@ -144,7 +144,7 @@ export default function VotreProjetPage() {
               <p className="lp-label">Votre projet</p>
               <h2>Parlons de votre projet</h2>
               <p>
-                Quatre questions, puis vos coordonnées. Visite sur place offerte, rappel{" "}
+                Trois questions, puis vos coordonnées. Visite sur place offerte, rappel{" "}
                 {CALLBACK_PROMISE}.
               </p>
               <p className="lp-form-band-call">

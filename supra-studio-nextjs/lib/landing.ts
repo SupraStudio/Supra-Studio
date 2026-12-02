@@ -23,8 +23,12 @@ export const LANDING_PATH = "/votre-projet";
 export const THANKS_PATH = "/votre-projet/merci";
 
 // --- Étapes du formulaire ---
-// La question du budget a été retirée (nov. 2026) : elle freinait les demandes ; le budget
-// est abordé lors du rappel téléphonique. Pour la remettre, recréer une étape field: "budget".
+// Déc. 2026 : le formulaire passe de 4 à 3 questions. La question « Êtes-vous propriétaire ? »
+// était un frein à l'entrée du formulaire : elle est retirée et la première question porte
+// désormais sur le projet. Le champ « proprietaire » reste envoyé à Apps Script avec une valeur
+// vide (voir LeadForm.tsx) pour ne pas décaler les colonnes de la Google Sheet ni du Cockpit.
+// La question du budget avait été retirée en nov. 2026 (elle freinait les demandes) : elle est
+// abordée lors du rappel téléphonique. Pour la remettre, recréer une étape field: "budget".
 export type Step = {
   field: "proprietaire" | "type_bien" | "projet" | "budget" | "delai";
   question: string;
@@ -33,13 +37,20 @@ export type Step = {
 
 export const FORM_STEPS: Step[] = [
   {
-    field: "proprietaire",
-    question: "Êtes-vous propriétaire ?",
-    options: ["Oui", "Non"],
+    field: "projet",
+    question: "Quel est votre projet ?",
+    options: [
+      "Rénovation complète",
+      "Réaménagement d'une ou plusieurs pièces",
+      "Rénovation partielle",
+      "Décoration et mobilier sur mesure",
+      "Extension ou aménagement extérieur",
+      "Autre",
+    ],
   },
   {
     field: "type_bien",
-    question: "Quel type de bien ?",
+    question: "Pour quel type de bien ?",
     options: [
       "Appartement",
       "Duplex",
@@ -47,18 +58,6 @@ export const FORM_STEPS: Step[] = [
       "Villa / maison",
       "Local commercial",
       "Cabinet médical ou paramédical",
-    ],
-  },
-  {
-    field: "projet",
-    question: "Quel est votre projet ?",
-    options: [
-      "Rénovation complète",
-      "Rénovation partielle",
-      "Réaménagement des espaces",
-      "Extension",
-      "Aménagement extérieur",
-      "Autre",
     ],
   },
   {
