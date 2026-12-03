@@ -24,10 +24,10 @@ const PROJECTS = [
     place: "Bordeaux",
     text: "Un ancien garage transformé en maison familiale, organisée autour d'un grand escalier qui distribue la lumière.",
     facts: ["120 m²", "Transformation complète", "Mobilier sur mesure"],
-    ratio: "2000 / 1116",
+    ratio: "16 / 9",
     images: [
       { src: "/assets/images/maison-kleber-bordeaux-facade-jour.jpg", alt: "Façade sur rue de la Maison Kléber" },
-      { src: "/assets/images/maison-kleber-bordeaux-salon-cuisine-ouverte.jpg", alt: "Séjour et cuisine ouverte" },
+      { src: "/assets/images/maison-kleber-bordeaux-chambre-bureau.jpg", alt: "Chambre avec bureau ouverte sur la lumière" },
     ],
   },
   {
@@ -35,7 +35,7 @@ const PROJECTS = [
     place: "Paris, Rive Gauche",
     text: "Réhabilitation d'une brasserie des années 1970 : plafonds sculptés, miroirs fumés et carreaux d'origine préservés.",
     facts: ["205 m²", "Réhabilitation", "Patrimoine préservé"],
-    ratio: "2000 / 869",
+    ratio: "16 / 9",
     images: [
       { src: "/assets/images/brasserie-paris-bar-comptoir.jpg", alt: "Bar et comptoir de la brasserie" },
       { src: "/assets/images/brasserie-paris-salle-restaurant-renovee.jpg", alt: "Salle de restaurant rénovée" },
@@ -46,7 +46,7 @@ const PROJECTS = [
     place: "Rome",
     text: "Rénovation complète d'un appartement : espaces de vie décloisonnés, bibliothèque sur mesure, bois et tons crème.",
     facts: ["81 m²", "Rénovation complète", "Bibliothèque sur mesure"],
-    ratio: "1376 / 768",
+    ratio: "16 / 9",
     images: [
       { src: "/assets/images/casa-duy-rome-renovation-appartement-salon.jpg", alt: "Séjour de Casa Duy" },
       { src: "/assets/images/casa-duy-rome-bibliotheque-sur-mesure.jpg", alt: "Bibliothèque sur mesure" },
