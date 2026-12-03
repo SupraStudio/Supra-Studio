@@ -1087,3 +1087,39 @@
   .lp-section { padding: clamp(60px, 6.5vw, 104px) 0; }
   .lp-duo-inner, .lp-offer-inner, .lp-faq-inner, .lp-form-band-inner { gap: clamp(40px, 5vw, 80px) !important; }
 }
+
+/* Mobile : description des projets dans une carte blanche, comme le formulaire,
+   qui chevauche légèrement le bas de l'image */
+@media (max-width: 860px) {
+  .lp-slider { background: transparent; color: var(--charbon); overflow: visible; }
+  .lp-slider-content {
+    position: relative;
+    z-index: 3;
+    margin: -36px var(--lp-pad) 0;
+    padding: 24px 22px 6px;
+    background: var(--blanc);
+    border: 1px solid var(--bleu-line);
+    border-radius: var(--radius);
+  }
+  .lp-slider-content:not(:has(+ .lp-slider-controls)),
+  .lp-slider-controls { box-shadow: 0 40px 80px -52px rgba(0, 61, 255, .38); }
+  .lp-slider-eyebrow { color: var(--bleu); opacity: 1; }
+  .lp-slider-eyebrow::before { background: var(--bleu); }
+  .lp .lp-slider h3 { color: var(--bleu); }
+  .lp-slider-text { color: var(--charbon); }
+  .lp-slider-facts li { border-color: var(--bleu-line); color: var(--bleu); }
+  .lp-slider-controls {
+    position: relative;
+    z-index: 3;
+    margin: -1px var(--lp-pad) 0;
+    padding: 4px 22px 22px;
+    background: var(--blanc);
+    border: 1px solid var(--bleu-line);
+    border-top: 0;
+    border-radius: 0 0 var(--radius) var(--radius);
+    color: var(--bleu);
+  }
+  .lp-slider-content:has(+ .lp-slider-controls) { border-bottom: 0; border-radius: var(--radius) var(--radius) 0 0; }
+  .lp-slider-controls button { border-color: var(--bleu-line); color: var(--bleu); }
+  .lp-slider-controls button:hover { background: var(--bleu); color: var(--ivoire); }
+}
