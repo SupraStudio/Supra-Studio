@@ -24,14 +24,10 @@ const PROJECTS = [
     place: "Bordeaux",
     text: "Un ancien garage transformé en maison familiale, organisée autour d'un grand escalier qui distribue la lumière.",
     facts: ["120 m²", "Transformation complète", "Mobilier sur mesure"],
+    ratio: "2000 / 1116",
     images: [
       { src: "/assets/images/maison-kleber-bordeaux-facade-jour.jpg", alt: "Façade sur rue de la Maison Kléber" },
       { src: "/assets/images/maison-kleber-bordeaux-salon-cuisine-ouverte.jpg", alt: "Séjour et cuisine ouverte" },
-      { src: "/assets/images/maison-kleber-bordeaux-cuisine-bois.jpg", alt: "Cuisine en bois" },
-      { src: "/assets/images/maison-kleber-bordeaux-chambre-claustra.jpg", alt: "Chambre ouverte par un claustra en bois" },
-      { src: "/assets/images/maison-kleber-bordeaux-chambre-toiture.jpg", alt: "Chambre sous la toiture, éclairée par une fenêtre de toit" },
-      { src: "/assets/images/maison-kleber-bordeaux-salle-de-bain-double-vasque.jpg", alt: "Salle de bain avec double vasque" },
-      { src: "/assets/images/maison-kleber-bordeaux-facade-nuit.jpg", alt: "Façade de la Maison Kléber à la tombée de la nuit" },
     ],
   },
   {
@@ -39,10 +35,10 @@ const PROJECTS = [
     place: "Paris, Rive Gauche",
     text: "Réhabilitation d'une brasserie des années 1970 : plafonds sculptés, miroirs fumés et carreaux d'origine préservés.",
     facts: ["205 m²", "Réhabilitation", "Patrimoine préservé"],
+    ratio: "2000 / 869",
     images: [
       { src: "/assets/images/brasserie-paris-bar-comptoir.jpg", alt: "Bar et comptoir de la brasserie" },
       { src: "/assets/images/brasserie-paris-salle-restaurant-renovee.jpg", alt: "Salle de restaurant rénovée" },
-      { src: "/assets/images/brasserie-paris-comptoir-detail.jpg", alt: "Détail du comptoir et des matériaux" },
     ],
   },
   {
@@ -50,6 +46,7 @@ const PROJECTS = [
     place: "Rome",
     text: "Rénovation complète d'un appartement : espaces de vie décloisonnés, bibliothèque sur mesure, bois et tons crème.",
     facts: ["81 m²", "Rénovation complète", "Bibliothèque sur mesure"],
+    ratio: "1376 / 768",
     images: [
       { src: "/assets/images/casa-duy-rome-renovation-appartement-salon.jpg", alt: "Séjour de Casa Duy" },
       { src: "/assets/images/casa-duy-rome-bibliotheque-sur-mesure.jpg", alt: "Bibliothèque sur mesure" },
@@ -234,7 +231,7 @@ export default function VotreProjetPage() {
               Perspectives de conception de projets actuellement à l&apos;étude.
             </p>
           </div>
-          <div className="lp-sliders">
+          <div className="lp-wrap lp-sliders">
             {PROJECTS.map((p, i) => (
               <Gallery
                 key={p.name}
@@ -244,6 +241,7 @@ export default function VotreProjetPage() {
                 text={p.text}
                 facts={p.facts}
                 images={p.images}
+                ratio={p.ratio}
               />
             ))}
           </div>

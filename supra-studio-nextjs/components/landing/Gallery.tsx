@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 
 type Img = { src: string; alt: string };
 
-// Diaporama plein écran d'un projet : les perspectives défilent seules (fondu),
+// Diaporama d'un projet : les perspectives, affichées en entier (jamais recadrées), défilent seules (fondu),
 // avec flèches, points et balayage au doigt. Le texte du projet est posé sur l'image,
 // comme dans le hero. Le défilement automatique s'arrête au survol, quand l'onglet est
 // caché, et n'existe pas si le visiteur a demandé de réduire les animations.
@@ -15,6 +15,7 @@ export default function Gallery({
   text,
   facts,
   images,
+  ratio,
 }: {
   index: number;
   name: string;
@@ -22,6 +23,7 @@ export default function Gallery({
   text: string;
   facts: string[];
   images: Img[];
+  ratio: string;
 }) {
   const [current, setCurrent] = useState(0);
   const [paused, setPaused] = useState(false);
@@ -58,6 +60,7 @@ export default function Gallery({
     <article
       ref={rootRef}
       className="lp-slider"
+      style={{ ["--ratio" as string]: ratio } as React.CSSProperties}
       aria-roledescription="carrousel"
       aria-label={`${name}, ${place}`}
       onMouseEnter={() => setPaused(true)}
@@ -76,7 +79,7 @@ export default function Gallery({
         if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1);
       }}
     >
-      <div className="lp-slider-media">
+      <div className="lp-slider-media" style={{ aspectRatio: ratio }}>
         {images.map((im, i) => (
           <img
             key={im.src}
@@ -87,6 +90,13 @@ export default function Gallery({
             aria-hidden={i !== current}
           />
         ))}
+        {n > 1 && (
+          <div className="lp-slider-dots" aria-hidden="true">
+            {images.map((im, i) => (
+              <span key={im.src} className={i === current ? "is-active" : undefined} />
+            ))}
+          </div>
+        )}
       </div>
 
       <div className="lp-slider-content">
@@ -113,13 +123,6 @@ export default function Gallery({
           <button type="button" onClick={() => go(1)} aria-label="Vue suivante">
             →
           </button>
-        </div>
-      )}
-      {n > 1 && (
-        <div className="lp-slider-dots" aria-hidden="true">
-          {images.map((im, i) => (
-            <span key={im.src} className={i === current ? "is-active" : undefined} />
-          ))}
         </div>
       )}
     </article>
