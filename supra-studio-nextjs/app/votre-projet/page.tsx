@@ -122,6 +122,9 @@ export default function VotreProjetPage() {
                   Rénovation complète d&apos;appartements, de maisons et de locaux professionnels,
                   de la conception au suivi de chantier.
                 </p>
+                <p className="lp-threshold">
+                  Nous accompagnons les projets à partir de 30&nbsp;000&nbsp;€ de travaux.
+                </p>
                 <ul className="lp-proofs">
                   <li>
                     <strong>5,0 ★</strong> sur Google
