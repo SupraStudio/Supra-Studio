@@ -4,6 +4,7 @@ import LeadForm from "@/components/landing/LeadForm";
 import PhoneLink from "@/components/landing/PhoneLink";
 import StickyBar from "@/components/landing/StickyBar";
 import LandingTracker from "@/components/landing/LandingTracker";
+import Gallery from "@/components/landing/Gallery";
 import { CALLBACK_PROMISE } from "@/lib/landing";
 
 // Landing page Google Ads : hors référencement naturel, hors sitemap, sans menu.
@@ -15,27 +16,44 @@ export const metadata: Metadata = {
   alternates: { canonical: null },
 };
 
+// Projets : plusieurs vues par projet (défilement horizontal), avec une fiche courte.
+// Brasserie : uniquement des vues intérieures (le nom et l'adresse du lieu sont confidentiels).
 const PROJECTS = [
   {
-    img: "/assets/images/maison-kleber-bordeaux-facade-jour.jpg",
-    alt: "Perspective de la façade sur rue de la Maison Kléber, à Bordeaux",
     name: "Maison Kléber",
     place: "Bordeaux",
-    text: "Un ancien garage transformé en maison familiale de 120 m².",
+    text: "Un ancien garage transformé en maison familiale, organisée autour d'un grand escalier qui distribue la lumière.",
+    facts: ["120 m²", "Transformation complète", "Mobilier sur mesure"],
+    images: [
+      { src: "/assets/images/maison-kleber-bordeaux-facade-jour.jpg", alt: "Façade sur rue de la Maison Kléber" },
+      { src: "/assets/images/maison-kleber-bordeaux-chambre-claustra.jpg", alt: "Chambre ouverte par un claustra en bois" },
+      { src: "/assets/images/maison-kleber-bordeaux-cuisine-bois.jpg", alt: "Cuisine en bois ouverte sur le séjour" },
+      { src: "/assets/images/maison-kleber-bordeaux-salle-de-bain-double-vasque.jpg", alt: "Salle de bain avec double vasque" },
+      { src: "/assets/images/maison-kleber-bordeaux-plan-r1-r2.jpg", alt: "Plans des étages de la Maison Kléber" },
+    ],
   },
   {
-    img: "/assets/images/brasserie-paris-bar-comptoir.jpg",
-    alt: "Perspective du bar et du comptoir d'une brasserie des années 1970",
     name: "Brasserie",
     place: "Paris, Rive Gauche",
-    text: "Réhabilitation d'une brasserie des années 1970 de 205 m².",
+    text: "Réhabilitation d'une brasserie des années 1970 : plafonds sculptés, miroirs fumés et carreaux d'origine préservés.",
+    facts: ["205 m²", "Réhabilitation", "Patrimoine préservé"],
+    images: [
+      { src: "/assets/images/brasserie-paris-bar-comptoir.jpg", alt: "Bar et comptoir de la brasserie" },
+      { src: "/assets/images/brasserie-paris-salle-restaurant-renovee.jpg", alt: "Salle de restaurant rénovée" },
+      { src: "/assets/images/brasserie-paris-comptoir-detail.jpg", alt: "Détail du comptoir et des matériaux" },
+      { src: "/assets/images/brasserie-paris-plan-rdc.jpg", alt: "Plan du rez-de-chaussée de la brasserie" },
+    ],
   },
   {
-    img: "/assets/images/casa-duy-rome-renovation-appartement-salon.jpg",
-    alt: "Perspective du séjour de Casa Duy, ouvert autour d'une bibliothèque sur mesure",
     name: "Casa Duy",
     place: "Rome",
-    text: "Rénovation complète d'un appartement de 81 m², avec bibliothèque sur mesure.",
+    text: "Rénovation complète d'un appartement : espaces de vie décloisonnés, bibliothèque sur mesure, bois et tons crème.",
+    facts: ["81 m²", "Rénovation complète", "Bibliothèque sur mesure"],
+    images: [
+      { src: "/assets/images/casa-duy-rome-renovation-appartement-salon.jpg", alt: "Séjour de Casa Duy" },
+      { src: "/assets/images/casa-duy-rome-bibliotheque-sur-mesure.jpg", alt: "Bibliothèque sur mesure" },
+      { src: "/assets/images/casa-duy-rome-plan-appartement.jpg", alt: "Plan de l'appartement Casa Duy" },
+    ],
   },
 ];
 
@@ -75,6 +93,34 @@ const STEPS = [
     n: "03",
     title: "Suivi de chantier",
     text: "Nous coordonnons les artisans, suivons planning et budget, et contrôlons la qualité jusqu'à la réception.",
+  },
+];
+
+// Questions fréquentes (accordéon sans JavaScript, balises <details>)
+const FAQ = [
+  {
+    q: "La première visite est-elle vraiment gratuite ?",
+    a: "Oui. Nous venons voir votre bien, écoutons vos envies et vos contraintes, et vous donnons un premier avis sur ce qui est possible. Elle est offerte et ne vous engage à rien.",
+  },
+  {
+    q: "Comment sont calculés vos honoraires ?",
+    a: "Ils dépendent de l'ampleur du projet et de la mission choisie (conception seule, ou conception et suivi de chantier). Après la visite, vous recevez un devis forfaitaire clair, avant tout engagement.",
+  },
+  {
+    q: "Quel budget de travaux prévoir ?",
+    a: "Tout dépend de la surface, de l'état du bien et des finitions souhaitées. Nous vous donnons une première fourchette dès la visite, puis l'étude de faisabilité permet de chiffrer précisément votre projet avant de vous lancer.",
+  },
+  {
+    q: "Combien de temps dure un projet ?",
+    a: "La conception et les démarches prennent généralement quelques semaines, puis vient le chantier, dont la durée dépend de l'ampleur des travaux. Nous établissons un planning dès la phase de conception et le suivons jusqu'à la réception.",
+  },
+  {
+    q: "Faut-il des autorisations pour faire des travaux ?",
+    a: "Certains travaux nécessitent l'accord de la copropriété (parties communes, murs porteurs) ou une déclaration en mairie (façade, fenêtres). Nous identifions ces démarches dès le départ et préparons les dossiers pour vous.",
+  },
+  {
+    q: "Travaillez-vous avec vos propres artisans ?",
+    a: "Nous consultons plusieurs entreprises qualifiées et vous aidons à comparer leurs devis. Vous signez directement avec elles, et nous coordonnons et contrôlons le chantier pour vous.",
   },
 ];
 
@@ -158,6 +204,27 @@ export default function VotreProjetPage() {
           </div>
         </section>
 
+        {/* ---------- Offre de premier contact (ancre #offre, utilisée par un lien annexe Google Ads) ---------- */}
+        <section className="lp-section lp-offer" id="offre">
+          <div className="lp-wrap lp-offer-inner">
+            <div>
+              <p className="lp-label">Premier rendez-vous</p>
+              <h2>Une visite sur place, offerte et sans engagement</h2>
+            </div>
+            <div>
+              <p>
+                Nous venons voir votre bien, écoutons vos envies et vos contraintes, et vous donnons
+                un premier avis sur ce qui est possible. Vous repartez avec une idée claire de la
+                suite, que vous travailliez ensuite avec nous ou non.
+              </p>
+              <p className="lp-offer-types">
+                Appartements, duplex, maisons de ville, villas, locaux commerciaux, cabinets médicaux
+                et paramédicaux.
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* ---------- Projets ---------- */}
         <section className="lp-section" id="realisation">
           <div className="lp-wrap">
@@ -169,15 +236,27 @@ export default function VotreProjetPage() {
             <div className="lp-projects">
               {PROJECTS.map((p) => (
                 <article className="lp-project" key={p.name}>
-                  <div className="lp-project-img">
-                    <img src={p.img} alt={p.alt} loading="lazy" />
-                  </div>
+                  <Gallery name={p.name} images={p.images} />
+                  <p className="lp-gallery-hint" aria-hidden="true">
+                    {p.images.length} vues
+                  </p>
                   <h3>
                     {p.name} <span>· {p.place}</span>
                   </h3>
                   <p>{p.text}</p>
+                  <ul className="lp-project-facts">
+                    {p.facts.map((f) => (
+                      <li key={f}>{f}</li>
+                    ))}
+                  </ul>
                 </article>
               ))}
+            </div>
+            <div className="lp-mid-cta">
+              <p>Un projet de rénovation en tête ?</p>
+              <a href="#formulaire" className="lp-btn lp-btn-solid" data-track-cta="apres_projets">
+                Décrire mon projet
+              </a>
             </div>
           </div>
         </section>
@@ -249,6 +328,24 @@ export default function VotreProjetPage() {
                     <strong>{r.author}</strong> · {r.context}
                   </figcaption>
                 </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* ---------- Questions fréquentes ---------- */}
+        <section className="lp-section lp-faq" id="faq">
+          <div className="lp-wrap lp-faq-inner">
+            <div>
+              <p className="lp-label">Questions fréquentes</p>
+              <h2>Avant de vous lancer</h2>
+            </div>
+            <div className="lp-faq-list">
+              {FAQ.map((f) => (
+                <details key={f.q} className="lp-faq-item">
+                  <summary>{f.q}</summary>
+                  <p>{f.a}</p>
+                </details>
               ))}
             </div>
           </div>

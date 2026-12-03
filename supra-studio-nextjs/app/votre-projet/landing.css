@@ -873,3 +873,144 @@
   margin: -8px 0 18px !important;
   text-wrap: balance; /* sur mobile, la ligne se coupe en deux moitiés égales */
 }
+
+/* ============ Enrichissements (déc. 2026) : galeries, fiches, appel intermédiaire, FAQ ============ */
+
+/* Galerie défilante par projet (CSS seul, défilement horizontal avec aimantation) */
+.lp-gallery {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 88%;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  border-radius: var(--radius);
+}
+.lp-gallery::-webkit-scrollbar { display: none; }
+.lp-gallery:focus-visible { outline: 2px solid var(--bleu); outline-offset: 3px; }
+.lp-gallery .lp-project-img { scroll-snap-align: start; }
+.lp-gallery .lp-project-img img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+.lp-gallery-hint {
+  font-size: 11px !important;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--bleu);
+  opacity: .75;
+  margin-top: 10px !important;
+}
+
+/* Fiche courte sous chaque projet */
+.lp-project-facts {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.lp-project-facts li {
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  color: var(--bleu);
+  border: 1px solid var(--bleu-line);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+
+/* Appel à l'action après les projets */
+.lp-mid-cta {
+  margin-top: clamp(40px, 5vw, 64px);
+  padding-top: clamp(28px, 4vw, 40px);
+  border-top: 1px solid var(--bleu-line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.lp-mid-cta p {
+  font-family: var(--f-display);
+  font-size: clamp(20px, 2.4vw, 28px) !important;
+  color: var(--bleu);
+  margin: 0;
+}
+
+/* Questions fréquentes */
+.lp-faq-inner { display: grid; gap: 24px; }
+.lp-faq-list { border-top: 1px solid var(--bleu-line); }
+.lp-faq-item { border-bottom: 1px solid var(--bleu-line); }
+.lp-faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 18px 0;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--charbon);
+}
+.lp-faq-item summary::-webkit-details-marker { display: none; }
+.lp-faq-item summary::after {
+  content: "+";
+  font-size: 20px;
+  line-height: 1;
+  color: var(--bleu);
+  transition: transform .3s var(--ease);
+  flex-shrink: 0;
+}
+.lp-faq-item[open] summary::after { transform: rotate(45deg); }
+.lp-faq-item summary:focus-visible { outline: 2px solid var(--bleu); outline-offset: 2px; }
+.lp-faq-item p {
+  font-size: 15px !important;
+  font-weight: 300;
+  line-height: 1.65;
+  padding: 0 0 20px;
+  max-width: 70ch;
+}
+
+@media (min-width: 720px) {
+  .lp-gallery { grid-auto-columns: 100%; }
+}
+@media (min-width: 960px) {
+  .lp-faq-inner { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(48px, 7vw, 120px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lp-faq-item summary::after { transition: none; }
+}
+
+/* Flèches des galeries (visibles sur ordinateur, au survol) */
+.lp-gallery-wrap { position: relative; }
+.lp-gallery-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 38px;
+  height: 38px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(239, 237, 232, .92);
+  color: var(--bleu);
+  font-size: 16px;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity .25s var(--ease);
+}
+.lp-gallery-prev { left: 10px; }
+.lp-gallery-next { right: 10px; }
+.lp-gallery-btn:focus-visible { outline: 2px solid var(--bleu); outline-offset: 2px; opacity: 1; }
+@media (hover: hover) and (min-width: 720px) {
+  .lp-gallery-btn { display: flex; }
+  .lp-gallery-wrap:hover .lp-gallery-btn { opacity: 1; }
+}
