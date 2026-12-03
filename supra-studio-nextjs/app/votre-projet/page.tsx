@@ -26,10 +26,12 @@ const PROJECTS = [
     facts: ["120 m²", "Transformation complète", "Mobilier sur mesure"],
     images: [
       { src: "/assets/images/maison-kleber-bordeaux-facade-jour.jpg", alt: "Façade sur rue de la Maison Kléber" },
+      { src: "/assets/images/maison-kleber-bordeaux-salon-cuisine-ouverte.jpg", alt: "Séjour et cuisine ouverte" },
+      { src: "/assets/images/maison-kleber-bordeaux-cuisine-bois.jpg", alt: "Cuisine en bois" },
       { src: "/assets/images/maison-kleber-bordeaux-chambre-claustra.jpg", alt: "Chambre ouverte par un claustra en bois" },
-      { src: "/assets/images/maison-kleber-bordeaux-cuisine-bois.jpg", alt: "Cuisine en bois ouverte sur le séjour" },
+      { src: "/assets/images/maison-kleber-bordeaux-chambre-toiture.jpg", alt: "Chambre sous la toiture, éclairée par une fenêtre de toit" },
       { src: "/assets/images/maison-kleber-bordeaux-salle-de-bain-double-vasque.jpg", alt: "Salle de bain avec double vasque" },
-      { src: "/assets/images/maison-kleber-bordeaux-plan-r1-r2.jpg", alt: "Plans des étages de la Maison Kléber" },
+      { src: "/assets/images/maison-kleber-bordeaux-facade-nuit.jpg", alt: "Façade de la Maison Kléber à la tombée de la nuit" },
     ],
   },
   {
@@ -41,7 +43,6 @@ const PROJECTS = [
       { src: "/assets/images/brasserie-paris-bar-comptoir.jpg", alt: "Bar et comptoir de la brasserie" },
       { src: "/assets/images/brasserie-paris-salle-restaurant-renovee.jpg", alt: "Salle de restaurant rénovée" },
       { src: "/assets/images/brasserie-paris-comptoir-detail.jpg", alt: "Détail du comptoir et des matériaux" },
-      { src: "/assets/images/brasserie-paris-plan-rdc.jpg", alt: "Plan du rez-de-chaussée de la brasserie" },
     ],
   },
   {
@@ -52,7 +53,6 @@ const PROJECTS = [
     images: [
       { src: "/assets/images/casa-duy-rome-renovation-appartement-salon.jpg", alt: "Séjour de Casa Duy" },
       { src: "/assets/images/casa-duy-rome-bibliotheque-sur-mesure.jpg", alt: "Bibliothèque sur mesure" },
-      { src: "/assets/images/casa-duy-rome-plan-appartement.jpg", alt: "Plan de l'appartement Casa Duy" },
     ],
   },
 ];
@@ -225,38 +225,45 @@ export default function VotreProjetPage() {
           </div>
         </section>
 
-        {/* ---------- Projets ---------- */}
-        <section className="lp-section" id="realisation">
+        {/* ---------- Projets : un diaporama pleine largeur par projet, empilés ---------- */}
+        <section className="lp-section lp-projects-section" id="realisation">
           <div className="lp-wrap">
             <p className="lp-label">Nos projets en cours</p>
             <h2>Des espaces qui élèvent le quotidien</h2>
             <p className="lp-section-intro">
               Perspectives de conception de projets actuellement à l&apos;étude.
             </p>
-            <div className="lp-projects">
-              {PROJECTS.map((p) => (
-                <article className="lp-project" key={p.name}>
-                  <Gallery name={p.name} images={p.images} />
-                  <p className="lp-gallery-hint" aria-hidden="true">
-                    {p.images.length} vues
-                  </p>
-                  <h3>
-                    {p.name} <span>· {p.place}</span>
-                  </h3>
-                  <p>{p.text}</p>
-                  <ul className="lp-project-facts">
-                    {p.facts.map((f) => (
-                      <li key={f}>{f}</li>
-                    ))}
-                  </ul>
-                </article>
-              ))}
-            </div>
-            <div className="lp-mid-cta">
-              <p>Un projet de rénovation en tête ?</p>
+          </div>
+          <div className="lp-sliders">
+            {PROJECTS.map((p, i) => (
+              <Gallery
+                key={p.name}
+                index={i}
+                name={p.name}
+                place={p.place}
+                text={p.text}
+                facts={p.facts}
+                images={p.images}
+              />
+            ))}
+          </div>
+        </section>
+
+        {/* ---------- Appel à l'action intermédiaire ---------- */}
+        <section className="lp-mid-cta">
+          <div className="lp-wrap lp-mid-cta-inner">
+            <p className="lp-label">Votre projet</p>
+            <h2>Un projet de rénovation en tête&nbsp;?</h2>
+            <p className="lp-mid-cta-text">
+              Visite sur place offerte et sans engagement. Rappel {CALLBACK_PROMISE}.
+            </p>
+            <div className="lp-mid-cta-actions">
               <a href="#formulaire" className="lp-btn lp-btn-solid" data-track-cta="apres_projets">
                 Décrire mon projet
               </a>
+              <PhoneLink className="lp-btn lp-btn-ghost" location="apres_projets">
+                Appeler
+              </PhoneLink>
             </div>
           </div>
         </section>
