@@ -1123,3 +1123,17 @@
   .lp-slider-controls button { border-color: var(--bleu-line); color: var(--bleu); }
   .lp-slider-controls button:hover { background: var(--bleu); color: var(--ivoire); }
 }
+
+/* ============ Chiffres des 3 étapes : pleins, droits, en PP Radio Grotesk Bold (déc. 2026) ============ */
+.lp-step-n {
+  display: inline-block;
+  font-family: var(--f-display);
+  font-weight: 700;
+  font-size: clamp(64px, 7.5vw, 104px);
+  line-height: .9;
+  letter-spacing: -0.06em;
+  color: var(--bleu) !important;
+  -webkit-text-stroke: 0 !important;
+  opacity: 1 !important;
+}
+.lp-steps h3 { margin-top: 18px; }
