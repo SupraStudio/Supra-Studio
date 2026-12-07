@@ -3786,6 +3786,210 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
       ]
     }
   },
+  "architecte-avant-achat-appartement-paris-faisabilite": {
+    "en": {
+      "title": "Buying an Apartment in Paris: Call an Architect Before You Sign",
+      "metaTitle": "Architect Before Buying an Apartment in Paris: Feasibility, Works, Budget",
+      "excerpt": "Which works are possible, for what budget and with what co-ownership rules? How an architect helps you decide before signing the preliminary sales agreement for a Paris apartment.",
+      "category": "Advice & Expertise",
+      "readingTime": "9 min",
+      "intro": "You have found an apartment in Paris. The volumes appeal to you, and so does the light, but works will be needed: removing a partition, moving the kitchen, creating a bedroom, redoing the bathrooms. The question is not whether these works are desirable, but whether they are possible, to what extent, and for what budget. This answer has an ideal moment: before signing the preliminary sales agreement, when it is still possible to negotiate, to walk away or to choose another property. Here is how an architect can enlighten you at this stage, what he or she looks at, and what you must check yourself.",
+      "sections": [
+        {
+          "heading": "Why everything is decided before signing",
+          "paragraphs": [
+            "When the preliminary sales agreement is signed, a private buyer has a cooling-off period of 10 calendar days, with no need to justify the decision. After that period, he or she can in principle no longer withdraw, unless one of the conditions precedent in the contract is not met, such as the refusal of the mortgage. None of these conditions protects against a bad surprise about the works: a wall that cannot be opened, a budget twice as high as planned, co-ownership rules incompatible with your project.",
+            "Ten days is short to organise a visit, read documents and have works estimated. Hence the value of starting from the first visits, or at the latest when the purchase offer is made. An apartment bought in full knowledge, with a project validated on the technical side, is also negotiated more calmly: you know what price you can accept, and what absolutely needs checking."
+          ]
+        },
+        {
+          "heading": "What the architect looks at during the visit",
+          "paragraphs": [
+            "A visit with an architect is unlike a standard viewing. Beyond the general impression, he or she reads the building. First the structure is spotted: the thickness and nature of the walls, the direction of the floors, the position of the flues. In an older building, many interior walls are load-bearing, and the plan does not say everything.",
+            "He or she then observes the volumes and the light: ceiling height, orientation, depth of the rooms, views, the possibility of letting light travel from one room to another. The general condition is checked, often deceptive: cracks, traces of damp, sagging floors, joinery, electrics, plumbing. Finally, the technical points that condition the project are identified: location of water stacks, drains, ventilation, the possibility of moving a kitchen or bathroom without compromising the neighbour below.",
+            "In an hour on site, an architect cannot verify everything, but can say whether the imagined project is plausible, risky or unrealistic. This is precisely the information a buyer needs to decide."
+          ],
+          "image": {
+            "src": "/assets/images/visite-architecte-avant-achat-appartement-haussmannien-paris.jpg",
+            "caption": "A site visit before buying: reading the structure, the light and the possibilities of the place",
+            "afterParagraph": 0
+          }
+        },
+        {
+          "heading": "What you can really change",
+          "paragraphs": [
+            "Many buyers imagine an ideal plan before knowing what is possible. A few benchmarks help calibrate expectations.",
+            "A simple partition can be moved or removed without great difficulty. A load-bearing wall is another matter: opening it requires a structural study, the installation of a beam or reinforcement, and, in co-ownership, the agreement of the general meeting. It is possible in many cases, but it weighs on the budget and the schedule. We detail another approach in our article on [optimising space without removing a partition](/en/journal/optimiser-espace-appartement-paris-sans-abattre-cloison).",
+            "Moving a kitchen or a bathroom depends on the position of the drains and common stacks: the further you move from the existing layout, the more complex the project. Creating an additional bedroom depends on surface area, natural light and ventilation: this is what we explain in our article on [turning a 2-room apartment into a 3-room one](/en/journal/transformer-2-pieces-en-3-pieces-paris). Finally, everything affecting the outward appearance, such as windows or balconies, is governed by planning rules, detailed in our article on the [prior declaration of works in Paris](/en/journal/declaration-prealable-travaux-paris)."
+          ]
+        },
+        {
+          "heading": "Co-ownership: the documents to ask for before buying",
+          "paragraphs": [
+            "Buying an apartment also means joining a co-ownership. The seller must hand several documents to the buyer, and it is up to you to read them carefully, with your architect if possible. The main ones are the co-ownership regulations and the descriptive division statement, the minutes of the general meetings of the last three years, the building's maintenance log and the co-ownership's summary sheet. When they exist, the conclusions of the global technical diagnosis and the multi-year works plan complete the file.",
+            "For a works project, these documents are a mine of information. The regulations indicate what is allowed or forbidden: use of the lots, changes to façades, works affecting the structure. The minutes reveal works already voted or under discussion, often costly: façade renovation, roof, lift, replacement of stacks. They also show the atmosphere in the co-ownership, and how requests for works have been received in the past. The maintenance log and the works plan give an idea of the condition of the building and of the expenses to expect.",
+            "Be careful: a project that touches common parts (structure, façade, roof, stacks) requires the agreement of the co-ownership. It is better to know before buying whether this agreement is plausible."
+          ]
+        },
+        {
+          "heading": "Diagnostics: what they say, what they don't",
+          "paragraphs": [
+            "The seller must also provide a technical diagnostic file, attached to the preliminary agreement. Depending on the age and type of property, it includes in particular the energy performance diagnosis, the asbestos diagnosis for properties built before July 1997, the lead exposure risk report for homes built before 1949, the state of the interior electricity and gas installations when they are more than fifteen years old, and the Carrez-law surface certificate for a co-ownership lot.",
+            "In an older Parisian building, several of these diagnostics deserve careful reading: the presence of lead or asbestos changes how the works are carried out, and therefore their cost. The energy performance diagnosis also tells you about the works to plan, particularly if the home is rated F or G: our article on the [energy renovation of an older Paris apartment](/en/journal/renovation-energetique-appartement-ancien-paris) explains why.",
+            "A diagnostic is not, however, an expert assessment. It describes a state at a given moment, without studying the feasibility of your project. It does not replace the eye of a professional."
+          ]
+        },
+        {
+          "heading": "Estimating the budget before negotiating",
+          "paragraphs": [
+            "This is often the decisive point: the purchase price is only one part of the real budget. An estimate of the works, even approximate, changes the way you negotiate. If the project involves redoing the electrics, plumbing and floors, the total cost no longer matches the initial idea. Conversely, some apartments need few works to reach the intended use.",
+            "A realistic range distinguishes the cost of the works themselves, fees, a margin for the unexpected, ancillary costs (co-ownership, insurance, moving) and the share of invisible works, those that do not show but weigh heavily: structure, services, waterproofing. Our article on the [cost of renovating an apartment in Paris](/en/journal/cout-renovation-appartement-paris-budget-complet) gives you benchmarks, and the one on the [invisible share of the works budget](/en/journal/budget-travaux-renovation-paris-part-invisible) explains what many forget to include.",
+            "This estimate also informs the purchase offer: if heavy works are needed, it is legitimate to take them into account in the discussion on price, provided you can document them."
+          ]
+        },
+        {
+          "heading": "The feasibility mission",
+          "paragraphs": [
+            "When the project is serious, the visit is not enough: we move on to a feasibility mission. This is a short, well-framed step, before committing to a full mission. The architect surveys the existing premises, analyses the structure, light and services, checks the regulatory and co-ownership framework, then proposes one or more layout scenarios, with an estimate of the budget.",
+            "The result is a clear file that lets you decide: buy, negotiate, or walk away. If you buy, this work is not lost: it serves as the basis for design and for the full mission, from the precise definition of the project through to site supervision.",
+            "This mission is offered on quotation, depending on the size and complexity of the property. Our article on the [fees of an interior architect in Paris](/en/journal/honoraires-architecte-interieur-paris) explains how they are calculated."
+          ]
+        },
+        {
+          "heading": "Mistakes to avoid",
+          "paragraphs": [
+            "Several mistakes come up regularly. The first is to sign without having checked the structure: a load-bearing wall that cannot be opened can ruin a project. The second is to underestimate the budget by counting only the visible works. The third is to neglect the co-ownership documents, which reveal future calls for funds or blockages. The fourth is to believe that \"everything is possible\" because the estate agent mentioned a transformation: only a study confirms it. Finally, do not wait until the last moment: a visit organised a few days before the end of the period leaves little room to think."
+          ]
+        },
+        {
+          "heading": "Our support",
+          "paragraphs": [
+            "At Supra Studio, we support buyers before, during and after the purchase. We can visit the property with you, read the co-ownership regulations and the minutes of general meetings, identify the structural constraints, then give you a clear opinion on the feasibility of your project.",
+            "If the property suits you, we continue with a feasibility mission: survey, layout scenarios, budget estimate and verification of permits. Once the purchase is completed, we take over for the design, the files, the consultation of contractors and the supervision of the works.",
+            "**Are you viewing an apartment in Paris and considering works?** [Book an appointment](https://calendly.com/paul-cohen-suprastudio/30min) to discuss it before committing, or [contact us](/en/contact) to organise a visit. To understand our approach, our article [Why hire an interior architect in Paris](/en/journal/pourquoi-faire-appel-architecte-interieur-paris) presents it in detail.",
+            "*The information in this article is indicative and reflects the rules in force at the date of publication. For any legal question about the sale or co-ownership, consult your notary. Each project must be checked according to the situation of the property, the co-ownership regulations and the planning rules of the City of Paris.*"
+          ]
+        },
+        {
+          "heading": "Frequently asked questions",
+          "paragraphs": [
+            "**Can an architect visit an apartment before you buy it?** Yes, it is even recommended. Simply mention it to the estate agent or the seller and agree on a time slot, ideally before the purchase offer or at the very start of the cooling-off period. A visit of one to two hours is enough to judge whether a project is plausible.",
+            "**How long do you have to withdraw after signing the preliminary agreement?** A private buyer has 10 calendar days to withdraw, with no need to justify, starting from the day after the first presentation of the notification letter or the hand delivery of the agreement. After this period, he or she can no longer withdraw, unless a condition precedent in the contract is not met.",
+            "**Which co-ownership documents should you ask for before buying?** The co-ownership regulations and the descriptive division statement, the minutes of the general meetings of the last three years, the maintenance log, the co-ownership's summary sheet, and, if they exist, the global technical diagnosis and the multi-year works plan. These documents inform you about the rules, the works voted and the condition of the building.",
+            "**Can a load-bearing wall be opened in a Paris apartment?** Often yes, but it requires a structural study, the installation of a suitable reinforcement and, in co-ownership, the agreement of the general meeting. The cost and the schedule are greater than for a simple partition, which must be taken into account before buying.",
+            "**Is a feasibility study useful if I end up not buying?** Yes: it prevents you from buying a property that does not match your project, and lets you compare several properties on objective grounds. If you do buy, it serves as the basis for the design.",
+            "**What is the difference between an advisory visit and a feasibility mission?** The advisory visit is a quick first opinion, on site. The feasibility mission is more complete: survey, analysis of the structure and the rules, layout scenarios and budget estimate, presented in a file."
+          ]
+        }
+      ],
+      "keywords": [
+        "Architect before buying apartment Paris",
+        "Feasibility study apartment",
+        "Works after buying apartment Paris"
+      ]
+    },
+    "it": {
+      "title": "Acquistare un appartamento a Parigi: rivolgersi a un architetto prima di firmare",
+      "metaTitle": "Architetto Prima dell'Acquisto di un Appartamento a Parigi: Fattibilità, Lavori, Budget",
+      "excerpt": "Quali lavori sono possibili, con quale budget e con quali regole di condominio? Come un architetto aiuta a decidere prima di firmare il compromesso per un appartamento a Parigi.",
+      "category": "Consigli & competenza",
+      "readingTime": "9 min",
+      "intro": "Avete trovato un appartamento a Parigi. I volumi vi piacciono, la luce anche, ma serviranno dei lavori: abbattere un tramezzo, spostare la cucina, creare una camera, rifare i bagni. La questione non è se questi lavori siano auspicabili, ma se siano possibili, in che misura e con quale budget. Questa risposta ha un momento ideale: prima della firma del compromesso, quando è ancora possibile negoziare, rinunciare o scegliere un altro immobile. Ecco come un architetto può illuminarvi in questa fase, che cosa osserva e che cosa dovete verificare voi.",
+      "sections": [
+        {
+          "heading": "Perché tutto si decide prima della firma",
+          "paragraphs": [
+            "Al momento del compromesso di vendita, l'acquirente privato dispone di un termine di recesso di 10 giorni di calendario, senza doversi giustificare. Trascorso questo termine, in linea di principio non può più ritirarsi, a meno che una delle condizioni sospensive previste dal contratto non si realizzi, come il rifiuto del mutuo. Nessuna di queste condizioni protegge da una brutta sorpresa sui lavori: un muro impossibile da aprire, un budget doppio rispetto al previsto, regole di condominio incompatibili con il vostro progetto.",
+            "Dieci giorni sono pochi per organizzare una visita, leggere i documenti, far stimare i lavori. Di qui l'utilità di muoversi fin dalle prime visite, o al più tardi al momento della proposta d'acquisto. Un appartamento acquistato con cognizione di causa, con un progetto convalidato sul piano tecnico, si negozia inoltre con più serenità: sapete quale prezzo potete accettare e che cosa va assolutamente verificato."
+          ]
+        },
+        {
+          "heading": "Che cosa osserva l'architetto durante la visita",
+          "paragraphs": [
+            "Una visita con un architetto non somiglia a una visita classica. Oltre all'impressione generale, egli legge l'edificio. Individua innanzitutto la struttura: lo spessore e la natura dei muri, la direzione dei solai, la posizione delle canne fumarie. In un edificio d'epoca molti muri interni sono portanti, e la pianta non dice tutto.",
+            "Osserva poi i volumi e la luce: altezza dei soffitti, orientamento, profondità delle stanze, viste, possibilità di far circolare la luce da una stanza all'altra. Guarda lo stato generale, spesso ingannevole: crepe, tracce di umidità, solai che cedono, infissi, impianto elettrico, idraulica. Identifica infine i punti tecnici che condizionano il progetto: posizione delle colonne dell'acqua, degli scarichi, della ventilazione, possibilità di spostare una cucina o un bagno senza compromettere il vicino del piano di sotto.",
+            "In un'ora sul posto non può verificare tutto, ma può dire se il progetto immaginato è plausibile, rischioso o irrealistico. È esattamente l'informazione di cui un acquirente ha bisogno per decidere."
+          ],
+          "image": {
+            "src": "/assets/images/visite-architecte-avant-achat-appartement-haussmannien-paris.jpg",
+            "caption": "Una visita sul posto prima dell'acquisto: leggere la struttura, la luce e le possibilità del luogo",
+            "afterParagraph": 0
+          }
+        },
+        {
+          "heading": "Che cosa potete davvero cambiare",
+          "paragraphs": [
+            "Molti acquirenti immaginano una pianta ideale prima di sapere che cosa sia possibile. Alcuni riferimenti aiutano a calibrare le aspettative.",
+            "Un semplice tramezzo si può spostare o eliminare senza grandi difficoltà. Un muro portante è un'altra faccenda: aprirlo richiede uno studio strutturale, la posa di una trave o di un rinforzo e, in condominio, l'accordo dell'assemblea. In molti casi è possibile, ma pesa sul budget e sui tempi. Descriviamo un altro approccio nel nostro articolo sull'[ottimizzazione dello spazio senza abbattere un tramezzo](/it/journal/optimiser-espace-appartement-paris-sans-abattre-cloison).",
+            "Spostare una cucina o un bagno dipende dalla posizione degli scarichi e delle colonne comuni: più ci si allontana dall'esistente, più il progetto è complesso. Creare una camera in più dipende dalla superficie, dall'illuminazione e dalla ventilazione: è ciò che spieghiamo nel nostro articolo sulla [trasformazione di un bilocale in trilocale](/it/journal/transformer-2-pieces-en-3-pieces-paris). Infine tutto ciò che tocca l'aspetto esterno, come finestre o balconi, è disciplinato dalle norme urbanistiche, descritte nel nostro articolo sulla [dichiarazione preventiva dei lavori a Parigi](/it/journal/declaration-prealable-travaux-paris)."
+          ]
+        },
+        {
+          "heading": "Condominio: i documenti da richiedere prima di acquistare",
+          "paragraphs": [
+            "Acquistare un appartamento significa anche entrare in un condominio. Il venditore deve consegnare all'acquirente vari documenti, e spetta a voi leggerli con attenzione, se possibile con il vostro architetto. I principali sono il regolamento di condominio e la tabella descrittiva di divisione, i verbali delle assemblee generali degli ultimi tre anni, il libretto di manutenzione dell'edificio e la scheda di sintesi del condominio. Quando esistono, le conclusioni della diagnosi tecnica globale e il piano pluriennale dei lavori completano il fascicolo.",
+            "Per un progetto di lavori questi documenti sono una miniera di informazioni. Il regolamento indica ciò che è consentito o vietato: uso dei lotti, modifica delle facciate, lavori che toccano la struttura. I verbali rivelano i lavori già votati o in discussione, spesso costosi: rifacimento delle facciate, tetto, ascensore, sostituzione delle colonne. Mostrano anche il clima del condominio e il modo in cui sono state accolte in passato le richieste di lavori. Il libretto di manutenzione e il piano dei lavori danno un'idea dello stato dell'edificio e delle spese da prevedere.",
+            "Attenzione: un progetto che tocca le parti comuni (struttura, facciata, tetto, colonne) richiede l'accordo del condominio. Meglio sapere prima di acquistare se tale accordo sia plausibile."
+          ]
+        },
+        {
+          "heading": "Le diagnosi: che cosa dicono, che cosa non dicono",
+          "paragraphs": [
+            "Il venditore deve anche fornire un fascicolo di diagnosi tecniche, allegato al compromesso. A seconda dell'età e del tipo di immobile comprende in particolare la diagnosi di prestazione energetica, la diagnosi amianto per gli immobili costruiti prima del luglio 1997, il rapporto sul rischio di esposizione al piombo per gli alloggi costruiti prima del 1949, lo stato degli impianti interni di elettricità e gas quando hanno più di quindici anni, e l'attestato di superficie della legge Carrez per un lotto di condominio.",
+            "In un edificio parigino d'epoca, diverse di queste diagnosi meritano una lettura attenta: la presenza di piombo o amianto modifica il modo di condurre i lavori, e quindi il loro costo. La diagnosi di prestazione energetica informa anche sui lavori da prevedere, in particolare se l'alloggio è di classe F o G: il nostro articolo sulla [riqualificazione energetica di un appartamento d'epoca a Parigi](/it/journal/renovation-energetique-appartement-ancien-paris) ne spiega il motivo.",
+            "Una diagnosi non è però una perizia. Descrive uno stato in un dato momento, senza studiare la fattibilità del vostro progetto. Non sostituisce l'occhio di un professionista."
+          ]
+        },
+        {
+          "heading": "Stimare il budget prima di negoziare",
+          "paragraphs": [
+            "È spesso il punto decisivo: il prezzo d'acquisto è solo una parte del budget reale. Una stima dei lavori, anche approssimativa, cambia il modo di negoziare. Se il progetto prevede di rifare impianto elettrico, idraulica e pavimenti, il costo totale non corrisponde più all'idea di partenza. All'inverso, certi appartamenti richiedono pochi lavori per raggiungere l'uso desiderato.",
+            "Una forchetta realistica distingue il costo dei lavori veri e propri, gli onorari, un margine per gli imprevisti, le spese accessorie (condominio, assicurazioni, trasloco) e la quota di lavori invisibili, quelli che non si vedono ma pesano molto: struttura, impianti, impermeabilizzazione. Il nostro articolo sul [costo di una ristrutturazione di un appartamento a Parigi](/it/journal/cout-renovation-appartement-paris-budget-complet) vi dà dei riferimenti, e quello sulla [parte invisibile del budget dei lavori](/it/journal/budget-travaux-renovation-paris-part-invisible) spiega ciò che molti dimenticano di includere.",
+            "Questa stima informa anche la proposta d'acquisto: se servono lavori pesanti, è legittimo tenerne conto nella discussione sul prezzo, a condizione di poterli documentare."
+          ]
+        },
+        {
+          "heading": "La missione di fattibilità",
+          "paragraphs": [
+            "Quando il progetto è serio la visita non basta: si passa a una missione di fattibilità. È una fase breve e ben delimitata, prima di impegnarsi in una missione completa. L'architetto rileva l'esistente, analizza la struttura, la luce e gli impianti, verifica il quadro normativo e quello del condominio, poi propone uno o più scenari di sistemazione, con una stima del budget.",
+            "Il risultato è un fascicolo chiaro che permette di decidere: acquistare, negoziare o rinunciare. Se acquistate, questo lavoro non va perso: serve da base alla progettazione e alla missione completa, dalla definizione precisa del progetto fino alla direzione del cantiere.",
+            "Questa missione è proposta su preventivo, a seconda delle dimensioni e della complessità dell'immobile. Il nostro articolo sugli [onorari di un architetto d'interni a Parigi](/it/journal/honoraires-architecte-interieur-paris) spiega come vengono calcolati."
+          ]
+        },
+        {
+          "heading": "Gli errori da evitare",
+          "paragraphs": [
+            "Alcuni errori ritornano regolarmente. Il primo è firmare senza aver verificato la struttura: un muro portante impossibile da aprire può rovinare un progetto. Il secondo è sottovalutare il budget, contando solo i lavori visibili. Il terzo è trascurare i documenti del condominio, che rivelano richieste di fondi o blocchi futuri. Il quarto è credere che « tutto sia possibile » perché l'agente immobiliare ha accennato a una trasformazione: solo uno studio lo conferma. Infine non bisogna aspettare l'ultimo momento: una visita organizzata a pochi giorni dalla fine del termine lascia poco margine per riflettere."
+          ]
+        },
+        {
+          "heading": "Il nostro accompagnamento",
+          "paragraphs": [
+            "In Supra Studio accompagniamo gli acquirenti prima, durante e dopo l'acquisto. Possiamo visitare l'immobile con voi, leggere il regolamento di condominio e i verbali delle assemblee generali, identificare i vincoli strutturali, poi darvi un parere chiaro sulla fattibilità del vostro progetto.",
+            "Se l'immobile vi conviene, proseguiamo con una missione di fattibilità: rilievo, scenari di sistemazione, stima del budget e verifica delle autorizzazioni. Una volta concluso l'acquisto, subentriamo per la progettazione, i dossier, la consultazione delle imprese e la direzione del cantiere.",
+            "**State visitando un appartamento a Parigi e pensate a dei lavori?** [Prenotate un appuntamento](https://calendly.com/paul-cohen-suprastudio/30min) per parlarne prima di impegnarvi, oppure [contattateci](/it/contact) per organizzare una visita. Per comprendere il nostro approccio, il nostro articolo [Perché rivolgersi a un architetto d'interni a Parigi](/it/journal/pourquoi-faire-appel-architecte-interieur-paris) lo presenta nel dettaglio.",
+            "*Le informazioni di questo articolo sono indicative e riflettono le regole in vigore alla data di pubblicazione. Per qualsiasi questione giuridica sulla vendita o sul condominio, rivolgetevi al vostro notaio. Ogni progetto va verificato in base alla situazione dell'immobile, al regolamento di condominio e alle norme urbanistiche della Città di Parigi.*"
+          ]
+        },
+        {
+          "heading": "Domande frequenti",
+          "paragraphs": [
+            "**Si può far visitare un appartamento da un architetto prima di acquistarlo?** Sì, è anzi consigliato. Basta parlarne con l'agente immobiliare o con il venditore e concordare un orario, idealmente prima della proposta d'acquisto o all'inizio del termine di recesso. Una visita di una o due ore basta a giudicare se un progetto è plausibile.",
+            "**Di quanto tempo si dispone per recedere dopo la firma del compromesso?** L'acquirente privato dispone di 10 giorni di calendario per recedere, senza doversi giustificare, a partire dal giorno successivo alla prima presentazione della lettera di notifica o alla consegna a mano del compromesso. Trascorso questo termine non può più ritirarsi, a meno che una condizione sospensiva del contratto non si realizzi.",
+            "**Quali documenti di condominio bisogna richiedere prima di acquistare?** Il regolamento di condominio e la tabella descrittiva di divisione, i verbali delle assemblee generali degli ultimi tre anni, il libretto di manutenzione, la scheda di sintesi del condominio e, se esistono, la diagnosi tecnica globale e il piano pluriennale dei lavori. Questi documenti informano su regole, lavori votati e stato dell'edificio.",
+            "**Si può aprire un muro portante in un appartamento parigino?** Spesso sì, ma richiede uno studio strutturale, la posa di un rinforzo adeguato e, in condominio, l'accordo dell'assemblea. Costi e tempi sono maggiori rispetto a un semplice tramezzo, e ciò va considerato prima dell'acquisto.",
+            "**Uno studio di fattibilità è utile se alla fine non acquisto?** Sì: vi evita di acquistare un immobile che non corrisponde al vostro progetto e vi permette di confrontare più immobili su basi oggettive. Se acquistate, serve da base alla progettazione.",
+            "**Qual è la differenza fra una visita di consulenza e una missione di fattibilità?** La visita di consulenza è un primo parere rapido, sul posto. La missione di fattibilità è più completa: rilievo, analisi della struttura e delle regole, scenari di sistemazione e stima del budget, presentati in un fascicolo."
+          ]
+        }
+      ],
+      "keywords": [
+        "Architetto prima acquisto appartamento Parigi",
+        "Studio di fattibilità appartamento",
+        "Lavori dopo acquisto appartamento Parigi"
+      ]
+    }
+  },
 };
 
 export function localizeArticle(article: JournalArticle, lang: Lang): JournalArticle {

@@ -2009,6 +2009,114 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "maison-kleber"
     ]
   },
+  {
+    "slug": "architecte-avant-achat-appartement-paris-faisabilite",
+    "title": "Acheter un appartement à Paris : faire appel à un architecte avant de signer",
+    "metaTitle": "Architecte Avant Achat Appartement Paris : Faisabilité, Travaux, Budget",
+    "excerpt": "Quels travaux sont possibles, pour quel budget et avec quelles règles de copropriété ? Comment un architecte vous aide à décider avant de signer le compromis d'un appartement à Paris.",
+    "date": "2026-12-07",
+    "category": "Conseils & expertise",
+    "cover": "/assets/images/appartement-haussmannien-avant-apres-plans-faisabilite-architecte-paris.jpg",
+    "readingTime": "9 min",
+    "intro": "Vous avez trouvé un appartement à Paris. Les volumes vous plaisent, la lumière aussi, mais il faudra des travaux : abattre une cloison, déplacer la cuisine, créer une chambre, refaire les salles d'eau. La question n'est pas de savoir si ces travaux sont souhaitables, mais s'ils sont possibles, dans quelle mesure, et pour quel budget. Or cette réponse a un moment idéal : avant la signature du compromis, quand il est encore possible de négocier, de renoncer ou de choisir un autre bien. Voici comment un architecte peut vous éclairer à ce stade, ce qu'il regarde, et ce que vous devez vérifier de votre côté.",
+    "sections": [
+      {
+        "heading": "Pourquoi tout se joue avant la signature",
+        "paragraphs": [
+          "Au moment du compromis de vente, l'acquéreur particulier dispose d'un délai de rétractation de 10 jours calendaires, sans avoir à se justifier. Passé ce délai, il ne peut en principe plus se retirer, sauf si l'une des conditions suspensives prévues au contrat ne se réalise pas, comme le refus du prêt immobilier. Aucune de ces conditions ne protège contre une mauvaise surprise sur les travaux : un mur impossible à ouvrir, un budget deux fois plus élevé que prévu, des règles de copropriété incompatibles avec votre projet.",
+          "Dix jours, c'est court pour organiser une visite, lire des documents, faire estimer des travaux. D'où l'intérêt de s'y prendre dès les premières visites, ou au plus tard au moment de l'offre d'achat. Un appartement acheté en connaissance de cause, avec un projet validé sur le plan technique, se négocie aussi plus sereinement : vous savez ce que vous pouvez accepter comme prix, et ce qu'il faut absolument vérifier."
+        ]
+      },
+      {
+        "heading": "Ce que l'architecte regarde pendant la visite",
+        "paragraphs": [
+          "Une visite avec un architecte ne ressemble pas à une visite classique. Au-delà de l'impression générale, il lit le bâtiment. Il repère d'abord la structure : l'épaisseur et la nature des murs, le sens des planchers, la position des conduits. Dans un immeuble ancien, bien des murs intérieurs sont porteurs, et le plan ne dit pas tout.",
+          "Il observe ensuite les volumes et la lumière : hauteur sous plafond, orientation, profondeur des pièces, vues, possibilité de faire circuler la lumière d'une pièce à l'autre. Il regarde l'état général, souvent trompeur : fissures, traces d'humidité, planchers qui fléchissent, menuiseries, électricité, plomberie. Il identifie enfin les points techniques qui conditionnent le projet : emplacement des colonnes d'eau, évacuations, ventilation, possibilité de déplacer une cuisine ou une salle de bains sans compromettre le voisin du dessous.",
+          "En une heure sur place, il ne peut pas tout vérifier, mais il peut dire si le projet imaginé est plausible, risqué ou irréaliste. C'est précisément l'information dont un acheteur a besoin pour décider."
+        ],
+        "image": {
+          "src": "/assets/images/visite-architecte-avant-achat-appartement-haussmannien-paris.jpg",
+          "caption": "Une visite sur place avant l'achat : lire la structure, la lumière et les possibilités du lieu",
+          "afterParagraph": 0
+        }
+      },
+      {
+        "heading": "Ce que vous pouvez vraiment changer",
+        "paragraphs": [
+          "Beaucoup d'acheteurs imaginent un plan idéal avant de savoir ce qu'il est possible de faire. Quelques repères aident à calibrer les attentes.",
+          "Une cloison simple peut se déplacer ou se supprimer sans grande difficulté. Un mur porteur est une autre affaire : l'ouvrir suppose une étude de structure, la pose d'une poutre ou d'un renfort, et, en copropriété, l'accord de l'assemblée générale. C'est possible dans beaucoup de cas, mais cela pèse sur le budget et le calendrier. Nous détaillons une autre approche dans notre article sur [l'optimisation de l'espace sans abattre de cloison](/journal/optimiser-espace-appartement-paris-sans-abattre-cloison).",
+          "Déplacer une cuisine ou une salle de bains dépend de la position des évacuations et des colonnes communes : plus on s'éloigne de l'existant, plus le projet est complexe. Créer une chambre supplémentaire dépend de la surface, de l'éclairement et de la ventilation : c'est ce que nous expliquons dans notre article sur la [transformation d'un 2 pièces en 3 pièces](/journal/transformer-2-pieces-en-3-pieces-paris). Enfin, tout ce qui touche à l'aspect extérieur, comme les fenêtres ou les balcons, est encadré par les règles d'urbanisme, détaillées dans notre article sur [la déclaration préalable de travaux à Paris](/journal/declaration-prealable-travaux-paris)."
+        ]
+      },
+      {
+        "heading": "Copropriété : les documents à demander avant d'acheter",
+        "paragraphs": [
+          "L'achat d'un appartement est aussi l'entrée dans une copropriété. Le vendeur doit remettre à l'acquéreur plusieurs documents, et c'est à vous de les lire attentivement, avec votre architecte si possible. Les principaux sont le règlement de copropriété et l'état descriptif de division, les procès-verbaux des assemblées générales des trois dernières années, le carnet d'entretien de l'immeuble et la fiche synthétique de la copropriété. S'ils existent, les conclusions du diagnostic technique global et le plan pluriannuel de travaux complètent le dossier.",
+          "Pour un projet de travaux, ces documents sont une mine d'informations. Le règlement indique ce qui est autorisé ou interdit : usage des lots, modification des façades, travaux touchant la structure. Les procès-verbaux révèlent les travaux déjà votés ou en discussion, souvent coûteux : ravalement, toiture, ascenseur, remplacement de colonnes. Ils montrent aussi l'ambiance de la copropriété, et la façon dont les demandes de travaux ont été reçues dans le passé. Le carnet d'entretien et le plan de travaux donnent une idée de l'état de l'immeuble et des dépenses à prévoir.",
+          "Attention : un projet qui touche aux parties communes (structure, façade, toiture, colonnes) nécessite l'accord de la copropriété. Il vaut mieux savoir avant d'acheter si cet accord est plausible."
+        ]
+      },
+      {
+        "heading": "Les diagnostics : ce qu'ils disent, ce qu'ils ne disent pas",
+        "paragraphs": [
+          "Le vendeur doit aussi fournir un dossier de diagnostic technique, joint au compromis. Selon l'âge et le type du bien, il comprend notamment le diagnostic de performance énergétique, le diagnostic amiante pour les biens construits avant juillet 1997, le constat de risque d'exposition au plomb pour les logements construits avant 1949, l'état des installations intérieures d'électricité et de gaz lorsqu'elles ont plus de quinze ans, et l'attestation de superficie loi Carrez pour un lot de copropriété.",
+          "Dans un immeuble parisien ancien, plusieurs de ces diagnostics méritent une lecture attentive : la présence de plomb ou d'amiante modifie la façon de mener les travaux, et donc leur coût. Le diagnostic de performance énergétique renseigne aussi sur les travaux à prévoir, en particulier si le logement est classé F ou G : notre article sur [la rénovation énergétique d'un appartement ancien à Paris](/journal/renovation-energetique-appartement-ancien-paris) explique pourquoi.",
+          "Un diagnostic n'est cependant pas une expertise. Il décrit un état à un moment donné, sans étudier la faisabilité de votre projet. Il ne remplace pas l'œil d'un professionnel."
+        ]
+      },
+      {
+        "heading": "Estimer le budget avant de négocier",
+        "paragraphs": [
+          "C'est souvent le point décisif : le prix d'achat n'est qu'une partie du budget réel. Une estimation des travaux, même approximative, change la façon de négocier. Si le projet suppose de refaire l'électricité, la plomberie et les sols, le coût total ne correspond plus à l'idée de départ. À l'inverse, certains appartements demandent peu de travaux pour atteindre l'usage souhaité.",
+          "Une fourchette réaliste distingue le coût des travaux eux-mêmes, les honoraires, les marges pour imprévus, les frais annexes (copropriété, assurances, déménagement) et la part de travaux invisibles, ceux qui ne se voient pas mais pèsent lourd : structure, réseaux, étanchéité. Notre article sur [le coût d'une rénovation d'appartement à Paris](/journal/cout-renovation-appartement-paris-budget-complet) vous donne des repères, et celui sur [la part invisible du budget travaux](/journal/budget-travaux-renovation-paris-part-invisible) vous explique ce que beaucoup oublient d'inclure.",
+          "Cette estimation éclaire aussi l'offre d'achat : si des travaux lourds s'imposent, il est légitime d'en tenir compte dans la discussion sur le prix, à condition de pouvoir les documenter."
+        ]
+      },
+      {
+        "heading": "La mission de faisabilité",
+        "paragraphs": [
+          "Quand le projet est sérieux, la visite ne suffit pas : on passe à une mission de faisabilité. Il s'agit d'une étape courte et cadrée, avant l'engagement d'une mission complète. L'architecte relève l'existant, analyse la structure, la lumière et les réseaux, vérifie le cadre réglementaire et celui de la copropriété, puis propose un ou plusieurs scénarios d'aménagement, avec une estimation du budget.",
+          "Le résultat est un dossier clair qui permet de décider : acheter, négocier, ou renoncer. Si vous achetez, ce travail ne sera pas perdu : il sert de base à la conception et à la mission complète, de la définition précise du projet jusqu'au suivi de chantier.",
+          "Cette mission est proposée sur devis, selon la taille et la complexité du bien. Notre article sur [les honoraires d'un architecte d'intérieur à Paris](/journal/honoraires-architecte-interieur-paris) explique comment ils sont calculés."
+        ]
+      },
+      {
+        "heading": "Les erreurs à éviter",
+        "paragraphs": [
+          "Plusieurs erreurs reviennent régulièrement. La première est de signer sans avoir vérifié la structure : un mur porteur impossible à ouvrir peut ruiner un projet. La deuxième est de sous-estimer le budget, en ne comptant que les travaux visibles. La troisième est de négliger les documents de copropriété, qui révèlent des appels de fonds ou des blocages futurs. La quatrième est de croire que « tout est possible » parce que l'agent immobilier a évoqué une transformation : seule une étude le confirme. Enfin, il ne faut pas attendre le dernier moment : une visite organisée à quelques jours de la fin du délai laisse peu de marge pour réfléchir."
+        ]
+      },
+      {
+        "heading": "Notre accompagnement",
+        "paragraphs": [
+          "Chez Supra Studio, nous accompagnons les acheteurs avant, pendant et après l'acquisition. Nous pouvons visiter le bien avec vous, lire le règlement de copropriété et les procès-verbaux d'assemblée générale, identifier les contraintes structurelles, puis vous donner un avis clair sur la faisabilité de votre projet.",
+          "Si le bien vous convient, nous poursuivons avec une mission de faisabilité : relevé, scénarios d'aménagement, estimation budgétaire et vérification des autorisations. Une fois l'achat conclu, nous prenons le relais pour la conception, les dossiers, la consultation des entreprises et le suivi du chantier.",
+          "**Vous visitez un appartement à Paris et vous envisagez des travaux ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour en parler avant de vous engager, ou [contactez-nous](/contact) pour organiser une visite. Pour comprendre notre approche, notre article [Pourquoi faire appel à un architecte d'intérieur à Paris](/journal/pourquoi-faire-appel-architecte-interieur-paris) la présente en détail.",
+          "*Les informations de cet article sont indicatives et reflètent les règles en vigueur à la date de publication. Pour toute question juridique sur la vente ou la copropriété, rapprochez-vous de votre notaire. Chaque projet doit être vérifié selon la situation du bien, le règlement de copropriété et les règles d'urbanisme de la Ville de Paris.*"
+        ]
+      },
+      {
+        "heading": "Questions fréquentes",
+        "paragraphs": [
+          "**Peut-on faire visiter un appartement par un architecte avant d'acheter ?** Oui, c'est même recommandé. Il suffit d'en parler à l'agent immobilier ou au vendeur et de convenir d'un créneau, idéalement avant l'offre d'achat ou en tout début de délai de rétractation. Une visite d'une à deux heures suffit pour juger si un projet est plausible.",
+          "**Combien de temps a-t-on pour se rétracter après la signature du compromis ?** L'acquéreur particulier dispose de 10 jours calendaires pour se rétracter, sans avoir à se justifier, à compter du lendemain de la première présentation de la lettre de notification ou de la remise en main propre du compromis. Passé ce délai, il ne peut plus se retirer, sauf si une condition suspensive du contrat n'est pas remplie.",
+          "**Quels documents de copropriété faut-il demander avant d'acheter ?** Le règlement de copropriété et l'état descriptif de division, les procès-verbaux des assemblées générales des trois dernières années, le carnet d'entretien, la fiche synthétique de la copropriété, et, s'ils existent, le diagnostic technique global et le plan pluriannuel de travaux. Ces documents informent sur les règles, les travaux votés et l'état de l'immeuble.",
+          "**Un mur porteur peut-il être ouvert dans un appartement parisien ?** Souvent oui, mais cela suppose une étude de structure, la pose d'un renfort adapté et, en copropriété, l'accord de l'assemblée générale. Le coût et le calendrier sont plus importants que pour une simple cloison, ce qui doit être pris en compte avant l'achat.",
+          "**Une étude de faisabilité est-elle utile si je n'achète finalement pas ?** Oui : elle vous évite d'acheter un bien qui ne correspond pas à votre projet, et vous permet de comparer plusieurs biens sur des bases objectives. Si vous achetez, elle sert de base à la conception.",
+          "**Quelle différence entre une visite-conseil et une mission de faisabilité ?** La visite-conseil est un premier avis rapide, sur place. La mission de faisabilité est plus complète : relevé, analyse de la structure et des règles, scénarios d'aménagement et estimation du budget, présentés dans un dossier."
+        ]
+      }
+    ],
+    "keywords": [
+      "Architecte avant achat appartement Paris",
+      "Étude de faisabilité appartement",
+      "Travaux après achat appartement Paris"
+    ],
+    "relatedProjects": [
+      "casa-duy",
+      "maison-kleber"
+    ]
+  },
 ];
 
 export function getArticleBySlug(slug: string) {
