@@ -7,6 +7,37 @@ import { PROJECTS } from "@/lib/projects";
 import { localizeProject } from "@/lib/projects.i18n";
 import { getDict, localizedHref, type Lang } from "@/lib/i18n";
 
+// Titre « Thème : sous-titre » → libellé discret + titre principal
+function splitHeading(h: string): { kicker?: string; title: string } {
+  const i = h.indexOf(" : ");
+  return i > 0 ? { kicker: h.slice(0, i), title: h.slice(i + 3) } : { title: h };
+}
+
+// Bloc d'images : une image pleine largeur, ou paires côte à côte (la première en pleine largeur si le nombre est impair)
+function ImageChunk({ srcs, alt }: { srcs: string[]; alt: string }) {
+  if (srcs.length === 0) return null;
+  const wide = srcs.length % 2 === 1 ? [srcs[0]] : [];
+  const pairs = srcs.slice(wide.length);
+  return (
+    <div className="pd-media">
+      {wide.map((s) => (
+        <figure className="pd-fig reveal" key={s}>
+          <img src={s} alt={alt} loading="lazy" />
+        </figure>
+      ))}
+      {pairs.length > 0 && (
+        <div className="pd-pair">
+          {pairs.map((s) => (
+            <figure className="pd-fig reveal" key={s}>
+              <img src={s} alt={alt} loading="lazy" />
+            </figure>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
 export function getProjectBySlug(slug: string) {
   return PROJECTS.find((p) => p.slug === slug && !p.wip);
 }
@@ -43,64 +74,113 @@ export default function ProjectDetail({ slug, lang }: { slug: string; lang: Lang
 
         <section className="project-body">
           <div className="wrap">
-            <a href={localizedHref("/projets", lang)} className="link-arrow reveal">
+            <a href={localizedHref("/projets", lang)} className="link-arrow pd-back reveal">
               {t.backToProjects}
             </a>
 
             {project.longSections ? (
-              <div className="project-rows reveal">
-                <div className="project-combined">
-                  <div className="project-combined-media">
-                    {[project.img, ...(project.gallery || [])].map((src, i) => (
-                      <div className="project-combined-image" key={`img-${i}`}>
-                        <img src={src} alt={project.name} loading="lazy" />
-                      </div>
-                    ))}
-                    {project.plans?.map((plan, i) => (
-                      <figure className="project-combined-image" key={`plan-${i}`}>
-                        <img src={plan.src} alt={plan.caption} loading="lazy" />
-                        <figcaption>{plan.caption}</figcaption>
-                      </figure>
-                    ))}
-                  </div>
-                  <div className="project-combined-text">
-                    {project.longSections.map((section, i) => (
-                      <div className="project-combined-section" key={i}>
-                        <h2>{section.heading}</h2>
-                        {section.paragraphs.map((para, j) => (
-                          <p key={j}>{para}</p>
+              <div className="pd">
+                {(() => {
+                  const sections = project.longSections!;
+                  const media = Array.from(new Set([project.img, ...(project.gallery || [])]));
+                  const rest = media.slice(1);
+                  const base = Math.floor(rest.length / sections.length);
+                  const extra = rest.length % sections.length;
+                  let cursor = 0;
+                  const chunks = sections.map((_, i) => {
+                    const n = base + (i < extra ? 1 : 0);
+                    const c = rest.slice(cursor, cursor + n);
+                    cursor += n;
+                    return c;
+                  });
+                  const lead = project.description?.[0] ?? project.programme;
+                  const facts: { label: string; value?: string }[] = [
+                    { label: t.projectsPage.typeLabel, value: project.type },
+                    { label: t.projectsPage.surfaceLabel, value: project.surface },
+                    { label: t.projectsPage.yearLabel, value: project.annee },
+                    { label: t.projectsPage.locationLabel, value: project.location },
+                  ];
+                  return (
+                    <>
+                      <dl className="pd-facts reveal">
+                        {facts.filter((f) => f.value).map((f) => (
+                          <div key={f.label}>
+                            <dt>{f.label}</dt>
+                            <dd>{f.value}</dd>
+                          </div>
                         ))}
-                      </div>
-                    ))}
-                  </div>
-                </div>
+                      </dl>
 
-                {(project.locationImage || project.identityTable) && (
-                  <div className="project-row">
-                    {project.locationImage && (
-                      <div className="project-row-image">
-                        <img
-                          src={project.locationImage}
-                          alt={`${project.location}`}
-                          loading="lazy"
-                        />
-                      </div>
-                    )}
-                    {project.identityTable && (
-                      <div className="project-row-text">
-                        <h2>{t.identityCard}</h2>
-                        <dl className="project-identity-inline">
-                          {project.identityTable.map((row, i) => (
-                            <div className="project-identity-row" key={i}>
-                              <dt>{row.label}</dt>
-                              <dd>{row.value}</dd>
+                      {lead && <p className="pd-lead reveal">{lead}</p>}
+
+                      <figure className="pd-fig pd-fig-first reveal">
+                        <img src={media[0]} alt={project.name} loading="eager" />
+                      </figure>
+
+                      {sections.map((section, i) => {
+                        const h = splitHeading(section.heading);
+                        return (
+                          <div key={i}>
+                            <section className="pd-chapter reveal">
+                              <div className="pd-chapter-head">
+                                <span className="pd-num">{String(i + 1).padStart(2, "0")}</span>
+                                {h.kicker && <p className="pd-kicker">{h.kicker}</p>}
+                                <h2>{h.title}</h2>
+                              </div>
+                              <div className="pd-chapter-body">
+                                {section.paragraphs.map((para, j) => (
+                                  <p key={j}>{para}</p>
+                                ))}
+                              </div>
+                            </section>
+                            <ImageChunk srcs={chunks[i]} alt={`${project.name} — ${h.kicker ?? h.title}`} />
+                          </div>
+                        );
+                      })}
+
+                      {project.plans && project.plans.length > 0 && (
+                        <div className="pd-plans reveal">
+                          <div className="section-label">
+                            <span>{t.plansLabel}</span>
+                          </div>
+                          <div className="pd-plans-grid">
+                            {project.plans.map((plan, i) => (
+                              <figure key={i}>
+                                <div className="pd-plan-img">
+                                  <img src={plan.src} alt={`${project.name} — ${plan.caption}`} loading="lazy" />
+                                </div>
+                                <figcaption>{plan.caption}</figcaption>
+                              </figure>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+
+                      {(project.locationImage || project.identityTable) && (
+                        <div className={`pd-id reveal${project.locationImage && project.identityTable ? "" : " is-single"}`}>
+                          {project.locationImage && (
+                            <figure className="pd-fig">
+                              <img src={project.locationImage} alt={project.location} loading="lazy" />
+                            </figure>
+                          )}
+                          {project.identityTable && (
+                            <div className="pd-id-card">
+                              <h2>{t.identityCard}</h2>
+                              <dl>
+                                {project.identityTable.map((row, i) => (
+                                  <div key={i}>
+                                    <dt>{row.label}</dt>
+                                    <dd>{row.value}</dd>
+                                  </div>
+                                ))}
+                              </dl>
                             </div>
-                          ))}
-                        </dl>
-                      </div>
-                    )}
-                  </div>
-                )}
+                          )}
+                        </div>
+                      )}
+                    </>
+                  );
+                })()}
               </div>
             ) : (
               <>
@@ -177,7 +257,7 @@ export default function ProjectDetail({ slug, lang }: { slug: string; lang: Lang
             )}
 
             {project.keywords && (
-              <div className="project-keywords reveal">
+              <div className="project-keywords ja-tags reveal">
                 {project.keywords.map((k, i) => (
                   <span key={i}>{k}</span>
                 ))}
@@ -187,25 +267,20 @@ export default function ProjectDetail({ slug, lang }: { slug: string; lang: Lang
         </section>
 
         {others.length > 0 && (
-          <section className="project-others">
+          <section className="pd-more">
             <div className="wrap">
               <div className="section-label reveal">
                 <span>{t.discoverAlso}</span>
               </div>
-              <div className="projects-stack reveal">
+              <div className="pd-more-grid">
                 {others.slice(0, 2).map((p) => (
-                  <a
-                    className="project-teaser"
-                    href={localizedHref(`/projets/${p.slug}`, lang)}
-                    key={p.slug}
-                  >
-                    <img src={p.img} alt={p.name} loading="lazy" />
-                    <div className="overlay" />
-                    <div className="info">
-                      <p className="cat">{p.cat}</p>
-                      <p className="name">{p.name}</p>
-                      <p className="location">{p.location}</p>
+                  <a className="pd-more-card reveal" href={localizedHref(`/projets/${p.slug}`, lang)} key={p.slug}>
+                    <div className="pd-more-media">
+                      <img src={p.img} alt={p.name} loading="lazy" />
                     </div>
+                    <p className="pd-more-cat">{p.cat}</p>
+                    <h3 className="pd-more-name">{p.name}</h3>
+                    <p className="pd-more-loc">{p.location}</p>
                   </a>
                 ))}
               </div>
