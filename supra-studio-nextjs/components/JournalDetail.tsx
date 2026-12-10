@@ -4,6 +4,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
 import Contact from "@/components/Contact";
+import JournalToc from "@/components/JournalToc";
+import ArticleProgress from "@/components/ArticleProgress";
 import { getArticleBySlug, getSortedArticles } from "@/lib/journal";
 import { localizeArticle } from "@/lib/journal.i18n";
 import { PROJECTS } from "@/lib/projects";
@@ -48,9 +50,78 @@ function renderRichText(text: string): ReactNode[] {
   });
 }
 
+
+// Typographie française : espace insécable avant « ? ! : ; » et dans les guillemets « ».
+// Évite qu'un point d'interrogation ou un deux-points se retrouve seul en début de ligne.
+function frTypo<T>(value: T, lang: Lang): T {
+  if (lang !== "fr") return value;
+  const fix = (v: unknown): unknown => {
+    if (typeof v === "string") {
+      return v.replace(/ ([?!:;»])/g, "\u00a0$1").replace(/(«) /g, "$1\u00a0");
+    }
+    if (Array.isArray(v)) return v.map(fix);
+    if (v && typeof v === "object") {
+      return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, fix(x)]));
+    }
+    return v;
+  };
+  return fix(value) as T;
+}
+
+// --- Mise en page éditoriale ---------------------------------------------------------
+// Le contenu des articles reste inchangé (paragraphes en texte simple) : la mise en forme
+// est déduite de leur structure.
+//  - dernière section dont tous les paragraphes commencent par une **question** → FAQ en accordéon ;
+//  - paragraphe commençant par une **question** et contenant un lien → encadré d'invitation ;
+//  - paragraphe entièrement en *italique* → note de bas d'article (mention légale).
+const QA_RE = /^\*\*([^*]+)\*\*\s*([\s\S]*)$/;
+
+function isFaqSection(paragraphs: string[]) {
+  return paragraphs.length >= 3 && paragraphs.every((p) => QA_RE.test(p));
+}
+
+function ArticleParagraph({ text }: { text: string }) {
+  if (/^\*[^*]+\*$/.test(text)) {
+    return <p className="ja-note">{renderRichText(text)}</p>;
+  }
+  if (QA_RE.test(text) && /\]\(/.test(text)) {
+    return (
+      <aside className="ja-callout">
+        <p>{renderRichText(text)}</p>
+      </aside>
+    );
+  }
+  return <p>{renderRichText(text)}</p>;
+}
+
+function ArticleFaq({ paragraphs }: { paragraphs: string[] }) {
+  return (
+    <div className="ja-faq">
+      {paragraphs.map((para, i) => {
+        const m = para.match(QA_RE);
+        if (!m) return null;
+        return (
+          <details className="ja-faq-item" key={i}>
+            <summary>
+              <span>{m[1]}</span>
+              <i className="ja-faq-plus" aria-hidden="true" />
+            </summary>
+            <div className="ja-faq-a">
+              <p>{renderRichText(m[2])}</p>
+            </div>
+          </details>
+        );
+      })}
+    </div>
+  );
+}
+
+// Certains anciens articles numérotent leurs titres à la main (« 1. … ») : la numérotation est désormais automatique.
+const cleanHeading = (h: string) => h.replace(/^\d+\.\s*/, "");
+
 function ArticleImage({ src, alt, caption }: { src: string; alt: string; caption?: string }) {
   return (
-    <figure className="journal-article-image">
+    <figure className="ja-fig">
       <img src={src} alt={alt} loading="lazy" />
       {caption && <figcaption>{caption}</figcaption>}
     </figure>
@@ -60,8 +131,10 @@ function ArticleImage({ src, alt, caption }: { src: string; alt: string; caption
 export default function JournalDetail({ slug, lang }: { slug: string; lang: Lang }) {
   const raw = getArticleBySlug(slug);
   if (!raw) notFound();
-  const article = localizeArticle(raw, lang);
+  const article = frTypo(localizeArticle(raw, lang), lang);
   const t = getDict(lang);
+  // La durée est stockée sous la forme « 8 min » : on n'en garde que le nombre.
+  const readingMinutes = article.readingTime?.match(/\d+/)?.[0];
 
   const others = getSortedArticles()
     .filter((a) => a.slug !== article.slug)
@@ -75,6 +148,7 @@ export default function JournalDetail({ slug, lang }: { slug: string; lang: Lang
   return (
     <>
       <ScrollReveal />
+      <ArticleProgress />
       <Header lang={lang} />
       <main>
         <section className="hero journal-hero">
@@ -90,65 +164,80 @@ export default function JournalDetail({ slug, lang }: { slug: string; lang: Lang
             <h1 className="hero-title journal-hero-title">{article.title}</h1>
             <p className="hero-sub">
               {t.journalPage.publishedOn} {formatDate(article.date, lang)}
-              {article.readingTime && <> · {article.readingTime} {t.journalPage.minRead}</>}
+              {readingMinutes && <> · {readingMinutes} {t.journalPage.minRead}</>}
             </p>
           </div>
         </section>
 
-        <section className="journal-article-body">
+        <section className="ja">
           <div className="wrap">
-            <a href={localizedHref("/journal", lang)} className="link-arrow reveal">
-              {t.journalPage.backToJournal}
-            </a>
+            <div className="ja-layout">
+              <aside className="ja-rail">
+                <a href={localizedHref("/journal", lang)} className="link-arrow">
+                  {t.journalPage.backToJournal}
+                </a>
+                {article.sections && article.sections.length >= 3 && (
+                  <JournalToc
+                    label={t.journalPage.toc}
+                    items={article.sections.map((s, i) => ({ id: `section-${i + 1}`, label: cleanHeading(s.heading) }))}
+                  />
+                )}
+              </aside>
 
-            {article.intro && (
-              <p className="journal-article-intro reveal">{renderRichText(article.intro)}</p>
-            )}
+              <article className="ja-main">
+                {article.intro && <p className="ja-lead">{renderRichText(article.intro)}</p>}
 
-            {article.sections ? (
-              <div className="journal-article-text journal-article-sections reveal">
-                {article.sections.map((section, i) => (
-                  <div className="journal-article-section" key={i}>
-                    <h2>{section.heading}</h2>
-                    {section.paragraphs.map((para, j) => (
-                      <Fragment key={j}>
-                        <p>{renderRichText(para)}</p>
-                        {section.image && section.image.afterParagraph === j && (
-                          <ArticleImage
-                            src={section.image.src}
-                            alt={section.image.caption || section.heading}
-                            caption={section.image.caption}
-                          />
-                        )}
-                      </Fragment>
+                {article.sections ? (
+                  article.sections.map((section, i) => (
+                    <section className="ja-section reveal" id={`section-${i + 1}`} key={i}>
+                      <span className="ja-num">{String(i + 1).padStart(2, "0")}</span>
+                      <h2>{cleanHeading(section.heading)}</h2>
+                      {i === article.sections!.length - 1 && isFaqSection(section.paragraphs) ? (
+                        <ArticleFaq paragraphs={section.paragraphs} />
+                      ) : (
+                        <>
+                          {section.paragraphs.map((para, j) => (
+                            <Fragment key={j}>
+                              <ArticleParagraph text={para} />
+                              {section.image && section.image.afterParagraph === j && (
+                                <ArticleImage
+                                  src={section.image.src}
+                                  alt={section.image.caption || section.heading}
+                                  caption={section.image.caption}
+                                />
+                              )}
+                            </Fragment>
+                          ))}
+                          {section.image && section.image.afterParagraph === undefined && (
+                            <ArticleImage
+                              src={section.image.src}
+                              alt={section.image.caption || section.heading}
+                              caption={section.image.caption}
+                            />
+                          )}
+                        </>
+                      )}
+                    </section>
+                  ))
+                ) : (
+                  article.content && (
+                    <div className="ja-section reveal">
+                      {article.content.map((para, i) => (
+                        <ArticleParagraph text={para} key={i} />
+                      ))}
+                    </div>
+                  )
+                )}
+
+                {article.keywords && (
+                  <div className="project-keywords ja-tags reveal">
+                    {article.keywords.map((k, i) => (
+                      <span key={i}>{k}</span>
                     ))}
-                    {section.image && section.image.afterParagraph === undefined && (
-                      <ArticleImage
-                        src={section.image.src}
-                        alt={section.image.caption || section.heading}
-                        caption={section.image.caption}
-                      />
-                    )}
                   </div>
-                ))}
-              </div>
-            ) : (
-              article.content && (
-                <div className="journal-article-text reveal">
-                  {article.content.map((para, i) => (
-                    <p key={i}>{renderRichText(para)}</p>
-                  ))}
-                </div>
-              )
-            )}
-
-            {article.keywords && (
-              <div className="project-keywords reveal">
-                {article.keywords.map((k, i) => (
-                  <span key={i}>{k}</span>
-                ))}
-              </div>
-            )}
+                )}
+              </article>
+            </div>
           </div>
         </section>
 
