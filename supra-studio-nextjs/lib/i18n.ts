@@ -256,6 +256,7 @@ export const dict = {
       typeLabel: "Type de projet",
       programmeLabel: "Programme",
       surfaceLabel: "Surface",
+      discover: "Découvrir le projet",
       yearLabel: "Année",
     },
     journalPage: {
@@ -597,6 +598,7 @@ export const dict = {
       typeLabel: "Project type",
       programmeLabel: "Programme",
       surfaceLabel: "Area",
+      discover: "Discover the project",
       yearLabel: "Year",
     },
     journalPage: {
@@ -938,6 +940,7 @@ export const dict = {
       typeLabel: "Tipo di progetto",
       programmeLabel: "Programma",
       surfaceLabel: "Superficie",
+      discover: "Scopri il progetto",
       yearLabel: "Anno",
     },
     journalPage: {
