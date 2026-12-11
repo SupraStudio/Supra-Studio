@@ -1,3 +1,4 @@
+import { planClass } from "@/lib/plan";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -21,14 +22,14 @@ function ImageChunk({ srcs, alt }: { srcs: string[]; alt: string }) {
   return (
     <div className="pd-media">
       {wide.map((s) => (
-        <figure className="pd-fig reveal" key={s}>
+        <figure className={`pd-fig reveal${planClass(s)}`} key={s}>
           <img src={s} alt={alt} loading="lazy" />
         </figure>
       ))}
       {pairs.length > 0 && (
         <div className="pd-pair">
           {pairs.map((s) => (
-            <figure className="pd-fig reveal" key={s}>
+            <figure className={`pd-fig reveal${planClass(s)}`} key={s}>
               <img src={s} alt={alt} loading="lazy" />
             </figure>
           ))}
@@ -113,7 +114,7 @@ export default function ProjectDetail({ slug, lang }: { slug: string; lang: Lang
 
                       {lead && <p className="pd-lead reveal">{lead}</p>}
 
-                      <figure className="pd-fig pd-fig-first reveal">
+                      <figure className={`pd-fig pd-fig-first reveal${planClass(media[0])}`}>
                         <img src={media[0]} alt={project.name} loading="eager" />
                       </figure>
 

@@ -1,3 +1,4 @@
+import { planClass } from "@/lib/plan";
 import { notFound } from "next/navigation";
 import { Fragment, type ReactNode } from "react";
 import Header from "@/components/Header";
@@ -121,7 +122,7 @@ const cleanHeading = (h: string) => h.replace(/^\d+\.\s*/, "");
 
 function ArticleImage({ src, alt, caption }: { src: string; alt: string; caption?: string }) {
   return (
-    <figure className="ja-fig">
+    <figure className={`ja-fig${planClass(src)}`}>
       <img src={src} alt={alt} loading="lazy" />
       {caption && <figcaption>{caption}</figcaption>}
     </figure>
