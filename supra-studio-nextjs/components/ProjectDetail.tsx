@@ -125,8 +125,16 @@ export default function ProjectDetail({ slug, lang }: { slug: string; lang: Lang
                             <section className="pd-chapter reveal">
                               <div className="pd-chapter-head">
                                 <span className="pd-num">{String(i + 1).padStart(2, "0")}</span>
-                                {h.kicker && <p className="pd-kicker">{h.kicker}</p>}
-                                <h2>{h.title}</h2>
+                                {/* Le h2 conserve le titre complet « Thème : sous-titre » (référencement) ; seul l'affichage distingue le thème. */}
+                                <h2>
+                                  {h.kicker && (
+                                    <span className="pd-kicker">
+                                      {h.kicker}
+                                      <span className="visually-hidden"> : </span>
+                                    </span>
+                                  )}
+                                  <span className="pd-h2-main">{h.title}</span>
+                                </h2>
                               </div>
                               <div className="pd-chapter-body">
                                 {section.paragraphs.map((para, j) => (

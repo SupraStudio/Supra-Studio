@@ -73,7 +73,7 @@ export default function Journal({ lang = "fr" }: { lang?: Lang }) {
                     <p className="jl-meta">
                       <span>{a.category}</span>
                     </p>
-                    <h3 className="jl-card-title">{fr(a.title, lang)}</h3>
+                    <h2 className="jl-card-title">{fr(a.title, lang)}</h2>
                     <p className="jl-card-excerpt">{fr(a.excerpt, lang)}</p>
                     <p className="jl-foot">
                       <time dateTime={a.date}>{formatDate(a.date, lang)}</time>
