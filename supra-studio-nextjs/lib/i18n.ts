@@ -92,9 +92,9 @@ export const dict = {
     servicesPage: {
       label: "Nos services",
       title: "Rénovation Appartement Paris :\nUn Accompagnement Sur-Mesure de la Conception à la Maîtrise d'Œuvre",
-      h1Title: "Architecture d'Intérieur & Paysage :\nNos Prestations Sur-Mesure",
+      h1Title: "Architecte d'Intérieur à Paris :\nNos Prestations Sur-Mesure",
       intro:
-        "Supra Studio réunit des compétences en architecture d'intérieur et en architecture paysagère, enrichies par une formation et une expérience en conception architecturale. Quatre missions complémentaires, mobilisables ensemble ou séparément selon les besoins de votre projet.",
+        "Supra Studio est un studio d'architecture d'intérieur et de paysage à Paris, qui conçoit et suit la rénovation d'appartements et de maisons. Notre équipe réunit des compétences en architecture d'intérieur et en architecture paysagère, enrichies par une formation et une expérience en conception architecturale. Quatre missions complémentaires, mobilisables ensemble ou séparément selon les besoins de votre projet.",
       steps: [
         {
           num: "01",
@@ -315,9 +315,9 @@ export const dict = {
     },
     meta: {
       home: {
-        title: "Supra Studio | Architecte d'intérieur Paris | Paysagiste Paris",
+        title: "Architecte d'intérieur à Paris & paysagiste | Supra Studio",
         description:
-          "Architecte d'intérieur et paysagiste à Paris : rénovation, maisons neuves et jardins sur-mesure. Duo franco-italien, entre Paris, Bordeaux et Rome.",
+          "Architecte d'intérieur et paysagiste à Paris : conception, plans et suivi de chantier pour votre appartement ou votre maison. Duo franco-italien.",
       },
       studio: {
         title: "Le Studio — Supra Studio | Architecte d'intérieur & Paysagiste Paris",
@@ -325,9 +325,9 @@ export const dict = {
           "Supra Studio, atelier d'architecture d'intérieur et de paysage fondé par un duo franco-italien, entre Paris, Bordeaux et Rome. Découvrez notre vision, notre équipe et nos valeurs.",
       },
       services: {
-        title: "Nos Services — Supra Studio | Architecture d'intérieur & Paysage",
+        title: "Architecte d'intérieur à Paris : nos services | Supra Studio",
         description:
-          "Visite conseil, faisabilité, conception, suivi de travaux : découvrez notre méthode d'accompagnement complète, de la première rencontre à la livraison de votre projet.",
+          "Architecte d'intérieur à Paris : visite conseil, faisabilité, conception et suivi de travaux. Une méthode claire, de la première rencontre à la livraison.",
       },
       projects: {
         title: "Nos Projets — Supra Studio | Architecture d'intérieur & Paysage",

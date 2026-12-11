@@ -91,7 +91,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Chez Supra Studio, nous abordons chaque projet avec une conviction simple : la lumière et la justesse des matériaux suffisent, la plupart du temps, à transformer un lieu — sans artifice ni superflu. Notre studio, fondé par un duo franco-italien, réunit une double compétence en architecture d'intérieur et en architecture paysagère, une combinaison rare qui nous permet de penser vos espaces intérieurs et extérieurs comme un tout cohérent, plutôt que comme deux projets séparés.",
           "Concrètement, notre accompagnement se déroule en quatre étapes claires : une **visite conseil** pour comprendre votre espace et vos besoins avant tout engagement, une étude de **faisabilité** technique et budgétaire, une phase de **conception** où plans, volumes et matières prennent forme, puis un **suivi de travaux** rigoureux jusqu'à la livraison — avec notre réseau d'artisans et d'entreprises locales, choisis avec la même exigence à chaque projet.",
           "Basés entre Paris, Bordeaux et Rome, nous privilégions les matériaux naturels, les lignes épurées et une approche écoresponsable, pour des intérieurs sensibles et durables plutôt que suivant une mode passagère. Que votre projet soit une rénovation d'appartement, la conception d'une maison neuve ou l'aménagement d'un jardin, notre studio vous accompagne de la première esquisse à la réception du chantier.",
-          "**Vous avez un projet de rénovation ou d'aménagement intérieur à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une première visite conseil, ou [contactez-nous](/contact) pour en discuter.",
+          "**Vous avez un projet de rénovation ou d'aménagement intérieur à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une première visite conseil, ou [contactez-nous](/contact) pour en discuter. Découvrez [notre accompagnement d'architecte d'intérieur à Paris](/services).",
         ],
         image: {
           src: "/assets/images/paul-beatrice-fondateurs-supra-studio.jpg",
@@ -171,7 +171,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "Concevoir votre projet In & Out avec le Studio",
         paragraphs: [
           "Que ce soit pour la restructuration d'un appartement avec terrasse à Paris ou la conception d'une résidence principale, l'alliance de l'architecture d'intérieur et du design paysager est la clé d'un habitat d'exception.",
-          "**Vous rêvez d'un lieu où l'intérieur et le jardin ne font qu'un ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour en discuter, ou [contactez-nous](/contact) pour nous présenter votre projet.",
+          "**Vous rêvez d'un lieu où l'intérieur et le jardin ne font qu'un ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour en discuter, ou [contactez-nous](/contact) pour nous présenter votre projet. Notre méthode, de la première visite à la livraison, est présentée dans [nos services](/services).",
         ],
       },
     ],
@@ -246,7 +246,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "Confiez votre rooftop aux experts du Studio",
         paragraphs: [
           "De la vérification des autorisations copropriété/urbanisme jusqu'à la plantation des dernières essences, notre équipe conçoit des terrasses d'exception sur-mesure.",
-          "**Vous rêvez d'un rooftop ou d'une terrasse végétalisée sur-mesure ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour étudier la faisabilité de votre projet, ou [contactez-nous](/contact) pour nous en dire plus.",
+          "**Vous rêvez d'un rooftop ou d'une terrasse végétalisée sur-mesure ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour étudier la faisabilité de votre projet, ou [contactez-nous](/contact) pour nous en dire plus. Pour mieux connaître notre façon de travailler, voyez [nos services d'architecte d'intérieur à Paris](/services).",
         ],
       },
     ],
@@ -320,7 +320,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "Votre projet de rénovation avec notre Studio",
         paragraphs: [
           "Notre studio d'architecture d'intérieur accompagne les propriétaires exigeants dans la restructuration globale et la valorisation d'appartements d'exception.",
-          "**Vous souhaitez rénover un appartement ancien ou haussmannien ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une première visite conseil, ou [contactez-nous](/contact) pour en discuter.",
+          "**Vous souhaitez rénover un appartement ancien ou haussmannien ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une première visite conseil, ou [contactez-nous](/contact) pour en discuter. Le détail de nos missions se trouve sur la page [Services](/services).",
         ],
       },
     ],
@@ -394,7 +394,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "Votre projet d'agencement sur-mesure avec le Studio",
         paragraphs: [
           "Chaque cuisine dessinée par notre studio est une création unique, conçue sur-mesure en collaboration avec nos artisans ébénistes et marbriers.",
-          "**Vous imaginez une cuisine ouverte sur-mesure pour votre pièce de vie ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour en discuter, ou [contactez-nous](/contact) pour nous présenter votre projet.",
+          "**Vous imaginez une cuisine ouverte sur-mesure pour votre pièce de vie ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour en discuter, ou [contactez-nous](/contact) pour nous présenter votre projet. Notre [accompagnement d'architecte d'intérieur à Paris](/services) couvre chaque étape, de la conception à la livraison.",
         ],
       },
     ],
@@ -462,7 +462,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "Créer votre cocon privé avec notre Studio",
         paragraphs: [
           "De la redistribution des volumes jusqu'au choix du moindre textile, notre équipe d'architectes d'intérieur conçoit des suites parentales d'exception adaptées à votre rythme de vie.",
-          "**Vous rêvez d'une suite parentale sur-mesure ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour en discuter, ou [contactez-nous](/contact) pour nous présenter votre projet.",
+          "**Vous rêvez d'une suite parentale sur-mesure ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour en discuter, ou [contactez-nous](/contact) pour nous présenter votre projet. Retrouvez [notre démarche et nos missions](/services).",
         ],
       },
     ],
@@ -530,7 +530,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "Confier votre projet de rénovation globale au Studio",
         paragraphs: [
           "Que vous veniez d'acquérir un bien à restructurer ou que vous souhaitiez métamorphoser votre résidence actuelle, notre agence d'architecture d'intérieur conçoit des projets sur-mesure façonnés pour durer.",
-          "**Vous avez un projet de rénovation globale ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une première visite conseil, ou [contactez-nous](/contact) pour en discuter.",
+          "**Vous avez un projet de rénovation globale ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une première visite conseil, ou [contactez-nous](/contact) pour en discuter. Découvrez [notre accompagnement d'architecte d'intérieur à Paris](/services).",
         ],
         image: {
           src: "/assets/images/renovation-globale-maitrise-oeuvre-architecte-client.jpg",
@@ -603,7 +603,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "Faire dialoguer votre lieu avec l'architecture avec le Studio",
         paragraphs: [
           "Notre studio aborde chaque projet avec la rigueur de l'architecte et la sensibilité du designer, pour bâtir des espaces sur-mesure où chaque détail trouve sa justification.",
-          "**Vous avez une vision pour votre espace ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour en discuter, ou [contactez-nous](/contact) pour nous présenter votre projet.",
+          "**Vous avez une vision pour votre espace ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour en discuter, ou [contactez-nous](/contact) pour nous présenter votre projet. Notre méthode, de la première visite à la livraison, est présentée dans [nos services](/services).",
         ],
       },
     ],
@@ -696,7 +696,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         paragraphs: [
           "L'utilisation des matériaux biosourcés représente une évolution majeure dans les métiers de l'architecture, de l'architecture intérieure et du paysage. Plus qu'une simple tendance écologique, ils offrent une nouvelle manière de concevoir les espaces : une architecture attentive aux ressources, aux usages et aux sensations.",
           "Chez Supra Studio, nous intégrons cette réflexion dans nos projets en recherchant un équilibre entre design contemporain, qualité des matériaux et respect de l'environnement. Une architecture durable n'est pas seulement une architecture qui consomme moins : c'est une architecture qui crée des lieux plus agréables, plus justes et plus durables dans le temps.",
-          "**Vous portez un projet intégrant des matériaux naturels ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une première visite conseil, ou [contactez-nous](/contact) pour en discuter.",
+          "**Vous portez un projet intégrant des matériaux naturels ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une première visite conseil, ou [contactez-nous](/contact) pour en discuter. Pour mieux connaître notre façon de travailler, voyez [nos services d'architecte d'intérieur à Paris](/services).",
         ],
       },
       {
@@ -772,7 +772,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         paragraphs: [
           "Chaque projet étant singulier, nous ne proposons pas de grille tarifaire figée. Notre première étape est toujours une visite-conseil sur place, qui nous permet d'évaluer l'état du bâti, la complexité technique du projet et l'ampleur réelle de la mission souhaitée — de la simple conception à l'accompagnement complet jusqu'à la livraison du chantier. Sur cette base, nous établissons un devis personnalisé et détaillé, avant tout engagement de votre part.",
           "Cette approche nous permet d'ajuster nos honoraires à la réalité de chaque lieu plutôt que d'appliquer un forfait générique — dans la continuité de notre conviction qu'un projet réussi se construit sur une lecture précise du bâti, avant toute question de budget.",
-          "**Vous préparez un projet de rénovation à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter.",
+          "**Vous préparez un projet de rénovation à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter. Le détail de nos missions se trouve sur la page [Services](/services).",
         ],
       },
       {
@@ -855,7 +855,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "Comment nous abordons un projet de studio chez Supra Studio",
         paragraphs: [
           "Un studio de 30 m² n'est jamais un \"petit projet\" au sens propre : c'est souvent l'exercice le plus exigeant en architecture intérieure, où chaque décision de plan a des répercussions sur l'ensemble de l'espace. Notre approche commence, comme pour tout projet, par une visite-conseil sur place, pour évaluer la configuration existante, la lumière, les contraintes techniques et les usages prioritaires du futur habitant. Nous concevons ensuite un plan et un agencement sur mesure — mobilier, rangements, cuisine, salle d'eau — pensés comme un ensemble cohérent plutôt que comme une succession de meubles achetés séparément.",
-          "**Vous préparez l'aménagement d'un studio à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter.",
+          "**Vous préparez l'aménagement d'un studio à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter. Notre [accompagnement d'architecte d'intérieur à Paris](/services) couvre chaque étape, de la conception à la livraison.",
         ],
       },
       {
@@ -964,7 +964,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         paragraphs: [
           "La transformation d'un 2 pièces en 3 pièces à Paris est avant tout un exercice d'équilibre. Il faut trouver la bonne répartition entre chambre, séjour, cuisine, rangements et circulations, optimiser les mètres carrés sans donner l'impression d'un appartement surchargé, et créer une nouvelle pièce tout en conservant lumière, perspectives et confort. Chaque appartement possède ses propres contraintes et son propre potentiel : il n'existe donc pas de plan type pour passer de deux à trois pièces.",
           "Chez Supra Studio, nous abordons ce type de projet comme une véritable démarche d'architecture intérieure : analyse de l'existant, étude de faisabilité, recherche de plusieurs scénarios d'aménagement, conception du plan et travail sur les matériaux, la lumière et le mobilier sur mesure. L'objectif est simple : faire mieux avec l'espace existant, plutôt que simplement faire entrer davantage de pièces.",
-          "**Votre appartement parisien ne correspond plus à votre mode de vie ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter.",
+          "**Votre appartement parisien ne correspond plus à votre mode de vie ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter. Retrouvez [notre démarche et nos missions](/services).",
         ],
       },
       {
@@ -1052,7 +1052,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "Comment nous abordons un projet de cuisine ouverte chez Supra Studio",
         paragraphs: [
           "Chez Supra Studio, l'aménagement d'une cuisine ouverte commence toujours par une lecture précise des usages du foyer et des contraintes techniques du logement, avant toute question de matériaux ou de style. Nous étudions la circulation, le dimensionnement de l'îlot ou de la péninsule, les solutions de ventilation adaptées, et l'agencement sur mesure des rangements, pour une cuisine qui reste confortable au quotidien autant qu'élégante lors d'une réception.",
-          "**Vous envisagez d'ouvrir votre cuisine sur votre séjour ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter.",
+          "**Vous envisagez d'ouvrir votre cuisine sur votre séjour ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter. Découvrez [notre accompagnement d'architecte d'intérieur à Paris](/services).",
         ],
       },
       {
@@ -1142,7 +1142,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "Comment nous abordons un projet de duplex chez Supra Studio",
         paragraphs: [
           "Un duplex se pense dans sa globalité, jamais niveau par niveau. Notre approche commence par une visite-conseil sur place pour évaluer la structure existante, la lumière naturelle à chaque niveau et les usages prioritaires du foyer. Nous étudions ensuite plusieurs scénarios d'implantation pour l'escalier, le dosage entre double hauteur et surface utile, et l'agencement sur mesure du niveau sous combles, avant de figer une conception qui met en valeur ce que seul un duplex peut offrir.",
-          "**Vous envisagez d'aménager ou de rénover un duplex à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter.",
+          "**Vous envisagez d'aménager ou de rénover un duplex à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter. Notre méthode, de la première visite à la livraison, est présentée dans [nos services](/services).",
         ],
       },
       {
@@ -1220,7 +1220,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Comment nous abordons un projet de paysage soumis au PLU bioclimatique chez Supra Studio",
         paragraphs: [
           "Chez Supra Studio, chaque projet de paysage à Paris commence par une vérification des règles applicables à la parcelle concernée — pleine terre, espaces libres de construction, éventuelles protections patrimoniales ou végétales — avant même d'esquisser un plan. Cette étape technique, souvent sous-estimée, conditionne pourtant l'ensemble du projet : elle permet de concevoir un jardin ou un espace extérieur qui respecte le cadre réglementaire dès la conception, plutôt que de devoir le corriger a posteriori.",
-          "**Vous envisagez un projet de jardin, de cour ou de toiture végétalisée à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter.",
+          "**Vous envisagez un projet de jardin, de cour ou de toiture végétalisée à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter. Pour mieux connaître notre façon de travailler, voyez [nos services d'architecte d'intérieur à Paris](/services).",
         ],
       },
       {
@@ -1304,7 +1304,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "Comment nous établissons nos honoraires chez Supra Studio",
         paragraphs: [
           "Chez Supra Studio, chaque devis est construit sur mesure, après une première visite du bien et un échange approfondi sur les attentes du projet. Nous détaillons systématiquement le périmètre exact de notre mission — conception, sélection des matériaux, coordination de chantier — ainsi que le mode de calcul retenu, afin que chaque client dispose d'une vision budgétaire claire dès le démarrage du projet.",
-          "**Vous envisagez un projet de rénovation ou d'aménagement intérieur à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour un premier échange, ou [contactez-nous](/contact) pour obtenir un devis personnalisé.",
+          "**Vous envisagez un projet de rénovation ou d'aménagement intérieur à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour un premier échange, ou [contactez-nous](/contact) pour obtenir un devis personnalisé. Le détail de nos missions se trouve sur la page [Services](/services).",
         ],
       },
       {
@@ -1397,7 +1397,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "Comment nous établissons un budget de travaux chez Supra Studio",
         paragraphs: [
           "Chez Supra Studio, l'établissement d'un budget de travaux ne se limite jamais à l'application d'un prix au m² théorique. Notre première visite sur place nous permet d'évaluer précisément l'état du bâti, d'identifier les postes qui nécessiteront une reprise complète (réseaux, structure, isolation) et ceux qui pourront être conservés, puis de faire chiffrer chaque poste par les entreprises avec lesquelles nous travaillons régulièrement. Cette méthode permet d'obtenir un budget réaliste et détaillé, poste par poste, avant tout engagement de votre part.",
-          "**Vous préparez un projet de rénovation à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour évaluer le budget de votre projet.",
+          "**Vous préparez un projet de rénovation à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour évaluer le budget de votre projet. Notre [accompagnement d'architecte d'intérieur à Paris](/services) couvre chaque étape, de la conception à la livraison.",
         ],
       },
       {
@@ -1481,7 +1481,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "L'approche de Supra Studio",
         paragraphs: [
           "Chez Supra Studio, chaque projet commence par une conversation, bien avant le premier croquis. Comprendre comment vous vivez, ce qui vous pèse dans votre logement actuel, ce à quoi vous ne voulez surtout pas renoncer : cette phase d'écoute conditionne toutes les décisions qui suivront. Notre rôle n'est pas de vous proposer un style qui nous est propre et que nous dupliquerions d'un projet à l'autre, mais de concevoir, à partir de votre identité et des contraintes réelles de votre bien, un intérieur qui vous ressemble durablement.",
-          "**Vous envisagez un projet de rénovation ou d'aménagement à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour un premier échange, ou [contactez-nous](/contact) pour en discuter.",
+          "**Vous envisagez un projet de rénovation ou d'aménagement à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour un premier échange, ou [contactez-nous](/contact) pour en discuter. Retrouvez [notre démarche et nos missions](/services).",
         ],
       },
       {
@@ -1578,7 +1578,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "L'approche de Supra Studio",
         paragraphs: [
           "Chez Supra Studio, chaque projet d'optimisation commence par une visite du logement et une lecture attentive de la façon dont il est habité. Nous identifions les volumes sous-utilisés, les circulations à rééquilibrer et les recoins à valoriser, avant de proposer un plan qui améliore l'usage sans bouleverser la structure lorsque ce n'est pas nécessaire. Notre rôle est de vous montrer que votre appartement contient souvent plus de place que vous ne l'imaginiez.",
-          "**Vous avez le sentiment de manquer de place dans votre appartement ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter.",
+          "**Vous avez le sentiment de manquer de place dans votre appartement ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter. Découvrez [notre accompagnement d'architecte d'intérieur à Paris](/services).",
         ],
       },
       {
@@ -1676,7 +1676,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "L'approche de Supra Studio",
         paragraphs: [
           "Chez Supra Studio, nous considérons que la qualité d'une rénovation se mesure à ce que l'on ne voit pas. Nous établissons les budgets en commençant par les réseaux, l'étanchéité et les supports, et en réservant les arbitrages aux postes qui peuvent évoluer. Lors du suivi de chantier, nous veillons à examiner les ouvrages aux étapes clés, notamment avant que les cloisons et les sols ne se referment sur eux.",
-          "**Vous préparez une rénovation à Paris et souhaitez construire un budget solide ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter.",
+          "**Vous préparez une rénovation à Paris et souhaitez construire un budget solide ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter. Notre méthode, de la première visite à la livraison, est présentée dans [nos services](/services).",
         ],
       },
       {
@@ -1782,7 +1782,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "**Le dépôt et le suivi de l'instruction** : échanges avec le service instructeur, réponse aux demandes de pièces et, si besoin, dialogue avec l'ABF.",
           "**Le suivi jusqu'à la fin des travaux** : affichage, cohérence du chantier avec l'autorisation obtenue et déclaration d'achèvement.",
           "Notre rôle est de transformer une démarche perçue comme un obstacle en une étape maîtrisée, dont le calendrier est intégré au planning du projet.",
-          "**Vous envisagez des travaux à Paris et vous vous demandez si une autorisation est nécessaire ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter. Pour situer ces démarches dans un projet global, nos articles sur [le coût d'une rénovation d'appartement à Paris](/journal/cout-renovation-appartement-paris-budget-complet) et sur [la transformation d'un deux-pièces en trois-pièces](/journal/transformer-2-pieces-en-3-pieces-paris) vous donneront des repères complémentaires.",
+          "**Vous envisagez des travaux à Paris et vous vous demandez si une autorisation est nécessaire ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter. Pour situer ces démarches dans un projet global, nos articles sur [le coût d'une rénovation d'appartement à Paris](/journal/cout-renovation-appartement-paris-budget-complet) et sur [la transformation d'un deux-pièces en trois-pièces](/journal/transformer-2-pieces-en-3-pieces-paris) vous donneront des repères complémentaires. Pour mieux connaître notre façon de travailler, voyez [nos services d'architecte d'intérieur à Paris](/services).",
           "*Les informations de cet article sont indicatives et reflètent les règles en vigueur à la date de publication. Chaque projet doit être vérifié auprès du service d'urbanisme de la Ville de Paris.*"
         ]
       },
@@ -1889,7 +1889,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         "paragraphs": [
           "Chez Supra Studio, nous abordons la rénovation énergétique comme une composante du projet d'architecture, et non comme une liste de travaux techniques à ajouter après coup. Concrètement, nous commençons par une visite sur place pour comprendre le bâtiment, l'orientation, les contraintes de copropriété et vos usages. Nous construisons ensuite un scénario qui conjugue confort thermique, qualité de l'espace et respect du patrimoine : une isolation intégrée à l'agencement, des fenêtres restaurées ou remplacées avec le bon dessin, des protections solaires pensées avec l'esthétique du lieu.",
           "Nous préparons les plans et les pièces nécessaires aux démarches, nous vous aidons à présenter le dossier à la copropriété, nous coordonnons les entreprises et nous suivons le chantier jusqu'à la réception. L'objectif est un appartement plus confortable, plus sobre en énergie, et qui conserve ce qui fait son caractère.",
-          "**Vous envisagez des travaux d'amélioration énergétique dans un appartement ancien ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter. Pour situer ces travaux dans un budget global, notre article sur [le coût d'une rénovation d'appartement à Paris](/journal/cout-renovation-appartement-paris-budget-complet) vous donnera des repères.",
+          "**Vous envisagez des travaux d'amélioration énergétique dans un appartement ancien ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter. Pour situer ces travaux dans un budget global, notre article sur [le coût d'une rénovation d'appartement à Paris](/journal/cout-renovation-appartement-paris-budget-complet) vous donnera des repères. Le détail de nos missions se trouve sur la page [Services](/services).",
           "*Les informations de cet article sont indicatives et reflètent les règles en vigueur à la date de publication. Chaque projet doit être vérifié selon la situation du bâtiment, le règlement de copropriété et les règles d'urbanisme de la Ville de Paris.*"
         ]
       },
@@ -1983,7 +1983,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         "paragraphs": [
           "Chez Supra Studio, nous commençons par une visite sur place : relevé du volume, lecture de la charpente, étude de la lumière et de l'orientation, vérification des documents de copropriété. Nous évaluons ensuite ce que les combles peuvent devenir, en tenant compte de votre usage, de votre budget et des contraintes réglementaires.",
           "Nous concevons l'ensemble : plans, agencement sur mesure, choix des matériaux, traitement de l'isolation et du confort d'été, intégration de l'escalier. Nous préparons les dossiers d'autorisation et la présentation à la copropriété, puis nous coordonnons les entreprises et suivons le chantier jusqu'à la réception.",
-          "**Vous avez des combles à aménager à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter. Pour situer ce projet dans un budget global, notre article sur [le coût d'une rénovation d'appartement à Paris](/journal/cout-renovation-appartement-paris-budget-complet) vous donnera des repères.",
+          "**Vous avez des combles à aménager à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite-conseil, ou [contactez-nous](/contact) pour en discuter. Pour situer ce projet dans un budget global, notre article sur [le coût d'une rénovation d'appartement à Paris](/journal/cout-renovation-appartement-paris-budget-complet) vous donnera des repères. Notre [accompagnement d'architecte d'intérieur à Paris](/services) couvre chaque étape, de la conception à la livraison.",
           "*Les informations de cet article sont indicatives et reflètent les règles en vigueur à la date de publication. Chaque projet doit être vérifié selon la configuration des lieux, le règlement de copropriété et les règles d'urbanisme de la Ville de Paris.*"
         ]
       },
@@ -2091,7 +2091,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         "paragraphs": [
           "Chez Supra Studio, nous accompagnons les acheteurs avant, pendant et après l'acquisition. Nous pouvons visiter le bien avec vous, lire le règlement de copropriété et les procès-verbaux d'assemblée générale, identifier les contraintes structurelles, puis vous donner un avis clair sur la faisabilité de votre projet.",
           "Si le bien vous convient, nous poursuivons avec une mission de faisabilité : relevé, scénarios d'aménagement, estimation budgétaire et vérification des autorisations. Une fois l'achat conclu, nous prenons le relais pour la conception, les dossiers, la consultation des entreprises et le suivi du chantier.",
-          "**Vous visitez un appartement à Paris et vous envisagez des travaux ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour en parler avant de vous engager, ou [contactez-nous](/contact) pour organiser une visite. Pour comprendre notre approche, notre article [Pourquoi faire appel à un architecte d'intérieur à Paris](/journal/pourquoi-faire-appel-architecte-interieur-paris) la présente en détail.",
+          "**Vous visitez un appartement à Paris et vous envisagez des travaux ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour en parler avant de vous engager, ou [contactez-nous](/contact) pour organiser une visite. Pour comprendre notre approche, notre article [Pourquoi faire appel à un architecte d'intérieur à Paris](/journal/pourquoi-faire-appel-architecte-interieur-paris) la présente en détail. Retrouvez [notre démarche et nos missions](/services).",
           "*Les informations de cet article sont indicatives et reflètent les règles en vigueur à la date de publication. Pour toute question juridique sur la vente ou la copropriété, rapprochez-vous de votre notaire. Chaque projet doit être vérifié selon la situation du bien, le règlement de copropriété et les règles d'urbanisme de la Ville de Paris.*"
         ]
       },

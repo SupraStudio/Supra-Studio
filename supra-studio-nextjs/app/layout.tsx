@@ -4,9 +4,9 @@ import CookieConsent from "@/components/CookieConsent";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.suprastudio.fr"),
-  title: "Supra Studio | Architecte d'intérieur Paris | Paysagiste Paris",
+  title: "Architecte d'intérieur à Paris & paysagiste | Supra Studio",
   description:
-    "Architecte d'intérieur et paysagiste à Paris : rénovation, maisons neuves et jardins sur-mesure. Duo franco-italien, entre Paris, Bordeaux et Rome.",
+    "Architecte d'intérieur et paysagiste à Paris : conception, plans et suivi de chantier pour votre appartement ou votre maison. Duo franco-italien.",
   keywords: [
     "architecte d'intérieur Paris",
     "paysagiste Paris",
@@ -15,9 +15,9 @@ export const metadata: Metadata = {
     "aménagement intérieur sur-mesure",
   ],
   openGraph: {
-    title: "Supra Studio | Architecte d'intérieur Paris | Paysagiste Paris",
+    title: "Architecte d'intérieur à Paris & paysagiste | Supra Studio",
     description:
-      "Architecte d'intérieur et paysagiste à Paris : rénovation, maisons neuves et jardins sur-mesure, entre Paris, Bordeaux et Rome.",
+      "Architecte d'intérieur et paysagiste à Paris : conception, plans et suivi de chantier pour votre appartement ou votre maison. Duo franco-italien.",
     url: "https://www.suprastudio.fr",
     siteName: "Supra Studio",
     locale: "fr_FR",
