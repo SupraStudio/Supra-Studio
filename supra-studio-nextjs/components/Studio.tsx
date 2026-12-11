@@ -3,7 +3,7 @@ import { getDict, localizedHref, type Lang } from "@/lib/i18n";
 export default function Studio({ full = false, lang = "fr" }: { full?: boolean; lang?: Lang }) {
   const t = getDict(lang);
   return (
-    <section className="studio" id="studio">
+    <section className={`studio${full ? " studio-full" : ""}`} id="studio">
       <div className="wrap studio-grid">
         <div className={`studio-media-wrap reveal${full ? " studio-duo" : ""}`}>
           <div className="studio-media">

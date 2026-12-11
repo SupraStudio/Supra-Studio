@@ -2506,3 +2506,30 @@ button { font-family: inherit; cursor: pointer; }
 @media (max-width: 860px) {
   .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 64px; }
 }
+
+
+/* ============================================
+   PAGE STUDIO (ordinateur) : deux colonnes strictes, alignées sur toute la page
+   Colonne gauche = intitulés et photos, colonne droite = textes (même axe que « Artisans » / « Valeurs » et le contact)
+   ============================================ */
+.vision { padding: clamp(72px, 9vw, 128px) 0 clamp(72px, 9vw, 128px); }
+.vision-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 6vw, 90px); align-items: start; }
+.vision-grid .section-label { margin: 0; padding-top: 6px; }
+.vision-text { max-width: 36em; font-size: 17.5px; line-height: 1.85; font-weight: 300; }
+.studio-full { padding-top: 0; padding-bottom: clamp(72px, 9vw, 128px); }
+.studio-full .studio-grid { grid-template-columns: 1fr 1fr; gap: clamp(30px, 6vw, 90px); align-items: start; }
+.studio-full .studio-text { padding-top: 0; }
+.studio-full .studio-text .section-label { padding-top: 6px; }
+.studio-full .studio-text p { font-size: 17px; line-height: 1.8; font-weight: 300; max-width: 36em; }
+@media (max-width: 860px) {
+  .vision { padding: 56px 0; }
+  .vision-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .studio-full .studio-grid { grid-template-columns: minmax(0, 1fr); }
+  .studio-full { padding-bottom: 72px; }
+}
+
+/* Accueil mobile : le manifeste est encadré par deux filets pour ne pas « flotter » */
+@media (max-width: 860px) {
+  .intro-quote { padding-top: 22px; border-top: 1px solid var(--bleu-line); font-size: clamp(25px, 7vw, 32px); line-height: 1.22; text-wrap: pretty; }
+  .intro-grid { gap: 26px; }
+}
