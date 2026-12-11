@@ -29,9 +29,14 @@ export default function Hero({ lang = "fr" }: { lang?: Lang }) {
         </h1>
         <div className="hero-foot">
           <p className="hero-sub">{t.home.heroSub}</p>
-          <a href={localizedHref("/studio", lang)} className="btn btn-light">
-            {t.discoverStudio}
-          </a>
+          <div className="hero-actions">
+            <a href="#contact" className="btn btn-ivory">
+              {t.heroCta}
+            </a>
+            <a href={localizedHref("/studio", lang)} className="btn btn-light">
+              {t.discoverStudio}
+            </a>
+          </div>
         </div>
       </div>
     </section>

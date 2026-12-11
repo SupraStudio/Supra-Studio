@@ -9,6 +9,7 @@ import SplitTwo from "@/components/SplitTwo";
 import Services from "@/components/Services";
 import Reviews from "@/components/Reviews";
 import Contact from "@/components/Contact";
+import LatestJournal from "@/components/LatestJournal";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
 import type { Metadata } from "next";
@@ -30,7 +31,8 @@ export default function Home() {
         <Studio lang="it" />
         <SplitTwo lang="it" compact />
         <Services lang="it" />
-        <Reviews lang="it" ids={["margot-cohen", "antonella-de-ninno", "brian-duy-nguyen"]} variant="grid" />
+        <Reviews lang="it" ids={["margot-cohen", "louis-guiter", "henri", "antonella-de-ninno"]} variant="row" />
+        <LatestJournal lang="it" />
         <Contact lang="it" />
       </main>
       <Footer lang="it" />

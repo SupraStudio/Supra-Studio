@@ -41,7 +41,7 @@ export default function Reviews({
   /** IDs des avis à afficher (voir lib/reviews.ts). Par défaut : les 3 premiers. */
   ids?: string[];
   /** Réservé pour un léger ajustement d'espacement selon le placement. */
-  variant?: "grid" | "compact";
+  variant?: "grid" | "compact" | "row";
   /** Permet de personnaliser le H2 selon la page (sinon libellé générique). */
   title?: string;
   showBadge?: boolean;
@@ -82,6 +82,22 @@ export default function Reviews({
           )}
         </div>
 
+        {variant === "row" ? (
+          <div className="review-row reveal">
+            {reviews.map((r) => (
+              <figure className="review-card" key={r.id}>
+                <Stars rating={r.rating} />
+                <blockquote>
+                  <p>{r.quote}</p>
+                </blockquote>
+                <figcaption>
+                  <span className="review-author">{r.author}</span>
+                  {r.context && <span className="review-context">{r.context}</span>}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        ) : (
         <div className="review-carousel reveal">
           {reviews.map((r, i) => (
             <figure
@@ -116,6 +132,7 @@ export default function Reviews({
             </div>
           )}
         </div>
+        )}
 
         <a
           href={GOOGLE_REVIEWS_URL}
