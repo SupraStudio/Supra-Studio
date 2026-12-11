@@ -2440,14 +2440,6 @@ button { font-family: inherit; cursor: pointer; }
 .stat-label { font-size: 11.5px; letter-spacing: .16em; color: var(--bleu); font-weight: 500; line-height: 1.6; max-width: 26em; }
 
 /* ============================================
-   PROJET EN COURS — visuel monochrome bleu (rend le flou volontaire, aucune image « ratée »)
-   ============================================ */
-.project-teaser.is-wip, .pj-item.is-wip .pj-media { background: var(--bleu); }
-.project-teaser.is-wip img, .pj-item.is-wip .pj-media img { filter: grayscale(1) contrast(1.12) brightness(1.08); mix-blend-mode: screen; }
-.project-teaser.is-wip .overlay { background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,20,120,.55) 100%); }
-.wip-badge { font-weight: 500; letter-spacing: .14em; background: var(--ivoire); }
-
-/* ============================================
    ACCUEIL — avis clients : 4 colonnes éditoriales
    ============================================ */
 .review-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(28px, 3vw, 48px); margin-top: clamp(28px, 3.5vw, 48px); }
@@ -2478,3 +2470,39 @@ button { font-family: inherit; cursor: pointer; }
 .stat-figure { font-size: clamp(26px, 2.9vw, 40px); }
 .stat:first-child { padding-left: 0; }
 .review-card figcaption { min-height: 68px; }
+
+
+/* ============================================
+   CORRECTIFS MOBILE + RESPIRATION ENTRE LES GRANDES PARTIES
+   ============================================ */
+/* Manifeste : paragraphes toujours l'un au-dessus de l'autre sur mobile/tablette */
+@media (max-width: 860px) {
+  .intro-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; align-items: start; }
+  .intro-text { padding-top: 20px; }
+}
+/* Chiffres : colonne unique, tous alignés sur la marge de la page */
+@media (max-width: 780px) {
+  .stat, .stat:first-child { padding: 34px 0; border-left: none; }
+  .stat + .stat { border-top: 1px solid var(--bleu-line); }
+  .stat-figure { font-size: clamp(28px, 8vw, 36px); }
+}
+
+/* Plus d'air entre les grandes sections de l'accueil et du studio */
+.intro { padding-bottom: clamp(80px, 9vw, 136px); }
+.expertise { padding: clamp(80px, 10vw, 144px) 0; }
+.projects { padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(88px, 11vw, 168px); }
+.studio { padding-top: clamp(88px, 11vw, 168px); }
+.services { padding-top: clamp(48px, 6vw, 88px); padding-bottom: clamp(88px, 11vw, 168px); }
+.reviews { margin-top: 0; padding-top: clamp(24px, 4vw, 56px); padding-bottom: clamp(88px, 11vw, 168px); }
+.reviews-compact { margin-top: clamp(48px, 6vw, 88px); }
+.latest { padding-top: clamp(24px, 4vw, 56px); padding-bottom: clamp(88px, 11vw, 168px); }
+
+/* Page Journal : plus d'espace entre les articles */
+.jl-grid { row-gap: clamp(72px, 8vw, 120px); }
+.jl-featured { padding-bottom: clamp(64px, 8vw, 112px); }
+@media (max-width: 640px) { .jl-grid { row-gap: 72px; } }
+
+/* Contact : formulaire et coordonnées l'un au-dessus de l'autre sur mobile/tablette */
+@media (max-width: 860px) {
+  .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 64px; }
+}
