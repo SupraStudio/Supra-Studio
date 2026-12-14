@@ -2117,6 +2117,95 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "maison-kleber"
     ]
   },
+  {
+    slug: "pourquoi-choisir-supra-studio-architecte-interieur-paysagiste-paris",
+    title: "Pourquoi choisir Supra Studio ? Une seule intention pour l'intérieur, le paysage et le mobilier",
+    metaTitle: "Pourquoi Choisir Supra Studio, Architecte d'Intérieur à Paris",
+    excerpt:
+      "Un duo franco-italien, une seule intention pour l'architecture d'intérieur, le paysage et le mobilier sur mesure : ce qui distingue Supra Studio, et pour quels projets.",
+    date: "2026-12-14",
+    category: "Conseils & expertise",
+    cover: "/assets/images/maison-kleber-bordeaux-facade-jour.jpg",
+    readingTime: "7 min",
+    intro:
+      "Choisir un architecte d'intérieur à Paris, c'est confier le lieu où l'on vit, et souvent une part importante de son budget, à quelqu'un dont on ne connaît encore que quelques images. Plutôt que de multiplier les promesses, nous préférons dire simplement comment nous travaillons, ce qui nous distingue, et à quels projets notre approche convient le mieux. À vous de juger si elle correspond à ce que vous cherchez.",
+    sections: [
+      {
+        heading: "Une seule intention, de l'intérieur au jardin",
+        paragraphs: [
+          "Dans un projet de rénovation, il est fréquent de devoir coordonner plusieurs interlocuteurs : un architecte pour la structure, un architecte d'intérieur pour les espaces, un paysagiste pour l'extérieur, un menuisier pour le mobilier. Chacun fait bien son métier, mais leurs visions ne s'accordent pas toujours, et c'est le client qui devient, malgré lui, le chef d'orchestre.",
+          "Supra Studio est né de la conviction inverse : penser l'espace dans sa totalité. L'architecture d'intérieur, le paysage et le mobilier sur mesure y sont conçus par la même équipe, avec la même intention. Le salon dialogue avec la terrasse, le seuil entre la pièce de vie et le jardin est dessiné comme un moment à part entière, et la bibliothèque ou la cuisine sur mesure prolonge l'architecture au lieu de s'y ajouter après coup.",
+        ],
+        image: {
+          src: "/assets/images/jardin-piscine-villa-sabaudia-italie.jpg",
+          caption: "Giardino De Ninno, Sabaudia (Italie) : réaménagement paysager d'un jardin autour d'une piscine existante, projet en conception, Supra Studio",
+        },
+      },
+      {
+        heading: "Un duo franco-italien, deux regards qui se complètent",
+        paragraphs: [
+          "Supra Studio réunit Paul Cohen et Beatrice Congiu. Paul s'est formé à Bordeaux en architecture d'intérieur et en paysage, et il est paysagiste concepteur D.E. Beatrice est diplômée de La Sapienza à Rome et titulaire de la HMONP à Paris. Tous deux ont travaillé en agences reconnues, sur des projets allant du logement aux équipements publics, de l'aménagement intérieur au paysage, avec une expérience de la conception, du suivi de chantier et de la coordination des intervenants.",
+          "Ils se sont rencontrés en travaillant ensemble sur un projet de concours, et ont découvert qu'ils partageaient la même idée de l'architecture : simplicité, équilibre, sophistication. Leur façon de travailler tient dans un équilibre assumé : Paul apporte beaucoup d'idées, Beatrice le rapport au concret. L'objectif est le projet le plus juste et le plus singulier possible, mis en œuvre avec une technique rigoureuse et rationnelle.",
+        ],
+      },
+      {
+        heading: "La simplicité comme forme de sophistication",
+        paragraphs: [
+          "Notre parti pris est discret. Nous ne cherchons pas l'effet : nous cherchons la justesse. Des matériaux naturels, des couleurs équilibrées, des lignes simples, et une attention particulière portée aux seuils, ces endroits où l'on passe de l'intérieur à l'extérieur, d'une matière à une atmosphère, d'un usage à une émotion.",
+          "Cette simplicité n'est possible que si le détail est maîtrisé. Un détail bien traité, comme un bijou, peut à lui seul sublimer une ligne, un volume ou une perspective, et créer ce petit silence d'observation qui fait qu'un lieu paraît évident. C'est là que se joue, selon nous, la différence entre un intérieur bien décoré et un espace qui élève le quotidien.",
+        ],
+        image: {
+          src: "/assets/images/casa-duy-rome-renovation-appartement-salon.jpg",
+          caption: "Casa Duy, Rome : rénovation d'un appartement de 81 m², projet en conception, Supra Studio",
+        },
+      },
+      {
+        heading: "Une méthode claire, de la première visite à la livraison",
+        paragraphs: [
+          "Un projet réussi est d'abord un projet dont on comprend les étapes. Chez Supra Studio, tout commence par une visite sur place offerte, qui permet de comprendre le lieu, vos usages et vos contraintes. Vient ensuite la faisabilité : ce qui est possible dans le bâti, dans la copropriété et dans votre budget, avant d'engager une conception.",
+          "La conception couvre l'esquisse puis l'avant-projet : plans, volumes, matières, lumière et mobilier sur mesure, présentés de façon à ce que vous puissiez les juger et les ajuster. Nous préparons ensuite le dossier technique et consultons les entreprises, puis nous suivons le chantier jusqu'à la réception. Vous savez à chaque phase ce qui est décidé, ce qui reste à décider, et ce que cela implique pour le budget et le calendrier.",
+          "Si la question du coût vous préoccupe, nous détaillons la façon dont se calculent les [honoraires d'un architecte d'intérieur à Paris](/journal/honoraires-architecte-interieur-paris), ainsi que le [budget complet d'une rénovation d'appartement](/journal/cout-renovation-appartement-paris-budget-complet).",
+        ],
+      },
+      {
+        heading: "Un jeune studio, présenté avec transparence",
+        paragraphs: [
+          "Supra Studio a été fondé en 2026. Nous préférons le dire clairement : les projets que vous voyez sur ce site sont aujourd'hui en phase de conception, avec leurs plans, leurs perspectives et leurs intentions spatiales, et non des chantiers livrés. Ils illustrent notre manière de raisonner : une rénovation d'appartement à Rome, la transformation d'un ancien garage en maison familiale à Bordeaux, la réhabilitation d'une brasserie à Paris, Rive Gauche, le réaménagement d'un jardin autour d'une piscine en Italie.",
+          "Ce que nous apportons, en revanche, est ce que nos parcours nous ont appris : la rigueur de la conception, la connaissance du chantier et le goût du détail. Le studio est assuré en responsabilité civile professionnelle et en décennale, et vous avez en face de vous les deux personnes qui conçoivent votre projet, et non une équipe qui change d'une phase à l'autre.",
+        ],
+        image: {
+          src: "/assets/images/brasserie-paris-salle-restaurant-renovee.jpg",
+          caption: "Réhabilitation d'une brasserie, Paris Rive Gauche : projet en conception, Supra Studio",
+        },
+      },
+      {
+        heading: "Pour quels projets Supra Studio est-il le bon choix ?",
+        paragraphs: [
+          "Notre approche est la plus pertinente lorsque le projet engage vraiment l'espace : la rénovation d'un appartement ou d'une maison, le redécoupage des pièces, la création d'un lien entre le logement et sa terrasse, son balcon ou son jardin, ou encore la conception de mobilier sur mesure intégré à l'architecture. Nous intervenons à Paris, à Bordeaux et à Rome.",
+          "À l'inverse, si vous cherchez simplement à rafraîchir une pièce ou à choisir quelques meubles, d'autres solutions seront probablement plus adaptées et moins coûteuses. Lors du premier échange, nous vous disons franchement si votre projet justifie un accompagnement d'architecte, et sous quelle forme.",
+          "**Vous avez un projet de rénovation ou d'aménagement à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour un premier échange, ou [contactez-nous](/contact) pour nous le présenter. Notre [accompagnement d'architecte d'intérieur à Paris](/services) couvre chaque étape, de la première visite à la livraison.",
+        ],
+      },
+      {
+        heading: "Questions fréquentes",
+        paragraphs: [
+          "**Pourquoi réunir architecte d'intérieur et paysagiste dans un même projet ?** Parce que la qualité d'un logement se joue souvent à la jonction entre l'intérieur et l'extérieur : lumière, vues, circulations, continuité des matières. Un seul regard sur l'ensemble évite les décalages entre plusieurs intervenants et rend le résultat plus cohérent. Pour approfondir ce lien, consultez notre article sur la [continuité visuelle entre l'intérieur et le jardin](/journal/continuite-visuelle-interieur-jardin-architecture-in-out).",
+          "**Supra Studio intervient-il uniquement à Paris ?** Notre studio est installé à Paris, dans le 12e arrondissement, et nous intervenons à Paris, à Bordeaux et à Rome, en lien avec les origines et l'expérience de chacun des deux associés.",
+          "**Comment se déroule une collaboration avec Supra Studio ?** Elle commence par une visite sur place, suivie d'une étude de faisabilité, puis de la conception (esquisse et avant-projet), de la consultation des entreprises et du suivi de chantier jusqu'à la réception. Chaque phase peut être détaillée dans un devis clair avant de s'engager.",
+          "**Comment choisir son architecte d'intérieur au-delà de ses images ?** En observant sa manière de raisonner : s'intéresse-t-il d'abord à votre quotidien, explique-t-il ses choix, distingue-t-il ses goûts de vos usages ? Nous détaillons ces critères dans notre article pour [bien choisir son architecte d'intérieur à Paris](/journal/choisir-architecte-interieur-paris).",
+        ],
+      },
+    ],
+    keywords: [
+      "Pourquoi choisir Supra Studio",
+      "Architecte d'intérieur Paris",
+      "Paysagiste Paris",
+      "Architecte d'intérieur et paysagiste",
+      "Mobilier sur mesure Paris",
+      "Studio d'architecture franco-italien",
+    ],
+    relatedProjects: ["casa-duy", "maison-kleber", "giardino-de-ninno"],
+  },
 ];
 
 export function getArticleBySlug(slug: string) {
