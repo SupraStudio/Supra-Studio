@@ -2168,10 +2168,11 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         ],
       },
       {
-        heading: "Un jeune studio, présenté avec transparence",
+        heading: "Un interlocuteur direct, de la conception au chantier",
         paragraphs: [
-          "Supra Studio a été fondé en 2026. Nous préférons le dire clairement : les projets que vous voyez sur ce site sont aujourd'hui en phase de conception, avec leurs plans, leurs perspectives et leurs intentions spatiales, et non des chantiers livrés. Ils illustrent notre manière de raisonner : une rénovation d'appartement à Rome, la transformation d'un ancien garage en maison familiale à Bordeaux, la réhabilitation d'une brasserie à Paris, Rive Gauche, le réaménagement d'un jardin autour d'une piscine en Italie.",
-          "Ce que nous apportons, en revanche, est ce que nos parcours nous ont appris : la rigueur de la conception, la connaissance du chantier et le goût du détail. Le studio est assuré en responsabilité civile professionnelle et en décennale, et vous avez en face de vous les deux personnes qui conçoivent votre projet, et non une équipe qui change d'une phase à l'autre.",
+          "Chez Supra Studio, vous avez en face de vous les deux personnes qui conçoivent votre projet, du premier croquis à la réception du chantier, et non une équipe qui change d'une phase à l'autre. Cette continuité évite les pertes d'information, les malentendus et les arbitrages faits sans vous.",
+          "Les projets présentés sur ce site illustrent notre manière de raisonner : une rénovation d'appartement à Rome, la transformation d'un ancien garage en maison familiale à Bordeaux, la réhabilitation d'une brasserie à Paris, Rive Gauche, le réaménagement d'un jardin autour d'une piscine en Italie. Chacun part d'un lieu, d'usages et de contraintes réels, et aboutit à des plans et des perspectives que vous pouvez juger avant de vous engager.",
+          "Le studio est assuré en responsabilité civile professionnelle et en décennale, et nous nous appuyons sur notre expérience du chantier pour coordonner les entreprises et garder la maîtrise du budget et du calendrier.",
         ],
         image: {
           src: "/assets/images/brasserie-paris-salle-restaurant-renovee.jpg",
