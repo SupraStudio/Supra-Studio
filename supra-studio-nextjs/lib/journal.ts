@@ -2205,6 +2205,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Studio d'architecture franco-italien",
     ],
     relatedProjects: ["casa-duy", "maison-kleber", "giardino-de-ninno"],
+    pinned: true,
   },
 ];
 
