@@ -18,9 +18,90 @@ export type Project = {
   locationImage?: string;
   identityTable?: { label: string; value: string }[];
   keywords?: string[];
+  // Métadonnées SEO personnalisées de la page projet (sinon : valeurs générées automatiquement)
+  metaTitle?: string;
+  metaDescription?: string;
 };
 
 export const PROJECTS: Project[] = [
+  {
+    slug: "studio-paris-12e",
+    img: "/assets/images/studio-paris-12e-cuisine-semi-ouverte-alcove.jpg",
+    images: ["/assets/images/studio-paris-12e-cuisine-semi-ouverte-alcove.jpg"],
+    cat: "Architecture d'intérieur",
+    name: "Vingt-deux mètres carrés de clarté",
+    location: "Paris 12e, France",
+    type: "Rénovation et aménagement d'un studio",
+    programme: "Pièce de vie, cuisine semi-ouverte, coin nuit en alcove, salle d'eau",
+    surface: "environ 22 m²",
+    annee: "2026",
+    metaTitle: "Studio de 22 m² à Paris 12e : clarté, chaleur, simplicité | Supra Studio",
+    metaDescription:
+      "Rénovation et aménagement d'un studio de 22 m² à Paris 12e : une palette claire, des matériaux simples et des usages pensés pour le quotidien. Projet Supra Studio.",
+    description: [
+      "Dans un petit appartement, tout se joue dans la justesse : apporter de la clarté, de la chaleur, des lignes précises, et retirer le bruit. C'est ainsi que naît un espace soigné, à la mesure de ceux qui l'habitent.",
+    ],
+    gallery: [
+      "/assets/images/studio-paris-12e-piece-de-vie-meuble-toute-hauteur.jpg",
+      "/assets/images/studio-paris-12e-etageres-angle-bois-verriere.jpg",
+      "/assets/images/studio-paris-12e-salle-d-eau-verre-depoli.jpg",
+    ],
+    plans: [{ src: "/assets/images/plan-studio-paris-12e-amenagement.jpg", caption: "Plan d'aménagement" }],
+    locationImage: "/assets/images/localisation-studio-paris-12e.jpg",
+    longSections: [
+      {
+        heading: "Le projet",
+        paragraphs: [
+          "À Paris, dans le 12e arrondissement, un studio d'environ 22 m² attendait qu'on lui donne une direction. Notre mission comprend la conception et le suivi de chantier. Notre idée : créer un studio efficace, construit autour d'usages simples, d'une palette claire et d'une palette de matériaux réduite.",
+        ],
+      },
+      {
+        heading: "Le parti pris",
+        paragraphs: [
+          "Nous avons choisi l'essentiel. Une pièce de vie qui reste libre, des rangements regroupés, et des espaces qui se relient sans se fermer. La simplicité n'est pas une absence : c'est une manière de donner du caractère à un petit lieu tout en le gardant pratique au quotidien.",
+        ],
+      },
+      {
+        heading: "Les matières",
+        paragraphs: [
+          "Le blanc, pour faire respirer les murs et accueillir la lumière du soir, quand elle devient dorée.",
+          "Le chêne, au sol, pour un parquet chaud et continu.",
+          "Le bois, en touches : étagères d'angle avec un miroir qui double l'espace, étagères murales, crédence de la cuisine.",
+          "Le verre, pour séparer sans fermer : verre dépoli pour la porte de la salle d'eau, verrière pour laisser passer la lumière.",
+          "Le chrome et l'inox, en détails, pour accrocher la lumière.",
+        ],
+      },
+      {
+        heading: "Les usages",
+        paragraphs: [
+          "Chaque usage a trouvé sa place : un meuble toute hauteur qui range sans encombrer, une cuisine semi-ouverte sur la pièce de vie, un coin nuit en alcove, une salle d'eau toute en clarté.",
+        ],
+      },
+      {
+        heading: "Un chantier en cours",
+        paragraphs: [
+          "Les images présentées sont des perspectives du projet. Le chantier est en cours : nous le suivons semaine après semaine.",
+        ],
+      },
+    ],
+    identityTable: [
+      { label: "Lieu", value: "Paris, 12e arrondissement" },
+      { label: "Surface", value: "environ 22 m²" },
+      { label: "Programme", value: "Pièce de vie, cuisine semi-ouverte, coin nuit en alcove, salle d'eau" },
+      { label: "Mission", value: "Conception et suivi de chantier" },
+      { label: "Matériaux", value: "Blanc, chêne, bois, verre, chrome et inox" },
+      { label: "Principe", value: "La simplicité au service de l'usage et de l'esthétique" },
+      { label: "Statut", value: "Chantier en cours (images : perspectives)" },
+    ],
+    keywords: [
+      "Rénovation studio Paris",
+      "Studio 22 m² Paris 12e",
+      "Architecte d'intérieur Paris 12e",
+      "Aménagement petite surface",
+      "Architecture d'intérieur",
+      "Mobilier sur mesure",
+    ],
+  },
   {
     slug: "giardino-de-ninno",
     img: "/assets/images/jardin-piscine-villa-sabaudia-italie.jpg",

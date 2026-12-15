@@ -15,8 +15,10 @@ export function generateMetadata({
   const project = getProjectBySlug(params.slug);
   if (!project) return {};
   return {
-    title: `${project.name} — Supra Studio`,
-    description: `${project.cat} — ${project.name}, ${project.location}. ${dict.fr.meta.projectSuffix}`,
+    title: project.metaTitle ?? `${project.name} — Supra Studio`,
+    description:
+      project.metaDescription ??
+      `${project.cat} — ${project.name}, ${project.location}. ${dict.fr.meta.projectSuffix}`,
     alternates: hreflangAlternates(`/projets/${project.slug}`, "fr"),
   };
 }
