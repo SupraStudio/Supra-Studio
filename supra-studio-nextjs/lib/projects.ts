@@ -89,7 +89,6 @@ export const PROJECTS: Project[] = [
       { label: "Surface", value: "environ 22 m²" },
       { label: "Programme", value: "Pièce de vie, cuisine semi-ouverte, coin nuit en alcove, salle d'eau" },
       { label: "Mission", value: "Conception et suivi de chantier" },
-      { label: "Matériaux", value: "Blanc, chêne, bois, verre, chrome et inox" },
       { label: "Principe", value: "La simplicité au service de l'usage et de l'esthétique" },
       { label: "Statut", value: "Chantier en cours (images : perspectives)" },
     ],
