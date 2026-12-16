@@ -1137,3 +1137,12 @@
   opacity: 1 !important;
 }
 .lp-steps h3 { margin-top: 18px; }
+
+/* ---------- Étape des coordonnées : formulaire simplifié ---------- */
+.lp-contact .lp-reassure { margin: -2px 0 6px; }
+.lp-optional { font-style: normal; opacity: .7; }
+.lp-or-call { font-size: 13px; text-align: center; margin: 2px 0 0; }
+.lp-or-call a { color: var(--bleu); font-weight: 500; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
+@media (min-width: 960px) {
+  .lp-contact .lp-reassure { grid-column: 1 / -1; }
+}

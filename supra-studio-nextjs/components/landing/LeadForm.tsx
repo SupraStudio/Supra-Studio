@@ -67,11 +67,13 @@ export default function LeadForm() {
     const prenom = String(data.get("prenom") || "").trim();
     const telephone = String(data.get("telephone") || "").trim();
     const email = String(data.get("email") || "").trim();
-    const code_postal = String(data.get("code_postal") || "").trim();
+    // Le code postal n'est plus demandé (déc. 2026) : la clé part quand même, vide,
+    // pour ne pas décaler les colonnes de la Google Sheet ni le transfert vers le Cockpit.
+    const code_postal = "";
 
-    if (!prenom || !telephone || !email || !code_postal) {
+    if (!prenom || !telephone) {
       trackEvent("lp_form_error", { error_type: "champs_vides" });
-      setError("Merci de remplir les quatre champs.");
+      setError("Merci d'indiquer votre prénom et votre téléphone.");
       return;
     }
     if (telephone.replace(/[^\d]/g, "").length < 9) {
@@ -79,9 +81,10 @@ export default function LeadForm() {
       setError("Le numéro de téléphone semble incomplet.");
       return;
     }
-    if (!/^\d{5}$/.test(code_postal)) {
-      trackEvent("lp_form_error", { error_type: "code_postal" });
-      setError("Le code postal doit comporter 5 chiffres.");
+    // Email facultatif : on ne vérifie que son format s'il est renseigné
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      trackEvent("lp_form_error", { error_type: "email" });
+      setError("L'adresse email semble incomplète.");
       return;
     }
 
@@ -182,7 +185,11 @@ export default function LeadForm() {
       ) : (
         <form className="lp-step lp-contact" onSubmit={submit} noValidate>
           <p className="lp-question" tabIndex={-1} ref={headingRef}>
-            Où pouvons-nous vous rappeler ?
+            Dernière étape : où vous rappeler ?
+          </p>
+          <p className="lp-reassure">
+            Un architecte vous rappelle pour parler de votre projet ({CALLBACK_PROMISE}). Aucun
+            démarchage.
           </p>
           <label>
             <span>Prénom</span>
@@ -193,19 +200,10 @@ export default function LeadForm() {
             <input name="telephone" type="tel" autoComplete="tel" inputMode="tel" required />
           </label>
           <label>
-            <span>Email</span>
-            <input name="email" type="email" autoComplete="email" inputMode="email" required />
-          </label>
-          <label>
-            <span>Code postal</span>
-            <input
-              name="code_postal"
-              type="text"
-              autoComplete="postal-code"
-              inputMode="numeric"
-              maxLength={5}
-              required
-            />
+            <span>
+              Email <em className="lp-optional">(facultatif)</em>
+            </span>
+            <input name="email" type="email" autoComplete="email" inputMode="email" />
           </label>
 
           {/* Champ anti-spam invisible : les robots le remplissent, pas les humains */}
@@ -226,8 +224,7 @@ export default function LeadForm() {
             {sending ? "Envoi en cours…" : "Être rappelé"}
           </button>
           <p className="lp-legal">
-            Rappel {CALLBACK_PROMISE}. Vos informations servent uniquement à vous recontacter au
-            sujet de votre projet.{" "}
+            Vos informations servent uniquement à vous recontacter au sujet de votre projet.{" "}
             <a href="/politique-confidentialite" target="_blank" rel="noopener">
               Politique de confidentialité
             </a>.
