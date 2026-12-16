@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import "../landing.css";
-import PhoneLink from "@/components/landing/PhoneLink";
 import ThanksClient from "@/components/landing/ThanksClient";
 import { CALLBACK_PROMISE } from "@/lib/landing";
 
@@ -32,10 +31,6 @@ export default function MerciPage() {
           Paul ou Beatrice vous rappelle <strong>{CALLBACK_PROMISE}</strong>, pour mieux comprendre
           votre projet et convenir d&apos;une visite.
         </p>
-
-        <PhoneLink className="lp-btn lp-btn-solid lp-thanks-call" location="merci">
-          Appeler directement
-        </PhoneLink>
 
         <div className="lp-thanks-offer">
           <h2>La suite</h2>

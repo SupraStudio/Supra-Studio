@@ -1,10 +1,10 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ADS_LABEL_PHONE, PHONE_HREF, trackConversion, trackEvent } from "@/lib/landing";
+import { trackEvent } from "@/lib/landing";
 
 // Barre d'action fixe en bas de l'écran (mobile uniquement, voir landing.css).
-// Le bouton principal est « Être rappelé » (formulaire) ; « Appeler » est secondaire.
+// Un seul bouton : « Être rappelé » (mène au formulaire). Aucun appel téléphonique n'est proposé.
 // Elle n'apparaît que lorsque le bouton « Appeler » de l'en-tête (en haut de la page) n'est
 // plus visible à l'écran : inutile de dupliquer les boutons tant que celui du haut se voit.
 // Tant que le bandeau cookies est affiché, la barre se place juste au-dessus pour ne pas
@@ -55,16 +55,6 @@ export default function StickyBar() {
         onClick={() => trackEvent("lp_cta_click", { location: "barre_mobile" })}
       >
         Être rappelé
-      </a>
-      <a
-        href={PHONE_HREF}
-        className="lp-sticky-call"
-        onClick={() => {
-          trackConversion(ADS_LABEL_PHONE);
-          trackEvent("lp_phone_click", { location: "barre_mobile" });
-        }}
-      >
-        Appeler
       </a>
     </div>
   );

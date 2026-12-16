@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import "./landing.css";
 import LeadForm from "@/components/landing/LeadForm";
-import PhoneLink from "@/components/landing/PhoneLink";
 import StickyBar from "@/components/landing/StickyBar";
 import LandingTracker from "@/components/landing/LandingTracker";
 import Gallery from "@/components/landing/Gallery";
@@ -151,9 +150,9 @@ export default function VotreProjetPage() {
               src="/assets/icons/logo-supra-studio-architecte-interieur-paysagiste.svg"
               alt="Supra Studio"
             />
-            <PhoneLink className="lp-header-call" ariaLabel="Appeler Supra Studio" location="entete">
-              Appeler
-            </PhoneLink>
+            <a href="#formulaire" className="lp-header-call" data-track-cta="entete">
+              Être rappelé
+            </a>
           </header>
 
           <div className="lp-hero-content">
@@ -189,12 +188,6 @@ export default function VotreProjetPage() {
               <p>
                 Trois questions, puis vos coordonnées. Visite sur place offerte, rappel{" "}
                 {CALLBACK_PROMISE}.
-              </p>
-              <p className="lp-form-band-call">
-                Vous préférez appeler ?{" "}
-                <PhoneLink className="lp-inline-call" location="bandeau_formulaire">
-                  Appelez-nous
-                </PhoneLink>
               </p>
             </div>
             <LeadForm />
@@ -259,9 +252,6 @@ export default function VotreProjetPage() {
               <a href="#formulaire" className="lp-btn lp-btn-solid" data-track-cta="apres_projets">
                 Décrire mon projet
               </a>
-              <PhoneLink className="lp-btn lp-btn-ghost" location="apres_projets">
-                Appeler
-              </PhoneLink>
             </div>
           </div>
         </section>
@@ -366,9 +356,6 @@ export default function VotreProjetPage() {
               <a href="#formulaire" className="lp-btn lp-btn-solid" data-track-cta="section_finale">
                 Décrire mon projet
               </a>
-              <PhoneLink className="lp-btn lp-btn-ghost" location="section_finale">
-                Appeler
-              </PhoneLink>
             </div>
             <p className="lp-final-note">Rappel {CALLBACK_PROMISE}.</p>
           </div>
