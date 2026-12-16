@@ -41,9 +41,7 @@ export const FORM_STEPS: Step[] = [
     question: "Quel est votre projet ?",
     options: [
       "Rénovation complète",
-      "Réaménagement d'une ou plusieurs pièces",
       "Rénovation partielle",
-      "Décoration et mobilier sur mesure",
       "Extension ou aménagement extérieur",
       "Autre",
     ],
