@@ -1110,7 +1110,7 @@
      tout le reste du texte et des boutons est en charbon.
    ============================================================ */
 
-/* ---------- Le bleu reste réservé au formulaire ---------- */
+/* ---------- Le bleu est réservé au formulaire, à ce qui y mène, et aux petits titres fins ---------- */
 .lp {
   --bleu-line: rgba(34, 34, 34, .16);
   --bleu-soft: rgba(34, 34, 34, .06);
@@ -1123,7 +1123,6 @@
 .lp h1,
 .lp h2,
 .lp h3 { color: var(--charbon); }
-.lp-label,
 .lp-offer-types,
 .lp-duo-list strong,
 .lp-step-n,
@@ -1135,18 +1134,18 @@
 .lp-duo-list li { border-left-color: var(--charbon); }
 .lp-review::before { color: var(--charbon); }
 .lp-faq-item summary:focus-visible { outline-color: var(--charbon); }
-.lp-btn { border-color: var(--charbon); }
-.lp-btn-solid { background: var(--charbon); color: var(--ivoire); }
-.lp-btn-solid:hover { background: transparent; color: var(--charbon); border-color: var(--charbon); }
-.lp-btn-ghost { color: var(--charbon); }
-.lp-sticky a { border-color: var(--charbon); }
-.lp-sticky-form { background: var(--charbon); color: var(--ivoire); }
+.lp-btn { border-color: var(--bleu); }
+.lp-btn-solid { background: var(--bleu); color: var(--ivoire); }
+.lp-btn-solid:hover { background: #0030C4; border-color: #0030C4; color: var(--ivoire); }
+.lp-btn-ghost { color: var(--bleu); }
+.lp-sticky a { border-color: var(--bleu); }
+.lp-sticky-form { background: var(--bleu); color: var(--ivoire); }
+.lp-submit:hover:not(:disabled) { background: #0030C4; }
 
 /* Bandeau final : fond charbon (texte ivoire) au lieu du bleu */
 .lp-final { background: var(--charbon); }
-.lp-final .lp-btn-solid { background: var(--ivoire); color: var(--charbon); }
-.lp-final .lp-btn-solid:hover { background: transparent; color: var(--ivoire); }
-.lp-final .lp-btn-ghost:hover { color: var(--charbon); }
+.lp-final .lp-btn-solid { background: var(--bleu); border-color: var(--bleu); color: var(--ivoire); }
+.lp-final .lp-btn-solid:hover { background: #2A5CFF; border-color: #2A5CFF; color: var(--ivoire); }
 
 /* Projets sur mobile (cartes blanches sous l'image) : textes en charbon */
 @media (max-width: 860px) {
@@ -1218,8 +1217,7 @@
     grid-template-columns: minmax(0, 1fr) minmax(400px, 480px);
     gap: clamp(40px, 6vw, 96px);
   }
-  /* hauteur réservée : la carte garde le même haut d'une étape à l'autre (pas de saut) */
-  .lp-hero-form { justify-self: end; min-height: 470px; }
+  .lp-hero-form { justify-self: end; }
 }
 
 /* Tablette et mobile : titre, puis carte du formulaire juste en dessous,
@@ -1285,3 +1283,16 @@ label.lp-question { display: block; }
 .lp-single .lp-reassure { margin: 14px 0 0 !important; }
 .lp-single .lp-error { margin-top: 12px; }
 .lp-single .lp-legal { margin-top: 14px; }
+
+/* ---------- Titre du formulaire ---------- */
+.lp-form-title {
+  font-family: var(--f-display);
+  font-weight: 400;
+  font-size: clamp(20px, 1.8vw, 24px);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--bleu);
+}
+@media (max-width: 560px) {
+  .lp-form-title { font-size: 19px; }
+}

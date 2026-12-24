@@ -179,7 +179,7 @@ export default function LeadForm() {
   return (
     <div className="lp-form">
       <div className="lp-form-top">
-        <p className="lp-form-kicker">Votre demande</p>
+        <p className="lp-form-title">J&apos;estime mes travaux en 2&nbsp;min</p>
         <p className="lp-form-count">
           Étape {step + 1} / {TOTAL}
         </p>
