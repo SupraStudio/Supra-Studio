@@ -1299,9 +1299,10 @@ label.lp-question { display: block; }
 
 /* ============================================================
    EFFET DE DÉFILEMENT DU HERO (ordinateur)
-   La scène reste épinglée pendant 80 % d'un écran de défilement ; la variable --p (0 → 1),
-   pilotée par HeroScroll.tsx, élargit la carte du formulaire jusqu'à la pleine largeur
-   pendant que le texte s'efface. Mobile / tablette / « réduire les animations » : inchangé.
+   Rien n'est épinglé : la variable --p (0 → 1), pilotée par HeroScroll.tsx, suit le défilement.
+   La carte du formulaire descend un peu plus lentement que la page, s'élargit jusqu'à la pleine
+   largeur et vient chevaucher le bas de la photo, sur le fond beige. Le texte s'efface.
+   Mobile / tablette / « réduire les animations » : inchangé.
    ============================================================ */
 .lp-hero { --p: 0; }
 .lp-hero-stage { display: contents; }
@@ -1309,21 +1310,14 @@ label.lp-question { display: block; }
 @media (min-width: 961px) and (prefers-reduced-motion: no-preference) {
   .lp-hero {
     display: block;
-    height: calc(100svh + 80svh);
-    min-height: 0;
-    padding: 0;
-    overflow: visible;
-    isolation: auto;
-  }
-  .lp-hero-stage {
-    display: block;
-    position: sticky;
-    top: 0;
     height: 100svh;
-    overflow: hidden;
-    isolation: isolate;
+    min-height: 640px;
+    padding: 0;
+    overflow: visible;   /* la carte dépasse de la photo */
+    z-index: 2;          /* et passe au-dessus de la section suivante */
+    margin-bottom: 320px; /* place réservée à la partie de la carte qui déborde sur le beige */
   }
-  .lp-hero-media { filter: brightness(calc(1 - var(--p) * .3)); }
+  .lp-hero-media { overflow: hidden; filter: brightness(calc(1 - var(--p) * .15)); }
   .lp-hero-inner { position: absolute; inset: 0; display: block; padding: 0; }
   .lp-hero-content {
     position: absolute;
@@ -1342,7 +1336,12 @@ label.lp-question { display: block; }
     width: calc(480px + (100% - 2 * var(--gutter) - 480px) * var(--p));
     max-width: none;
     min-height: 0;
+    /* À p = 1, le haut de la carte est 150 px au-dessus du bord bas de la photo : le reste déborde. */
+    transform: translateY(calc(var(--p) * (100% - 46px)));
   }
   /* Carte large : le contenu reste centré, limité à 760 px, pour garder une lecture confortable */
-  .lp-hero .lp-form { padding: 32px max(36px, calc((100% - 760px) / 2)); }
+  .lp-hero .lp-form {
+    padding: 32px max(36px, calc((100% - 760px) / 2));
+    box-shadow: 0 30px 80px -26px rgba(0, 0, 0, calc(.6 - var(--p) * .2));
+  }
 }

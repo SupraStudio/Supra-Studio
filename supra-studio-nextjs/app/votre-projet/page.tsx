@@ -137,7 +137,7 @@ export default function VotreProjetPage() {
       <main>
         {/* ---------- Hero plein écran : même photo que la page d'accueil ---------- */}
         <section className="lp-hero">
-          {/* Scène : sur ordinateur, elle reste épinglée pendant que le formulaire s'élargit (voir HeroScroll) */}
+          {/* Enveloppe sans effet de mise en page : le formulaire s'élargit au défilement (voir HeroScroll) */}
           <div className="lp-hero-stage">
             <div className="lp-hero-media">
               <img
