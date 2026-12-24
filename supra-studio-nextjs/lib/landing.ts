@@ -23,12 +23,14 @@ export const LANDING_PATH = "/votre-projet";
 export const THANKS_PATH = "/votre-projet/merci";
 
 // --- Étapes du formulaire ---
-// Déc. 2026 : le formulaire passe de 4 à 3 questions. La question « Êtes-vous propriétaire ? »
-// était un frein à l'entrée du formulaire : elle est retirée et la première question porte
-// désormais sur le projet. Le champ « proprietaire » reste envoyé à Apps Script avec une valeur
-// vide (voir LeadForm.tsx) pour ne pas décaler les colonnes de la Google Sheet ni du Cockpit.
-// La question du budget avait été retirée en nov. 2026 (elle freinait les demandes) : elle est
-// abordée lors du rappel téléphonique. Pour la remettre, recréer une étape field: "budget".
+// Déc. 2026 (v2) : le formulaire compte 6 écrans.
+//   1. Êtes-vous propriétaire ? (Oui / Non)       -> FORM_STEPS[0]
+//   2. Quel est votre projet ? (2 réponses)       -> FORM_STEPS[1]
+//   3. Surface en m² (champ libre)                 -> écran « surface » géré dans LeadForm.tsx
+//   4. Prénom Nom  5. Téléphone  6. E-mail         -> un champ par écran, bouton final « Obtenir mon devis »
+// Les anciennes questions « type de bien » et « délai » ne sont plus posées : leurs champs partent
+// quand même, vides, vers Apps Script (voir LeadForm.tsx) pour ne pas décaler les colonnes de la
+// Google Sheet ni du Cockpit. Pour remettre une question, recréer une étape ici.
 export type Step = {
   field: "proprietaire" | "type_bien" | "projet" | "budget" | "delai";
   question: string;
@@ -37,36 +39,14 @@ export type Step = {
 
 export const FORM_STEPS: Step[] = [
   {
+    field: "proprietaire",
+    question: "Êtes-vous propriétaire ?",
+    options: ["Oui", "Non"],
+  },
+  {
     field: "projet",
     question: "Quel est votre projet ?",
-    options: [
-      "Rénovation complète",
-      "Rénovation partielle",
-      "Extension ou aménagement extérieur",
-      "Autre",
-    ],
-  },
-  {
-    field: "type_bien",
-    question: "Pour quel type de bien ?",
-    options: [
-      "Appartement",
-      "Duplex",
-      "Maison de ville",
-      "Villa / maison",
-      "Local commercial",
-      "Cabinet médical ou paramédical",
-    ],
-  },
-  {
-    field: "delai",
-    question: "Quand souhaitez-vous démarrer ?",
-    options: [
-      "Dès que possible",
-      "Dans 3 à 6 mois",
-      "Dans 6 à 12 mois",
-      "Je me renseigne",
-    ],
+    options: ["Rénovation complète", "Rénovation partielle"],
   },
 ];
 

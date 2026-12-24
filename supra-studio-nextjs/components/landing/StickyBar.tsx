@@ -4,9 +4,9 @@ import { useEffect, useState } from "react";
 import { trackEvent } from "@/lib/landing";
 
 // Barre d'action fixe en bas de l'écran (mobile uniquement, voir landing.css).
-// Un seul bouton : « Être rappelé » (mène au formulaire). Aucun appel téléphonique n'est proposé.
-// Elle n'apparaît que lorsque le bouton de l'en-tête (en haut de la page) et le formulaire ne
-// sont plus visibles à l'écran : inutile de dupliquer les boutons tant que celui du haut se voit.
+// Un seul bouton : « Estimation gratuite » (remonte au formulaire, placé en haut de page).
+// Aucun appel téléphonique n'est proposé. Elle n'apparaît que lorsque le formulaire n'est plus
+// visible à l'écran : inutile de dupliquer le bouton tant que le formulaire se voit.
 // Tant que le bandeau cookies est affiché, la barre se place juste au-dessus pour ne pas
 // être masquée (le bandeau est translucide et recouvrirait les boutons).
 export default function StickyBar() {
@@ -14,12 +14,11 @@ export default function StickyBar() {
   const [shown, setShown] = useState(false);
 
   useEffect(() => {
-    // La barre n'apparaît que si ni le bouton de l'en-tête ni le formulaire ne sont visibles :
-    // sinon, elle doublerait le vrai bouton d'envoi (« Être rappelé » du formulaire).
-    const targets = [
-      document.querySelector<HTMLElement>(".lp-header-call"),
-      document.querySelector<HTMLElement>(".lp-form"),
-    ].filter((el): el is HTMLElement => el !== null);
+    // La barre n'apparaît que si le formulaire n'est pas visible : sinon, elle doublerait
+    // le vrai bouton d'envoi.
+    const targets = [document.querySelector<HTMLElement>(".lp-form")].filter(
+      (el): el is HTMLElement => el !== null
+    );
     if (targets.length === 0 || typeof IntersectionObserver === "undefined") {
       setShown(true);
       return;
@@ -64,7 +63,7 @@ export default function StickyBar() {
         className="lp-sticky-form"
         onClick={() => trackEvent("lp_cta_click", { location: "barre_mobile" })}
       >
-        Être rappelé
+        Estimation gratuite
       </a>
     </div>
   );

@@ -308,20 +308,6 @@
   to { opacity: 1; transform: none; }
 }
 
-.lp-contact { display: grid; gap: 10px; }
-.lp-contact label { display: grid; gap: 4px; }
-.lp-contact label span { font-size: 12.5px; opacity: .75; }
-.lp-contact input {
-  font-family: var(--f-body);
-  font-size: 16px; /* évite le zoom automatique sur iPhone */
-  color: var(--charbon);
-  background: var(--ivoire);
-  border: 1px solid transparent;
-  border-radius: var(--radius);
-  padding: 12px;
-  width: 100%;
-}
-.lp-contact input:focus { outline: none; border-color: var(--bleu); background: var(--blanc); }
 
 .lp-hp {
   position: absolute !important;
@@ -532,12 +518,6 @@
   .lp .lp-form { padding: 32px 36px; }
   .lp-options { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
   .lp-options-two { grid-template-columns: 1fr 1fr; }
-  .lp-contact { grid-template-columns: 1fr 1fr; column-gap: 14px; }
-  .lp-contact .lp-question,
-  .lp-contact .lp-hp,
-  .lp-contact .lp-error,
-  .lp-contact .lp-submit,
-  .lp-contact .lp-legal { grid-column: 1 / -1; }
   .lp-section { padding: clamp(72px, 8vw, 128px) 0; }
   .lp-section p { font-size: 16px; }
   .lp-duo-inner { grid-template-columns: minmax(0, 0.55fr) minmax(0, 1.45fr); gap: clamp(48px, 7vw, 120px); }
@@ -695,22 +675,6 @@
 .lp-option.is-selected { background: var(--bleu); color: var(--ivoire); border-color: var(--bleu); }
 .lp-options-two .lp-option { font-weight: 400; letter-spacing: 0.04em; }
 
-.lp-contact { gap: 18px; }
-.lp-contact label span {
-  font-size: 10.5px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  opacity: .6;
-}
-.lp-contact input {
-  background: transparent;
-  border: 0;
-  border-bottom: 1px solid var(--bleu-line);
-  border-radius: 0;
-  padding: 10px 0 12px;
-  transition: border-color .25s var(--ease);
-}
-.lp-contact input:focus { background: transparent; border-bottom-color: var(--bleu); }
 .lp-submit {
   font-size: 12px;
   letter-spacing: 0.18em;
@@ -1138,11 +1102,186 @@
 }
 .lp-steps h3 { margin-top: 18px; }
 
-/* ---------- Étape des coordonnées : formulaire simplifié ---------- */
-.lp-contact .lp-reassure { margin: -2px 0 6px; }
-.lp-optional { font-style: normal; opacity: .7; }
-.lp-or-call { font-size: 13px; text-align: center; margin: 2px 0 0; }
-.lp-or-call a { color: var(--bleu); font-weight: 500; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
-@media (min-width: 960px) {
-  .lp-contact .lp-reassure { grid-column: 1 / -1; }
+
+/* ============================================================
+   HERO AVEC FORMULAIRE + COULEURS (déc. 2026)
+   - le formulaire est dans le premier écran, en carte posée sur la photo ;
+   - le bleu Majorelle n'est plus utilisé qu'à l'intérieur du formulaire :
+     tout le reste du texte et des boutons est en charbon.
+   ============================================================ */
+
+/* ---------- Le bleu reste réservé au formulaire ---------- */
+.lp {
+  --bleu-line: rgba(34, 34, 34, .16);
+  --bleu-soft: rgba(34, 34, 34, .06);
 }
+.lp .lp-form {
+  --bleu-line: rgba(0, 61, 255, .22);
+  --bleu-soft: rgba(0, 61, 255, .08);
+}
+.lp ::selection { background: var(--charbon); color: var(--ivoire); }
+.lp h1,
+.lp h2,
+.lp h3 { color: var(--charbon); }
+.lp-label,
+.lp-offer-types,
+.lp-duo-list strong,
+.lp-step-n,
+.lp-stars,
+.lp-review figcaption strong,
+.lp-faq-item summary::after,
+.lp-thanks-lead strong { color: var(--charbon); }
+.lp-step-n { color: var(--charbon) !important; }
+.lp-duo-list li { border-left-color: var(--charbon); }
+.lp-review::before { color: var(--charbon); }
+.lp-faq-item summary:focus-visible { outline-color: var(--charbon); }
+.lp-btn { border-color: var(--charbon); }
+.lp-btn-solid { background: var(--charbon); color: var(--ivoire); }
+.lp-btn-solid:hover { background: transparent; color: var(--charbon); border-color: var(--charbon); }
+.lp-btn-ghost { color: var(--charbon); }
+.lp-sticky a { border-color: var(--charbon); }
+.lp-sticky-form { background: var(--charbon); color: var(--ivoire); }
+
+/* Bandeau final : fond charbon (texte ivoire) au lieu du bleu */
+.lp-final { background: var(--charbon); }
+.lp-final .lp-btn-solid { background: var(--ivoire); color: var(--charbon); }
+.lp-final .lp-btn-solid:hover { background: transparent; color: var(--ivoire); }
+.lp-final .lp-btn-ghost:hover { color: var(--charbon); }
+
+/* Projets sur mobile (cartes blanches sous l'image) : textes en charbon */
+@media (max-width: 860px) {
+  .lp-slider-eyebrow { color: var(--charbon); }
+  .lp-slider-eyebrow::before { background: var(--charbon); }
+  .lp .lp-slider h3 { color: var(--charbon); }
+  .lp-slider-facts li { color: var(--charbon); }
+  .lp-slider-controls { color: var(--charbon); }
+  .lp-slider-controls button { color: var(--charbon); }
+  .lp-slider-controls button:hover { background: var(--charbon); color: var(--ivoire); }
+}
+
+/* ---------- Hero : texte à gauche, formulaire en carte à droite ---------- */
+.lp-hero {
+  height: auto;
+  min-height: 100svh;
+  align-items: flex-end;
+  padding: clamp(110px, 12vw, 150px) 0 clamp(32px, 4.5vw, 64px);
+}
+.lp-hero-inner {
+  position: relative;
+  width: 100%;
+  display: grid;
+  gap: 28px;
+  align-items: end;
+  padding: 0 var(--gutter);
+}
+.lp-hero-content { padding: 0; }
+.lp-hero-form { position: relative; width: 100%; max-width: 520px; }
+
+/* Voile plus sombre sous les textes clairs : bas, gauche et haut (logo) */
+.lp-hero-media::after {
+  background:
+    linear-gradient(0deg, rgba(0,0,0,.74) 0%, rgba(0,0,0,.46) 32%, rgba(0,0,0,.14) 64%, rgba(0,0,0,0) 100%),
+    linear-gradient(90deg, rgba(0,0,0,.56) 0%, rgba(0,0,0,.32) 46%, rgba(0,0,0,.06) 82%),
+    linear-gradient(180deg, rgba(0,0,0,.38) 0%, rgba(0,0,0,0) 30%);
+}
+.lp .lp-hero h1 {
+  margin-bottom: 16px;
+  text-shadow: 0 1px 2px rgba(0,0,0,.4), 0 4px 28px rgba(0,0,0,.5);
+}
+.lp-hero .lp-eyebrow { opacity: 1; }
+.lp-hero .lp-lead {
+  font-size: clamp(18px, 1.9vw, 26px);
+  font-weight: 400;
+  line-height: 1.35;
+  max-width: none;
+  opacity: 1;
+  text-shadow: 0 1px 2px rgba(0,0,0,.4), 0 2px 22px rgba(0,0,0,.5);
+}
+.lp-hero .lp-proofs { margin-top: 24px; }
+.lp-hero .lp-proofs li {
+  color: #fff;
+  background: rgba(0, 0, 0, .34);
+  border-color: rgba(239, 237, 232, .75);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+/* La carte du formulaire ressort sur la photo */
+.lp-hero .lp-form {
+  border-color: transparent;
+  box-shadow: 0 30px 90px -18px rgba(0, 0, 0, .6);
+}
+
+@media (min-width: 961px) {
+  /* marge basse : la carte reste au-dessus du bandeau cookies à la première visite */
+  .lp-hero { padding-bottom: 104px; }
+  .lp-hero-inner {
+    grid-template-columns: minmax(0, 1fr) minmax(400px, 480px);
+    gap: clamp(40px, 6vw, 96px);
+  }
+  /* hauteur réservée : la carte garde le même haut d'une étape à l'autre (pas de saut) */
+  .lp-hero-form { justify-self: end; min-height: 470px; }
+}
+
+/* Tablette et mobile : titre, puis carte du formulaire juste en dessous,
+   à cheval sur le bas de la photo */
+@media (max-width: 960px) {
+  .lp-hero {
+    min-height: 0;
+    align-items: flex-start;
+    padding: 104px 0 0;
+  }
+  .lp-hero-media { bottom: 96px; }
+  .lp-hero-inner { padding-bottom: 32px; gap: 24px; }
+  .lp-hero-form { max-width: none; }
+  .lp-hero-media::after {
+    background:
+      linear-gradient(0deg, rgba(0,0,0,.6) 0%, rgba(0,0,0,.3) 40%, rgba(0,0,0,.1) 100%),
+      linear-gradient(180deg, rgba(0,0,0,.4) 0%, rgba(0,0,0,.2) 40%, rgba(0,0,0,0) 100%);
+    background-blend-mode: normal;
+  }
+  .lp-hero .lp-form { box-shadow: 0 24px 60px -24px rgba(0, 0, 0, .5); border-color: var(--bleu-line); }
+}
+@media (max-width: 560px) {
+  .lp-hero { padding-top: 116px; }
+  .lp-hero .lp-eyebrow { margin-bottom: 12px !important; }
+  .lp .lp-hero h1 { margin-bottom: 10px; }
+  .lp-hero .lp-proofs { margin-top: 16px; }
+  .lp-hero-content { padding-bottom: 0; }
+  .lp-hero .lp-form { padding: 20px 18px; }
+  .lp-hero .lp-progress { margin: 12px 0 20px; }
+  .lp-hero .lp-question { margin-bottom: 16px !important; }
+}
+
+/* ---------- Formulaire : un champ par écran ---------- */
+.lp-single { display: grid; }
+label.lp-question { display: block; }
+.lp-field { position: relative; }
+.lp-field input {
+  width: 100%;
+  font-family: var(--f-body);
+  font-size: 16px; /* évite le zoom automatique sur iPhone */
+  color: var(--charbon);
+  background: var(--blanc);
+  border: 1px solid var(--bleu-line);
+  border-radius: var(--radius);
+  padding: 16px 16px;
+  min-height: 56px;
+  transition: border-color .2s var(--ease);
+}
+.lp-field input::placeholder { color: var(--charbon); opacity: .4; }
+.lp-field input:focus { outline: none; border-color: var(--bleu); }
+.lp-unit {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 15px;
+  color: var(--charbon);
+  opacity: .55;
+  pointer-events: none;
+}
+.lp-field:has(.lp-unit) input { padding-right: 48px; }
+.lp-single .lp-submit { margin-top: 16px; }
+.lp-single .lp-reassure { margin: 14px 0 0 !important; }
+.lp-single .lp-error { margin-top: 12px; }
+.lp-single .lp-legal { margin-top: 14px; }

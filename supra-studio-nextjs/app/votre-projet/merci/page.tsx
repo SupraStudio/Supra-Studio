@@ -28,8 +28,8 @@ export default function MerciPage() {
           <ThanksClient />
         </h1>
         <p className="lp-thanks-lead">
-          Paul ou Beatrice vous rappelle <strong>{CALLBACK_PROMISE}</strong>, pour mieux comprendre
-          votre projet et convenir d&apos;une visite.
+          Un architecte de Supra Studio vous rappelle <strong>{CALLBACK_PROMISE}</strong>, pour
+          préciser votre projet et vous transmettre votre devis.
         </p>
 
         <div className="lp-thanks-offer">

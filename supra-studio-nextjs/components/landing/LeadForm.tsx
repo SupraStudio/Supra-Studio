@@ -15,16 +15,33 @@ import {
 
 type Answers = Record<string, string>;
 
-const TOTAL = FORM_STEPS.length + 1; // questions + coordonnées
+// Parcours en 6 écrans (déc. 2026) :
+//   0-1  questions à réponses (propriétaire, projet)   -> FORM_STEPS
+//   2    surface en m² (champ libre)
+//   3-5  coordonnées, un champ par écran : prénom et nom, téléphone, e-mail
+const CHOICES = FORM_STEPS.length;
+const SURFACE_STEP = CHOICES;
+const NAME_STEP = CHOICES + 1;
+const PHONE_STEP = CHOICES + 2;
+const EMAIL_STEP = CHOICES + 3;
+const TOTAL = EMAIL_STEP + 1;
+
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export default function LeadForm() {
   const router = useRouter();
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState<Answers>({});
+  const [surface, setSurface] = useState("");
+  const [nom, setNom] = useState("");
+  const [telephone, setTelephone] = useState("");
+  const [email, setEmail] = useState("");
+  const [website, setWebsite] = useState(""); // champ anti-spam
   const [sending, setSending] = useState(false);
   const [error, setError] = useState("");
   const [gclid, setGclid] = useState("");
   const headingRef = useRef<HTMLParagraphElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
 
   // Récupère le gclid ajouté par Google Ads dans l'URL, et le garde pour la session
   useEffect(() => {
@@ -37,11 +54,14 @@ export default function LeadForm() {
     }
   }, []);
 
-  // Accessibilité : focus sur la nouvelle question à chaque étape
+  // Accessibilité : focus sur le champ (ou la question) à chaque étape, sans faire défiler la page
   useEffect(() => {
-    if (step > 0) headingRef.current?.focus();
+    if (step > 0) {
+      const target = inputRef.current ?? headingRef.current;
+      target?.focus({ preventScroll: true });
+    }
     // Suivi : arrivée sur l'étape des coordonnées
-    if (step === FORM_STEPS.length) trackEventOnce("lp_contact_view");
+    if (step === NAME_STEP) trackEventOnce("lp_contact_view");
   }, [step]);
 
   function choose(field: string, value: string) {
@@ -58,54 +78,38 @@ export default function LeadForm() {
     setStep((s) => Math.max(0, s - 1));
   }
 
-  async function submit(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    if (sending) return;
-    const form = e.currentTarget;
-    const data = new FormData(form);
+  function fail(type: string, message: string) {
+    trackEvent("lp_form_error", { error_type: type });
+    setError(message);
+  }
 
-    const prenom = String(data.get("prenom") || "").trim();
-    const telephone = String(data.get("telephone") || "").trim();
-    const email = String(data.get("email") || "").trim();
-    // Le code postal n'est plus demandé (déc. 2026) : la clé part quand même, vide,
-    // pour ne pas décaler les colonnes de la Google Sheet ni le transfert vers le Cockpit.
-    const code_postal = "";
-
-    if (!prenom || !telephone) {
-      trackEvent("lp_form_error", { error_type: "champs_vides" });
-      setError("Merci d'indiquer votre prénom et votre téléphone.");
-      return;
-    }
-    if (telephone.replace(/[^\d]/g, "").length < 9) {
-      trackEvent("lp_form_error", { error_type: "telephone" });
-      setError("Le numéro de téléphone semble incomplet.");
-      return;
-    }
-    // Email facultatif : on ne vérifie que son format s'il est renseigné
-    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      trackEvent("lp_form_error", { error_type: "email" });
-      setError("L'adresse email semble incomplète.");
-      return;
-    }
+  async function send() {
+    const cleanSurface = surface.trim().replace(/\s*m(²|2)?\s*$/i, "");
+    const fullName = nom.trim().replace(/\s+/g, " ");
 
     setError("");
     setSending(true);
 
     const payload = new URLSearchParams({
-      prenom,
-      telephone,
-      email,
-      code_postal,
-      // La question « propriétaire » n'est plus posée (déc. 2026) : le champ part toujours,
-      // avec une valeur vide, pour conserver les colonnes de la Google Sheet et du Cockpit.
+      // « Prénom Nom » est saisi dans un seul champ : il part dans la colonne « prenom ».
+      prenom: fullName,
+      telephone: telephone.trim(),
+      email: email.trim(),
+      // Le code postal n'est plus demandé : la clé part quand même, vide,
+      // pour ne pas décaler les colonnes de la Google Sheet ni le transfert vers le Cockpit.
+      code_postal: "",
       proprietaire: answers.proprietaire || "",
-      type_bien: answers.type_bien || "",
+      // « type de bien » et « délai » ne sont plus demandés : champs vides conservés.
+      // La surface part sous sa propre clé « surface » ET, en filet de sécurité, dans
+      // « type_bien » tant que la colonne « surface » n'existe pas dans le script Apps Script.
+      type_bien: cleanSurface ? `Surface : ${cleanSurface} m²` : "",
+      surface: cleanSurface,
       projet: answers.projet || "",
-      budget: answers.budget || "",
-      delai: answers.delai || "",
+      budget: "",
+      delai: "",
       page: window.location.href,
       gclid,
-      website: String(data.get("website") || ""),
+      website,
       date: new Date().toISOString(),
     });
 
@@ -116,7 +120,7 @@ export default function LeadForm() {
     } catch {
       trackEvent("lp_form_error", { error_type: "connexion" });
       setSending(false);
-      setError("La connexion a échoué. Réessayez, ou appelez-nous directement.");
+      setError("La connexion a échoué. Merci de réessayer dans un instant.");
       return;
     }
 
@@ -126,7 +130,10 @@ export default function LeadForm() {
     try {
       window.sessionStorage.setItem(
         SS_LEAD,
-        JSON.stringify({ prenom, id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}` })
+        JSON.stringify({
+          prenom: fullName.split(" ")[0] || "",
+          id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
+        })
       );
     } catch {
       // sans sessionStorage, la page merci s'affiche quand même
@@ -134,8 +141,40 @@ export default function LeadForm() {
     router.push(THANKS_PATH);
   }
 
+  function next(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    if (sending) return;
+
+    if (step === SURFACE_STEP) {
+      if (!/\d/.test(surface)) return fail("surface", "Merci d'indiquer la surface en m².");
+      setError("");
+      trackEvent("lp_form_step", { step_number: step + 1, step_name: "surface" });
+      setStep(NAME_STEP);
+      return;
+    }
+    if (step === NAME_STEP) {
+      if (nom.trim().length < 2) return fail("nom", "Merci d'indiquer votre prénom et votre nom.");
+      setError("");
+      trackEvent("lp_contact_step", { step_number: step + 1, step_name: "nom" });
+      setStep(PHONE_STEP);
+      return;
+    }
+    if (step === PHONE_STEP) {
+      if (telephone.replace(/[^\d]/g, "").length < 9)
+        return fail("telephone", "Merci d'indiquer un numéro de téléphone valide.");
+      setError("");
+      trackEvent("lp_contact_step", { step_number: step + 1, step_name: "telephone" });
+      setStep(EMAIL_STEP);
+      return;
+    }
+    // Dernier écran : e-mail obligatoire, puis envoi
+    if (!EMAIL_RE.test(email.trim())) return fail("email", "Merci d'indiquer une adresse e-mail valide.");
+    void send();
+  }
+
   const current = FORM_STEPS[step];
   const progress = Math.round(((step + 1) / TOTAL) * 100);
+  const isContact = step >= NAME_STEP;
 
   return (
     <div className="lp-form">
@@ -163,7 +202,7 @@ export default function LeadForm() {
           </p>
           {/* Ligne de réassurance, uniquement sur la première question */}
           {step === 0 && (
-            <p className="lp-reassure">3 questions · 1 minute · Gratuit et sans engagement</p>
+            <p className="lp-reassure">3 questions · 2 minutes · Gratuit et sans engagement</p>
           )}
           <div
             className={`lp-options${current.options.length <= 2 ? " lp-options-two" : ""}`}
@@ -183,36 +222,130 @@ export default function LeadForm() {
           </div>
         </div>
       ) : (
-        <form className="lp-step lp-contact" onSubmit={submit} noValidate>
-          <p className="lp-question" tabIndex={-1} ref={headingRef}>
-            Dernière étape : où vous rappeler ?
-          </p>
-          <p className="lp-reassure">
-            Un architecte vous rappelle pour parler de votre projet ({CALLBACK_PROMISE}). Aucun
-            démarchage.
-          </p>
-          <label>
-            <span>Prénom</span>
-            <input name="prenom" type="text" autoComplete="given-name" required />
-          </label>
-          <label>
-            <span>Téléphone</span>
-            <input name="telephone" type="tel" autoComplete="tel" inputMode="tel" required />
-          </label>
-          <label>
-            <span>
-              Email <em className="lp-optional">(facultatif)</em>
-            </span>
-            <input name="email" type="email" autoComplete="email" inputMode="email" />
-          </label>
+        <form
+          className="lp-step lp-single"
+          key={step}
+          onSubmit={next}
+          noValidate
+        >
+          {step === SURFACE_STEP && (
+            <>
+              <label className="lp-question" htmlFor="lp-surface">
+                Combien de m² ?
+              </label>
+              <div className="lp-field">
+                <input
+                  id="lp-surface"
+                  ref={inputRef}
+                  name="surface"
+                  type="text"
+                  inputMode="decimal"
+                  autoComplete="off"
+                  placeholder="Ex. 65"
+                  value={surface}
+                  onChange={(e) => {
+                    setSurface(e.target.value);
+                    setError("");
+                  }}
+                />
+                <span className="lp-unit" aria-hidden="true">
+                  m²
+                </span>
+              </div>
+            </>
+          )}
+
+          {step === NAME_STEP && (
+            <>
+              <label className="lp-question" htmlFor="lp-nom">
+                Comment vous appelez-vous ?
+              </label>
+              <div className="lp-field">
+                <input
+                  id="lp-nom"
+                  ref={inputRef}
+                  name="nom"
+                  type="text"
+                  autoComplete="name"
+                  placeholder="Prénom Nom"
+                  value={nom}
+                  onChange={(e) => {
+                    setNom(e.target.value);
+                    setError("");
+                  }}
+                />
+              </div>
+            </>
+          )}
+
+          {step === PHONE_STEP && (
+            <>
+              <label className="lp-question" htmlFor="lp-tel">
+                À quel numéro vous joindre ?
+              </label>
+              <div className="lp-field">
+                <input
+                  id="lp-tel"
+                  ref={inputRef}
+                  name="telephone"
+                  type="tel"
+                  autoComplete="tel"
+                  inputMode="tel"
+                  placeholder="Téléphone"
+                  value={telephone}
+                  onChange={(e) => {
+                    setTelephone(e.target.value);
+                    setError("");
+                  }}
+                />
+              </div>
+            </>
+          )}
+
+          {step === EMAIL_STEP && (
+            <>
+              <label className="lp-question" htmlFor="lp-mail">
+                Où vous envoyer votre devis ?
+              </label>
+              <div className="lp-field">
+                <input
+                  id="lp-mail"
+                  ref={inputRef}
+                  name="email"
+                  type="email"
+                  autoComplete="email"
+                  inputMode="email"
+                  placeholder="E-mail"
+                  value={email}
+                  onChange={(e) => {
+                    setEmail(e.target.value);
+                    setError("");
+                  }}
+                />
+              </div>
+              <p className="lp-reassure">
+                Un architecte vous rappelle {CALLBACK_PROMISE}, pour préciser votre projet et vous
+                transmettre votre devis. Aucun démarchage.
+              </p>
+            </>
+          )}
 
           {/* Champ anti-spam invisible : les robots le remplissent, pas les humains */}
-          <div className="lp-hp" aria-hidden="true">
-            <label>
-              Site web
-              <input name="website" type="text" tabIndex={-1} autoComplete="off" />
-            </label>
-          </div>
+          {isContact && (
+            <div className="lp-hp" aria-hidden="true">
+              <label>
+                Site web
+                <input
+                  name="website"
+                  type="text"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  value={website}
+                  onChange={(e) => setWebsite(e.target.value)}
+                />
+              </label>
+            </div>
+          )}
 
           {error && (
             <p className="lp-error" role="alert">
@@ -221,14 +354,17 @@ export default function LeadForm() {
           )}
 
           <button type="submit" className="lp-submit" disabled={sending}>
-            {sending ? "Envoi en cours…" : "Être rappelé"}
+            {step === EMAIL_STEP ? (sending ? "Envoi en cours…" : "Obtenir mon devis") : "Continuer"}
           </button>
-          <p className="lp-legal">
-            Vos informations servent uniquement à vous recontacter au sujet de votre projet.{" "}
-            <a href="/politique-confidentialite" target="_blank" rel="noopener">
-              Politique de confidentialité
-            </a>.
-          </p>
+
+          {isContact && (
+            <p className="lp-legal">
+              Vos informations servent uniquement à vous recontacter au sujet de votre projet.{" "}
+              <a href="/politique-confidentialite" target="_blank" rel="noopener">
+                Politique de confidentialité
+              </a>.
+            </p>
+          )}
         </form>
       )}
 

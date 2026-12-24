@@ -150,47 +150,25 @@ export default function VotreProjetPage() {
               src="/assets/icons/logo-supra-studio-architecte-interieur-paysagiste.svg"
               alt="Supra Studio"
             />
-            <a href="#formulaire" className="lp-header-call" data-track-cta="entete">
-              Être rappelé
-            </a>
           </header>
 
-          <div className="lp-hero-content">
-            <p className="lp-eyebrow">Architecture intérieure et paysage</p>
-            <h1>Architecte d&apos;intérieur à&nbsp;Paris</h1>
-            <div className="lp-hero-foot">
-              <div>
-                <p className="lp-lead">
-                  Rénovation complète d&apos;appartements, de maisons et de locaux professionnels,
-                  de la conception au suivi de chantier.
-                </p>
-                <ul className="lp-proofs">
-                  <li>
-                    <strong>5,0 ★</strong> sur Google
-                  </li>
-                  <li>Visite sur place offerte</li>
-                  <li>Rappel {CALLBACK_PROMISE.replace(", du lundi au vendredi", "")}</li>
-                </ul>
-              </div>
-              <a href="#formulaire" className="lp-hero-cta" data-track-cta="hero">
-                Décrire mon projet
-              </a>
+          <div className="lp-hero-inner">
+            <div className="lp-hero-content">
+              <p className="lp-eyebrow">Architecture intérieure et paysage</p>
+              <h1>Architecte d&apos;intérieur à&nbsp;Paris</h1>
+              <p className="lp-lead">Estimation de vos travaux en 2&nbsp;min</p>
+              <ul className="lp-proofs">
+                <li>
+                  <strong>5,0 ★</strong> sur Google
+                </li>
+                <li>Visite sur place offerte</li>
+              </ul>
             </div>
-          </div>
-        </section>
 
-        {/* ---------- Bandeau formulaire, sur toute la largeur ---------- */}
-        <section className="lp-form-band" id="formulaire">
-          <div className="lp-wrap lp-form-band-inner">
-            <div className="lp-form-band-text">
-              <p className="lp-label">Votre projet</p>
-              <h2>Parlons de votre projet</h2>
-              <p>
-                Trois questions, puis vos coordonnées. Visite sur place offerte, rappel{" "}
-                {CALLBACK_PROMISE}.
-              </p>
+            {/* Formulaire visible dès l'ouverture de la page (ancre #formulaire) */}
+            <div className="lp-hero-form" id="formulaire">
+              <LeadForm />
             </div>
-            <LeadForm />
           </div>
         </section>
 
@@ -250,7 +228,7 @@ export default function VotreProjetPage() {
             </p>
             <div className="lp-mid-cta-actions">
               <a href="#formulaire" className="lp-btn lp-btn-solid" data-track-cta="apres_projets">
-                Décrire mon projet
+                Estimation gratuite
               </a>
             </div>
           </div>
@@ -354,7 +332,7 @@ export default function VotreProjetPage() {
             <p className="lp-areas">{AREAS.map((a) => a.replace(/-/g, "\u2011")).join(" · ")}</p>
             <div className="lp-final-actions">
               <a href="#formulaire" className="lp-btn lp-btn-solid" data-track-cta="section_finale">
-                Décrire mon projet
+                Estimation gratuite
               </a>
             </div>
             <p className="lp-final-note">Rappel {CALLBACK_PROMISE}.</p>
