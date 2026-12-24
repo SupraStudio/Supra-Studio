@@ -1296,3 +1296,53 @@ label.lp-question { display: block; }
 @media (max-width: 560px) {
   .lp-form-title { font-size: 19px; }
 }
+
+/* ============================================================
+   EFFET DE DÉFILEMENT DU HERO (ordinateur)
+   La scène reste épinglée pendant 80 % d'un écran de défilement ; la variable --p (0 → 1),
+   pilotée par HeroScroll.tsx, élargit la carte du formulaire jusqu'à la pleine largeur
+   pendant que le texte s'efface. Mobile / tablette / « réduire les animations » : inchangé.
+   ============================================================ */
+.lp-hero { --p: 0; }
+.lp-hero-stage { display: contents; }
+
+@media (min-width: 961px) and (prefers-reduced-motion: no-preference) {
+  .lp-hero {
+    display: block;
+    height: calc(100svh + 80svh);
+    min-height: 0;
+    padding: 0;
+    overflow: visible;
+    isolation: auto;
+  }
+  .lp-hero-stage {
+    display: block;
+    position: sticky;
+    top: 0;
+    height: 100svh;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .lp-hero-media { filter: brightness(calc(1 - var(--p) * .3)); }
+  .lp-hero-inner { position: absolute; inset: 0; display: block; padding: 0; }
+  .lp-hero-content {
+    position: absolute;
+    left: var(--gutter);
+    bottom: 104px;
+    width: auto;
+    max-width: calc(100% - 480px - 3 * var(--gutter));
+    opacity: calc(1 - var(--p) * 2.2);
+    transform: translateY(calc(var(--p) * -30px));
+  }
+  .lp-hero-form {
+    position: absolute;
+    right: var(--gutter);
+    bottom: 104px;
+    z-index: 3;
+    width: calc(480px + (100% - 2 * var(--gutter) - 480px) * var(--p));
+    max-width: none;
+    min-height: 0;
+  }
+  /* Carte large : le contenu reste centré, limité à 760 px, pour garder une lecture confortable */
+  .lp-hero .lp-form { padding: 32px max(36px, calc((100% - 760px) / 2)); }
+}

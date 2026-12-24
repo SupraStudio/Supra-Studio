@@ -3,6 +3,7 @@ import "./landing.css";
 import LeadForm from "@/components/landing/LeadForm";
 import StickyBar from "@/components/landing/StickyBar";
 import LandingTracker from "@/components/landing/LandingTracker";
+import HeroScroll from "@/components/landing/HeroScroll";
 import Gallery from "@/components/landing/Gallery";
 import { CALLBACK_PROMISE } from "@/lib/landing";
 
@@ -136,38 +137,41 @@ export default function VotreProjetPage() {
       <main>
         {/* ---------- Hero plein écran : même photo que la page d'accueil ---------- */}
         <section className="lp-hero">
-          <div className="lp-hero-media">
-            <img
-              src="/assets/images/architecte-interieur-paris-salon-renove.jpg"
-              alt="Salon d'un appartement parisien rénové"
-              fetchPriority="high"
-            />
-          </div>
-
-          <header className="lp-header">
-            <img
-              className="lp-logo"
-              src="/assets/icons/logo-supra-studio-architecte-interieur-paysagiste.svg"
-              alt="Supra Studio"
-            />
-          </header>
-
-          <div className="lp-hero-inner">
-            <div className="lp-hero-content">
-              <p className="lp-eyebrow">Architecture intérieure et paysage</p>
-              <h1>Architecte d&apos;intérieur à&nbsp;Paris</h1>
-              <p className="lp-lead">Estimation de vos travaux en 2&nbsp;min</p>
-              <ul className="lp-proofs">
-                <li>
-                  <strong>5,0 ★</strong> sur Google
-                </li>
-                <li>Visite sur place offerte</li>
-              </ul>
+          {/* Scène : sur ordinateur, elle reste épinglée pendant que le formulaire s'élargit (voir HeroScroll) */}
+          <div className="lp-hero-stage">
+            <div className="lp-hero-media">
+              <img
+                src="/assets/images/architecte-interieur-paris-salon-renove.jpg"
+                alt="Salon d'un appartement parisien rénové"
+                fetchPriority="high"
+              />
             </div>
 
-            {/* Formulaire visible dès l'ouverture de la page (ancre #formulaire) */}
-            <div className="lp-hero-form" id="formulaire">
-              <LeadForm />
+            <header className="lp-header">
+              <img
+                className="lp-logo"
+                src="/assets/icons/logo-supra-studio-architecte-interieur-paysagiste.svg"
+                alt="Supra Studio"
+              />
+            </header>
+
+            <div className="lp-hero-inner">
+              <div className="lp-hero-content">
+                <p className="lp-eyebrow">Architecture intérieure et paysage</p>
+                <h1>Architecte d&apos;intérieur à&nbsp;Paris</h1>
+                <p className="lp-lead">Estimation de vos travaux en 2&nbsp;min</p>
+                <ul className="lp-proofs">
+                  <li>
+                    <strong>5,0 ★</strong> sur Google
+                  </li>
+                  <li>Visite sur place offerte</li>
+                </ul>
+              </div>
+
+              {/* Formulaire visible dès l'ouverture de la page (ancre #formulaire) */}
+              <div className="lp-hero-form" id="formulaire">
+                <LeadForm />
+              </div>
             </div>
           </div>
         </section>
@@ -353,6 +357,9 @@ export default function VotreProjetPage() {
 
       {/* Suivi GA4 du parcours (formulaire vu, défilement, boutons) */}
       <LandingTracker />
+
+      {/* Effet de défilement du hero : le formulaire s'élargit en pleine largeur (ordinateur) */}
+      <HeroScroll />
     </div>
   );
 }
