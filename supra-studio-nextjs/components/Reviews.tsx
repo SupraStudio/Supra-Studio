@@ -75,7 +75,7 @@ export default function Reviews({
           {showBadge && (
             <div className="reviews-badge">
               <span>
-                {t.reviews.ratingBadgeLabel} {GOOGLE_RATING.value.toFixed(1)}
+                {t.reviews.ratingBadgeLabel} {GOOGLE_RATING.value.toFixed(1)} · {GOOGLE_RATING.count} {t.reviews.reviewsCountSuffix}
               </span>
               <Stars rating={GOOGLE_RATING.value} />
             </div>

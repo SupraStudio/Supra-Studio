@@ -70,18 +70,18 @@ export const REVIEWS: Review[] = [
   },
 ];
 
-// ⚠️ Les 6 avis ci-dessus sont tous des 5 étoiles, mais peuvent ne pas représenter la
-// totalité des avis publiés sur votre fiche Google (encore en cours de vérification par
-// Google au moment de l'intégration). À ajuster si le total diffère une fois la fiche
-// publique et vérifiée.
+// Les 6 avis ci-dessus sont une sélection des avis 5 étoiles de la fiche Google.
+// Note et nombre d'avis (GOOGLE_RATING) : à mettre à jour depuis la fiche Google Business.
 export const GOOGLE_RATING = {
   value: 5.0,
-  count: 6,
+  count: 30,
 };
 
-// ⚠️ À remplacer par le lien réel vers vos avis Google dès que votre fiche sera vérifiée
-// (lien "g.page/r/..." ou lien "Voir tous les avis" de votre fiche Google Business Profile).
-export const GOOGLE_REVIEWS_URL = "https://www.google.com/maps";
+// Lien public vers la fiche Google (affiche la note et tous les avis).
+export const GOOGLE_REVIEWS_URL = "https://share.google/84PIKSVdr9hHeKTb5";
+
+// Lien qui ouvre directement le formulaire « Laisser un avis » (à envoyer aux clients).
+export const GOOGLE_REVIEW_WRITE_URL = "https://g.page/r/CcQOIOIbOYHcEBM/review";
 
 export function getReviewsByIds(ids: string[]) {
   return ids
