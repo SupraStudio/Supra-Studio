@@ -7,6 +7,7 @@ import Contact from "@/components/Contact";
 import { PROJECTS } from "@/lib/projects";
 import { localizeProject } from "@/lib/projects.i18n";
 import { getDict, localizedHref, type Lang } from "@/lib/i18n";
+import { imgAlt } from "@/lib/alt";
 import { projectLd, breadcrumbLd, jsonLdScript } from "@/lib/schema";
 
 // Titre « Thème : sous-titre » → libellé discret + titre principal
@@ -16,7 +17,7 @@ function splitHeading(h: string): { kicker?: string; title: string } {
 }
 
 // Bloc d'images : une image pleine largeur, ou paires côte à côte (la première en pleine largeur si le nombre est impair)
-function ImageChunk({ srcs, alt }: { srcs: string[]; alt: string }) {
+function ImageChunk({ srcs, altOf }: { srcs: string[]; altOf: (src: string) => string }) {
   if (srcs.length === 0) return null;
   const wide = srcs.length % 2 === 1 ? [srcs[0]] : [];
   const pairs = srcs.slice(wide.length);
@@ -24,14 +25,14 @@ function ImageChunk({ srcs, alt }: { srcs: string[]; alt: string }) {
     <div className="pd-media">
       {wide.map((s) => (
         <figure className={`pd-fig reveal${planClass(s)}`} key={s}>
-          <img src={s} alt={alt} loading="lazy" />
+          <img src={s} alt={altOf(s)} loading="lazy" />
         </figure>
       ))}
       {pairs.length > 0 && (
         <div className="pd-pair">
           {pairs.map((s) => (
             <figure className={`pd-fig reveal${planClass(s)}`} key={s}>
-              <img src={s} alt={alt} loading="lazy" />
+              <img src={s} alt={altOf(s)} loading="lazy" />
             </figure>
           ))}
         </div>
@@ -82,7 +83,7 @@ export default function ProjectDetail({ slug, lang }: { slug: string; lang: Lang
           <div className="hero-media">
             <img
               src={project.images[0]}
-              alt={project.name}
+              alt={imgAlt(project.images[0], `${project.name} — ${project.location}`, lang)}
               fetchPriority="high"
             />
           </div>
@@ -135,7 +136,7 @@ export default function ProjectDetail({ slug, lang }: { slug: string; lang: Lang
                       {lead && <p className="pd-lead reveal">{lead}</p>}
 
                       <figure className={`pd-fig pd-fig-first reveal${planClass(media[0])}`}>
-                        <img src={media[0]} alt={project.name} loading="eager" />
+                        <img src={media[0]} alt={imgAlt(media[0], `${project.name} — ${project.location}`, lang)} loading="eager" />
                       </figure>
 
                       {sections.map((section, i) => {
@@ -162,7 +163,7 @@ export default function ProjectDetail({ slug, lang }: { slug: string; lang: Lang
                                 ))}
                               </div>
                             </section>
-                            <ImageChunk srcs={chunks[i]} alt={`${project.name} — ${h.kicker ?? h.title}`} />
+                            <ImageChunk srcs={chunks[i]} altOf={(src) => imgAlt(src, `${project.name} — ${h.kicker ?? h.title}`, lang)} />
                           </div>
                         );
                       })}
@@ -225,7 +226,7 @@ export default function ProjectDetail({ slug, lang }: { slug: string; lang: Lang
                   <div className="project-gallery reveal">
                     {project.images.slice(1).map((img, i) => (
                       <div className="project-gallery-item" key={i}>
-                        <img src={img} alt={`${project.name} ${i + 2}`} loading="lazy" />
+                        <img src={img} alt={imgAlt(img, `${project.name} — ${project.location} (${i + 2})`, lang)} loading="lazy" />
                       </div>
                     ))}
                   </div>
@@ -235,7 +236,7 @@ export default function ProjectDetail({ slug, lang }: { slug: string; lang: Lang
                   <div className="project-gallery reveal">
                     {project.gallery.map((img, i) => (
                       <div className="project-gallery-item" key={i}>
-                        <img src={img} alt={project.name} loading="lazy" />
+                        <img src={img} alt={imgAlt(img, project.name, lang)} loading="lazy" />
                       </div>
                     ))}
                   </div>
@@ -305,7 +306,7 @@ export default function ProjectDetail({ slug, lang }: { slug: string; lang: Lang
                 {others.slice(0, 2).map((p) => (
                   <a className="pd-more-card reveal" href={localizedHref(`/projets/${p.slug}`, lang)} key={p.slug}>
                     <div className="pd-more-media">
-                      <img src={p.img} alt={p.name} loading="lazy" />
+                      <img src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" />
                     </div>
                     <p className="pd-more-cat">{p.cat}</p>
                     <h3 className="pd-more-name">{p.name}</h3>

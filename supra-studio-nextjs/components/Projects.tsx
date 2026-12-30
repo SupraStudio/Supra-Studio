@@ -31,7 +31,7 @@ export default function Projects({ full = false, lang = "fr" }: { full?: boolean
                 href={p.wip ? undefined : localizedHref(`/projets/${p.slug}`, lang)}
                 key={i}
               >
-                <img src={p.img} alt={p.name} loading="lazy" />
+                <img src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" />
                 <div className="overlay" />
                 {p.wip && <span className="wip-badge">{t.workInProgress}</span>}
                 <div className="info">
@@ -59,7 +59,7 @@ export default function Projects({ full = false, lang = "fr" }: { full?: boolean
             key={i}
           >
             <div className="pj-media">
-              <img src={p.img} alt={p.name} loading={i === 0 ? "eager" : "lazy"} />
+              <img src={p.img} alt={`${p.name} — ${p.cat}`} loading={i === 0 ? "eager" : "lazy"} />
               {p.wip && <span className="wip-badge">{t.workInProgress}</span>}
             </div>
             <div className="pj-text">

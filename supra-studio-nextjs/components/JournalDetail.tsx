@@ -276,7 +276,7 @@ export default function JournalDetail({ slug, lang }: { slug: string; lang: Lang
                     href={localizedHref(`/projets/${p.slug}`, lang)}
                     key={p.slug}
                   >
-                    <img src={p.img} alt={p.name} loading="lazy" />
+                    <img src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" />
                     <div className="overlay" />
                     <div className="info">
                       <p className="cat">{p.cat}</p>
