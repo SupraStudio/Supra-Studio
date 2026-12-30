@@ -51,7 +51,7 @@ export default function FaqPage() {
 
         <section className="faq-section">
           <div className="wrap">
-            <FAQAccordion items={items} />
+            <FAQAccordion items={items} level={2} />
           </div>
         </section>
 

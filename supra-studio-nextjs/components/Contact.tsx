@@ -85,19 +85,19 @@ export default function Contact({ asH1 = false, lang = "fr" }: { asH1?: boolean;
           </h2>
 
           <div className="info-block">
-            <h4>{t.contactPage.addressLabel}</h4>
+            <h3 className="info-label">{t.contactPage.addressLabel}</h3>
             <p>14 rue des Fonds Verts, 75012 Paris</p>
           </div>
           <div className="info-block">
-            <h4>{t.contactPage.phoneLabel}</h4>
+            <h3 className="info-label">{t.contactPage.phoneLabel}</h3>
             <a href="tel:+33643853761">06 43 85 37 61</a>
           </div>
           <div className="info-block">
-            <h4>{t.contactPage.emailLabel}</h4>
+            <h3 className="info-label">{t.contactPage.emailLabel}</h3>
             <a href="mailto:contact@suprastudio.fr">contact@suprastudio.fr</a>
           </div>
           <div className="info-block">
-            <h4>{t.contactPage.appointmentLabel}</h4>
+            <h3 className="info-label">{t.contactPage.appointmentLabel}</h3>
             <a
               href={CALENDLY_URL}
               target="_blank"
@@ -108,7 +108,7 @@ export default function Contact({ asH1 = false, lang = "fr" }: { asH1?: boolean;
           </div>
 
           <div className="info-block">
-            <h4>{t.contactPage.followLabel}</h4>
+            <h3 className="info-label">{t.contactPage.followLabel}</h3>
             <SocialLinks />
           </div>
         </div>

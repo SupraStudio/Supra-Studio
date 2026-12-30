@@ -32,7 +32,7 @@ export const dict = {
     cookieBanner: {
       title: "Cookies",
       text: "Nous utilisons des cookies Google pour mesurer l'audience du site et l'efficacité de nos annonces.",
-      link: "En savoir plus",
+      link: "Politique de confidentialité",
       accept: "Accepter",
       decline: "Refuser",
     },
@@ -380,7 +380,7 @@ export const dict = {
     cookieBanner: {
       title: "Cookies",
       text: "We use Google cookies to measure our website's audience and the performance of our ads.",
-      link: "Learn more",
+      link: "Privacy policy",
       accept: "Accept",
       decline: "Decline",
     },
@@ -728,7 +728,7 @@ export const dict = {
     cookieBanner: {
       title: "Cookie",
       text: "Utilizziamo cookie di Google per misurare l'affluenza al sito e l'efficacia dei nostri annunci.",
-      link: "Scopri di più",
+      link: "Informativa sulla privacy",
       accept: "Accetta",
       decline: "Rifiuta",
     },

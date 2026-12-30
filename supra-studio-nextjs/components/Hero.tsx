@@ -1,5 +1,6 @@
 import { getDict, localizedHref, type Lang } from "@/lib/i18n";
 import { imgSize } from "@/lib/image-sizes";
+import { heroResponsive } from "@/lib/responsive";
 
 export default function Hero({ lang = "fr" }: { lang?: Lang }) {
   const t = getDict(lang);
@@ -8,6 +9,7 @@ export default function Hero({ lang = "fr" }: { lang?: Lang }) {
       <div className="hero-media">
         <img {...imgSize("/assets/images/architecte-interieur-paris-salon-renove.webp")}
           src="/assets/images/architecte-interieur-paris-salon-renove.webp"
+          {...heroResponsive("/assets/images/architecte-interieur-paris-salon-renove.webp")}
           alt="Salon rénové par Supra Studio, Paris"
           fetchPriority="high"
         />

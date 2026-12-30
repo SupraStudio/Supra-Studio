@@ -3,7 +3,8 @@
 import { useState } from "react";
 import type { FaqItem } from "@/lib/faq";
 
-export default function FAQAccordion({ items }: { items: FaqItem[] }) {
+export default function FAQAccordion({ items, level = 3 }: { items: FaqItem[]; level?: 2 | 3 }) {
+  const Q = level === 2 ? "h2" : "h3";
   const [openId, setOpenId] = useState<string | null>(null);
 
   return (
@@ -12,7 +13,7 @@ export default function FAQAccordion({ items }: { items: FaqItem[] }) {
         const isOpen = openId === item.id;
         return (
           <div className={`faq-item${isOpen ? " is-open" : ""}`} key={item.id}>
-            <h3 className="faq-question-wrap">
+            <Q className="faq-question-wrap">
               <button
                 type="button"
                 className="faq-question"
@@ -23,7 +24,7 @@ export default function FAQAccordion({ items }: { items: FaqItem[] }) {
                 <span>{item.question}</span>
                 <span className="faq-icon" aria-hidden="true" />
               </button>
-            </h3>
+            </Q>
             <div
               id={`faq-answer-${item.id}`}
               className={`faq-answer-wrap${isOpen ? " is-open" : ""}`}

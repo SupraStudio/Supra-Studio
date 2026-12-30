@@ -1,3 +1,4 @@
+import { heroResponsive } from "@/lib/responsive";
 import { QUICK_ANSWERS, QUICK_LABEL } from "@/lib/quick-answers";
 import { planClass } from "@/lib/plan";
 import { notFound } from "next/navigation";
@@ -179,6 +180,7 @@ export default function JournalDetail({ slug, lang }: { slug: string; lang: Lang
           <div className="hero-media">
             <img {...imgSize(article.heroImage || article.cover)}
               src={article.heroImage || article.cover}
+              {...heroResponsive(article.heroImage || article.cover)}
               alt={article.title}
               fetchPriority="high"
             />

@@ -1,3 +1,4 @@
+import { heroResponsive } from "@/lib/responsive";
 import { planClass } from "@/lib/plan";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
@@ -100,6 +101,7 @@ export default function ProjectDetail({ slug, lang }: { slug: string; lang: Lang
           <div className="hero-media">
             <img {...imgSize(project.images[0])}
               src={project.images[0]}
+              {...heroResponsive(project.images[0])}
               alt={imgAlt(project.images[0], `${project.name} — ${project.location}`, lang)}
               fetchPriority="high"
             />

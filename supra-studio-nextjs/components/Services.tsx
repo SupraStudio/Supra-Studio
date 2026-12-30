@@ -11,6 +11,7 @@ export default function Services({
 }) {
   const t = getDict(lang);
   const Title = asH1 ? "h1" : "h2";
+  const CardTitle = asH1 ? "h2" : "h3";
   return (
     <section className="services" id="services">
       <div className="wrap">
@@ -26,7 +27,7 @@ export default function Services({
           {t.servicesPage.steps.map((s) => (
             <div className="service-card" key={s.num}>
               <span className="service-num">{s.num}</span>
-              <h3>{s.title}</h3>
+              <CardTitle>{s.title}</CardTitle>
               <p className="tag">{s.tag}</p>
               <p className="service-card-body">{s.body}</p>
             </div>

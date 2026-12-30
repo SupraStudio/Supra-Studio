@@ -73,12 +73,12 @@ export default function Reviews({
             <h2 className="section-title">{title || t.reviews.title}</h2>
           </div>
           {showBadge && (
-            <p className="reviews-badge">
+            <div className="reviews-badge">
               <span>
                 {t.reviews.ratingBadgeLabel} {GOOGLE_RATING.value.toFixed(1)}
               </span>
               <Stars rating={GOOGLE_RATING.value} />
-            </p>
+            </div>
           )}
         </div>
 
