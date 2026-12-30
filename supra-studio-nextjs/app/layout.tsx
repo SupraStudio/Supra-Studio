@@ -45,6 +45,27 @@ const jsonLd = {
     addressCountry: "FR",
   },
   areaServed: ["Paris", "Bordeaux", "Rome"],
+  founder: [
+    {
+      "@type": "Person",
+      "@id": "https://www.suprastudio.fr/#beatrice-congiu",
+      name: "Beatrice Congiu",
+      jobTitle: "Architecte HMONP",
+      alumniOf: { "@type": "CollegeOrUniversity", name: "Sapienza Università di Roma" },
+      url: "https://www.suprastudio.fr/studio",
+      sameAs: ["https://www.linkedin.com/in/beatrice-congiu-550757172/"],
+      worksFor: { "@id": "https://www.suprastudio.fr" },
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.suprastudio.fr/#paul-cohen",
+      name: "Paul Cohen",
+      jobTitle: "Architecte d'intérieur et paysagiste",
+      url: "https://www.suprastudio.fr/studio",
+      sameAs: ["https://www.linkedin.com/in/paul-cohen-supra/"],
+      worksFor: { "@id": "https://www.suprastudio.fr" },
+    },
+  ],
   sameAs: [
     "https://www.instagram.com/suprastudio__/",
     "https://www.linkedin.com/company/suprastudio0/",
