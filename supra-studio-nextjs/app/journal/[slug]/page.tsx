@@ -1,3 +1,4 @@
+import { ARTICLE_META, withBrand, clampDescription } from "@/lib/seo-meta";
 import type { Metadata } from "next";
 import { JOURNAL_ARTICLES } from "@/lib/journal";
 import { localizeArticle } from "@/lib/journal.i18n";
@@ -17,14 +18,16 @@ export function generateMetadata({
   if (!raw) return {};
   const article = localizeArticle(raw, "fr");
   const url = `${SITE_URL}/journal/${article.slug}`;
-  const ogTitle = article.metaTitle || article.title;
+  const seo = ARTICLE_META[article.slug]?.["fr"] ?? ARTICLE_META[article.slug]?.fr;
+  const ogTitle = seo?.title ?? (article.metaTitle || article.title);
+  const seoDescription = seo?.description ?? clampDescription(article.excerpt);
   return {
-    title: `${ogTitle} — Supra Studio`,
-    description: article.excerpt,
+    title: withBrand(ogTitle),
+    description: seoDescription,
     alternates: hreflangAlternates(`/journal/${article.slug}`, "fr"),
     openGraph: {
       title: ogTitle,
-      description: article.excerpt,
+      description: seoDescription,
       url,
       siteName: "Supra Studio",
       locale: "fr_FR",

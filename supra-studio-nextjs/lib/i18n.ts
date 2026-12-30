@@ -320,9 +320,9 @@ export const dict = {
           "Architecte d'intérieur et paysagiste à Paris : conception, plans et suivi de chantier pour votre appartement ou votre maison. Duo franco-italien.",
       },
       studio: {
-        title: "Le Studio — Supra Studio | Architecte d'intérieur & Paysagiste Paris",
+        title: "Le Studio : architectes d'intérieur à Paris | Supra Studio",
         description:
-          "Supra Studio, atelier d'architecture d'intérieur et de paysage fondé par un duo franco-italien, entre Paris, Bordeaux et Rome. Découvrez notre vision, notre équipe et nos valeurs.",
+          "Supra Studio, atelier d'architecture d'intérieur et de paysage fondé par un duo franco-italien, entre Paris, Bordeaux et Rome. Notre vision, notre équipe.",
       },
       services: {
         title: "Architecte d'intérieur à Paris : nos services | Supra Studio",
@@ -330,22 +330,22 @@ export const dict = {
           "Architecte d'intérieur à Paris : visite conseil, faisabilité, conception et suivi de travaux. Une méthode claire, de la première rencontre à la livraison.",
       },
       projects: {
-        title: "Nos Projets — Supra Studio | Architecture d'intérieur & Paysage",
+        title: "Nos projets d'architecture d'intérieur | Supra Studio",
         description:
           "Appartements rénovés, maisons neuves, jardins et restaurants : découvrez les réalisations de Supra Studio à Paris, Bordeaux et Rome.",
       },
       journal: {
-        title: "Journal — Supra Studio | Architecture d'intérieur & Paysage",
+        title: "Journal : architecture d'intérieur et paysage | Supra Studio",
         description:
           "Le journal de Supra Studio : coulisses de chantier, réflexions sur la matière et la lumière, actualités du studio, entre Paris, Bordeaux et Rome.",
       },
       faq: {
-        title: "FAQ — Supra Studio | Architecture d'intérieur & Paysage",
+        title: "FAQ architecte d'intérieur à Paris | Supra Studio",
         description:
           "Honoraires, étapes du projet, suivi de chantier, zones d'intervention : toutes les réponses à vos questions sur l'accompagnement de Supra Studio.",
       },
       contact: {
-        title: "Contact — Supra Studio | Architecte d'intérieur & Paysagiste Paris",
+        title: "Contact : parlons de votre projet | Supra Studio",
         description:
           "Contactez Supra Studio pour votre projet d'architecture d'intérieur ou de paysage à Paris. 14 rue des Fonds Verts, 75012 Paris — contact@suprastudio.fr.",
       },
@@ -663,37 +663,37 @@ export const dict = {
     },
     meta: {
       home: {
-        title: "Supra Studio | Interior Architect Paris | Landscape Designer Paris",
+        title: "Interior Architect Paris & Landscape Design | Supra Studio",
         description:
-          "Interior architect and landscape designer in Paris: renovations, new-build homes and bespoke gardens. French-Italian duo, between Paris, Bordeaux and Rome.",
+          "Interior architect and landscape designer in Paris: renovations, new-build homes and bespoke gardens. French-Italian duo in Paris, Bordeaux and Rome.",
       },
       studio: {
-        title: "The Studio — Supra Studio | Interior Architect & Landscape Designer Paris",
+        title: "The Studio: Interior Architects in Paris | Supra Studio",
         description:
-          "Supra Studio, an interior architecture and landscape design practice founded by a French-Italian duo, between Paris, Bordeaux and Rome. Discover our vision, our team and our values.",
+          "Supra Studio, an interior architecture and landscape practice founded by a French-Italian duo in Paris, Bordeaux and Rome. Our vision and team.",
       },
       services: {
-        title: "Our Services — Supra Studio | Interior Architecture & Landscape",
+        title: "Our Services: Interior Architect Paris | Supra Studio",
         description:
           "Consultation visit, feasibility, design, site supervision: discover our complete support method, from the first meeting to the handover of your project.",
       },
       projects: {
-        title: "Our Projects — Supra Studio | Interior Architecture & Landscape",
+        title: "Our Projects: Interior Architecture | Supra Studio",
         description:
           "Renovated apartments, new houses, gardens and restaurants: discover Supra Studio's projects in Paris, Bordeaux and Rome.",
       },
       journal: {
-        title: "Journal — Supra Studio | Interior Architecture & Landscape",
+        title: "Journal: Interior Architecture & Landscape | Supra Studio",
         description:
           "The Supra Studio journal: behind the scenes on site, thoughts on material and light, studio news, between Paris, Bordeaux and Rome.",
       },
       faq: {
-        title: "FAQ — Supra Studio | Interior Architecture & Landscape",
+        title: "FAQ: Interior Architect in Paris | Supra Studio",
         description:
           "Fees, project stages, site supervision, service areas: all the answers to your questions about working with Supra Studio.",
       },
       contact: {
-        title: "Contact — Supra Studio | Interior Architect & Landscape Designer Paris",
+        title: "Contact: Let's Talk About Your Project | Supra Studio",
         description:
           "Contact Supra Studio for your interior architecture or landscape design project in Paris. 14 rue des Fonds Verts, 75012 Paris — contact@suprastudio.fr.",
       },
@@ -1011,39 +1011,39 @@ export const dict = {
     },
     meta: {
       home: {
-        title: "Supra Studio | Architetto d'Interni Parigi | Paesaggista Parigi",
+        title: "Architetto d'Interni e Paesaggista a Parigi | Supra Studio",
         description:
           "Architetto d'interni e paesaggista a Parigi: ristrutturazioni, case nuove e giardini su misura. Duo franco-italiano, tra Parigi, Bordeaux e Roma.",
       },
       studio: {
-        title: "Lo Studio — Supra Studio | Architetto d'interni e Paesaggista Parigi",
+        title: "Lo Studio: architetti d'interni a Parigi | Supra Studio",
         description:
-          "Supra Studio, studio di architettura d'interni e paesaggio fondato da un duo franco-italiano, tra Parigi, Bordeaux e Roma. Scoprite la nostra visione, il nostro team e i nostri valori.",
+          "Supra Studio, studio di architettura d'interni e paesaggio fondato da un duo franco-italiano tra Parigi, Bordeaux e Roma. La nostra visione e il team.",
       },
       services: {
-        title: "I Nostri Servizi — Supra Studio | Architettura d'interni e Paesaggio",
+        title: "I Nostri Servizi: architetto d'interni | Supra Studio",
         description:
-          "Visita conoscitiva, fattibilità, progettazione, direzione lavori: scoprite il nostro metodo di accompagnamento completo, dal primo incontro alla consegna del vostro progetto.",
+          "Visita conoscitiva, fattibilità, progettazione, direzione lavori: il nostro metodo di accompagnamento, dal primo incontro alla consegna.",
       },
       projects: {
-        title: "I Nostri Progetti — Supra Studio | Architettura d'interni e Paesaggio",
+        title: "I Nostri Progetti: architettura d'interni | Supra Studio",
         description:
           "Appartamenti ristrutturati, case nuove, giardini e ristoranti: scoprite le realizzazioni di Supra Studio a Parigi, Bordeaux e Roma.",
       },
       journal: {
-        title: "Journal — Supra Studio | Architettura d'interni e Paesaggio",
+        title: "Journal: architettura d'interni e paesaggio | Supra Studio",
         description:
           "Il journal di Supra Studio: dietro le quinte del cantiere, riflessioni sulla materia e sulla luce, novità dello studio, tra Parigi, Bordeaux e Roma.",
       },
       faq: {
-        title: "FAQ — Supra Studio | Architettura d'interni e Paesaggio",
+        title: "FAQ: architetto d'interni a Parigi | Supra Studio",
         description:
           "Onorari, fasi del progetto, direzione lavori, aree di intervento: tutte le risposte alle vostre domande su come lavoriamo da Supra Studio.",
       },
       contact: {
-        title: "Contatti — Supra Studio | Architetto d'interni e Paesaggista Parigi",
+        title: "Contatti: parliamo del vostro progetto | Supra Studio",
         description:
-          "Contattate Supra Studio per il vostro progetto di architettura d'interni o paesaggio a Parigi. 14 rue des Fonds Verts, 75012 Parigi — contact@suprastudio.fr.",
+          "Contattate Supra Studio per il vostro progetto di architettura d'interni o paesaggio a Parigi. 14 rue des Fonds Verts, 75012 Parigi.",
       },
       projectSuffix: "Un progetto Supra Studio, studio di architettura d'interni e paesaggio.",
       legalNotice: {
