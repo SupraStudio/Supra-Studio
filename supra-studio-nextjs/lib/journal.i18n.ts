@@ -1,6 +1,7 @@
 import type { JournalArticle } from "./journal";
 import type { Lang } from "./i18n";
 import { JOURNAL_I18N_EXTRA } from "./journal.i18n.extra";
+import { withInternalLinks } from "./journal.i18n.links";
 
 type ArticleTranslation = {
   title?: string;
@@ -3993,10 +3994,10 @@ const JOURNAL_I18N_BASE: Record<string, Partial<Record<"en" | "it", ArticleTrans
   },
 };
 
-export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTranslation>>> = {
+export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTranslation>>> = withInternalLinks({
   ...JOURNAL_I18N_BASE,
   ...JOURNAL_I18N_EXTRA,
-};
+});
 
 export function localizeArticle(article: JournalArticle, lang: Lang): JournalArticle {
   if (lang === "fr") return article;
