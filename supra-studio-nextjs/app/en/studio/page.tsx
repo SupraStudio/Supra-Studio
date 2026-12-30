@@ -7,6 +7,7 @@ import Vision from "@/components/Vision";
 import Studio from "@/components/Studio";
 import SplitTwo from "@/components/SplitTwo";
 import Reviews from "@/components/Reviews";
+import RelatedLinks from "@/components/RelatedLinks";
 import Contact from "@/components/Contact";
 import { dict, hreflangAlternates, getDict } from "@/lib/i18n";
 
@@ -24,6 +25,7 @@ export default function StudioPage() {
         <Studio full lang="en" />
         <SplitTwo lang="en" />
         <Reviews lang="en" ids={["louis-guiter", "gui-hun"]} variant="compact" title={t.reviews.studioTitle} />
+        <RelatedLinks lang="en" page="studio" />
         <Contact lang="en" />
       </main>
       <Footer lang="en" />

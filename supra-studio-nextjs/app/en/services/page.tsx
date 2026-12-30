@@ -6,6 +6,7 @@ import Services from "@/components/Services";
 import InterventionAreas from "@/components/InterventionAreas";
 import MethodTimeline from "@/components/MethodTimeline";
 import Reviews from "@/components/Reviews";
+import RelatedLinks from "@/components/RelatedLinks";
 import Contact from "@/components/Contact";
 import { dict, hreflangAlternates, getDict } from "@/lib/i18n";
 
@@ -22,6 +23,7 @@ export default function ServicesPage() {
         <InterventionAreas lang="en" />
         <MethodTimeline lang="en" />
         <Reviews lang="en" ids={["henri", "brian-duy-nguyen"]} variant="compact" title={t.reviews.servicesTitle} />
+        <RelatedLinks lang="en" page="services" />
         <Contact lang="en" />
       </main>
       <Footer lang="en" />

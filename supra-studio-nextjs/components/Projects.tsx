@@ -1,6 +1,7 @@
 import { PROJECTS } from "@/lib/projects";
 import { localizeProject } from "@/lib/projects.i18n";
 import { getDict, localizedHref, type Lang } from "@/lib/i18n";
+import { imgSize } from "@/lib/image-sizes";
 
 export default function Projects({ full = false, lang = "fr" }: { full?: boolean; lang?: Lang }) {
   const t = getDict(lang);
@@ -31,7 +32,7 @@ export default function Projects({ full = false, lang = "fr" }: { full?: boolean
                 href={p.wip ? undefined : localizedHref(`/projets/${p.slug}`, lang)}
                 key={i}
               >
-                <img src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" />
+                <img {...imgSize(p.img)} src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" />
                 <div className="overlay" />
                 {p.wip && <span className="wip-badge">{t.workInProgress}</span>}
                 <div className="info">
@@ -59,7 +60,7 @@ export default function Projects({ full = false, lang = "fr" }: { full?: boolean
             key={i}
           >
             <div className="pj-media">
-              <img src={p.img} alt={`${p.name} — ${p.cat}`} loading={i === 0 ? "eager" : "lazy"} />
+              <img {...imgSize(p.img)} src={p.img} alt={`${p.name} — ${p.cat}`} loading={i === 0 ? "eager" : "lazy"} />
               {p.wip && <span className="wip-badge">{t.workInProgress}</span>}
             </div>
             <div className="pj-text">

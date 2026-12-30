@@ -1,11 +1,12 @@
 import { getDict, localizedHref, type Lang } from "@/lib/i18n";
+import { imgSize } from "@/lib/image-sizes";
 
 export default function Hero({ lang = "fr" }: { lang?: Lang }) {
   const t = getDict(lang);
   return (
     <section className="hero">
       <div className="hero-media">
-        <img
+        <img {...imgSize("/assets/images/architecte-interieur-paris-salon-renove.webp")}
           src="/assets/images/architecte-interieur-paris-salon-renove.webp"
           alt="Salon rénové par Supra Studio, Paris"
           fetchPriority="high"

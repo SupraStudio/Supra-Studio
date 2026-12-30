@@ -1,6 +1,7 @@
 import { getSortedArticles } from "@/lib/journal";
 import { localizeArticle } from "@/lib/journal.i18n";
 import { getDict, localizedHref, type Lang } from "@/lib/i18n";
+import { imgSize } from "@/lib/image-sizes";
 
 function formatDate(iso: string, lang: Lang) {
   const localeMap: Record<Lang, string> = { fr: "fr-FR", en: "en-GB", it: "it-IT" };
@@ -39,7 +40,7 @@ export default function Journal({ lang = "fr" }: { lang?: Lang }) {
       <div className="wrap">
         <a className="jl-featured reveal" href={localizedHref(`/journal/${featured.slug}`, lang)}>
           <div className="jl-featured-media">
-            <img src={featured.cover} alt={featured.title} loading="eager" />
+            <img {...imgSize(featured.cover)} src={featured.cover} alt={featured.title} loading="eager" />
           </div>
           <div className="jl-featured-text">
             <p className="jl-kicker">{t.journalPage.featured}</p>
@@ -68,7 +69,7 @@ export default function Journal({ lang = "fr" }: { lang?: Lang }) {
                 return (
                   <a className="jl-card reveal" href={localizedHref(`/journal/${a.slug}`, lang)} key={a.slug}>
                     <div className="jl-card-media">
-                      <img src={a.cover} alt={a.title} loading="lazy" />
+                      <img {...imgSize(a.cover)} src={a.cover} alt={a.title} loading="lazy" />
                     </div>
                     <p className="jl-meta">
                       <span>{a.category}</span>

@@ -1,11 +1,12 @@
 import { getDict, type Lang } from "@/lib/i18n";
+import { imgSize } from "@/lib/image-sizes";
 
 export default function StudioHero({ lang = "fr" }: { lang?: Lang }) {
   const t = getDict(lang);
   return (
     <section className="hero">
       <div className="hero-media">
-        <img
+        <img {...imgSize("/assets/images/toits-paris-architecte-interieur-paysagiste.webp")}
           src="/assets/images/toits-paris-architecte-interieur-paysagiste.webp"
           alt="Toits de Paris, vue depuis Montmartre"
           fetchPriority="high"

@@ -546,7 +546,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       },
     ],
     keywords: ["Rénovation globale", "Restructuration appartement", "Maîtrise d'œuvre"],
-    relatedProjects: ["casa-duy", "maison-kleber"],
+    relatedProjects: ["casa-duy", "maison-kleber", "brasserie"],
   },
   {
     slug: "vision-architecturale-volumes-lumiere-matiere",
@@ -616,7 +616,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       },
     ],
     keywords: ["Architecture d'intérieur", "Volumes et lumière", "Matériaux nobles"],
-    relatedProjects: ["maison-kleber", "giardino-de-ninno"],
+    relatedProjects: ["maison-kleber", "giardino-de-ninno", "brasserie"],
   },
   {
     slug: "materiaux-biosources-architecture-durable-interieur-paysage",

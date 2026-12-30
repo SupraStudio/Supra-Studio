@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
 import FAQAccordion from "@/components/FAQAccordion";
+import RelatedLinks from "@/components/RelatedLinks";
 import Contact from "@/components/Contact";
 import { getLocalizedFaqItems } from "@/lib/faq.i18n";
 import { dict, getDict, hreflangAlternates } from "@/lib/i18n";
@@ -51,6 +52,8 @@ export default function FaqPage() {
             <FAQAccordion items={items} />
           </div>
         </section>
+
+        <RelatedLinks lang={lang} page="faq" />
 
         <Contact lang={lang} />
       </main>

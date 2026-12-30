@@ -1,4 +1,5 @@
 import { getDict, localizedHref, type Lang } from "@/lib/i18n";
+import { imgSize } from "@/lib/image-sizes";
 
 export default function Studio({ full = false, lang = "fr" }: { full?: boolean; lang?: Lang }) {
   const t = getDict(lang);
@@ -7,14 +8,14 @@ export default function Studio({ full = false, lang = "fr" }: { full?: boolean; 
       <div className="wrap studio-grid">
         <div className={`studio-media-wrap reveal${full ? " studio-duo" : ""}`}>
           <div className="studio-media">
-            <img
+            <img {...imgSize("/assets/images/paul-beatrice-fondateurs-supra-studio.webp")}
               src="/assets/images/paul-beatrice-fondateurs-supra-studio.webp"
               alt="Beatrice et Paul, fondateurs de Supra Studio"
             />
           </div>
           {full && (
             <div className="studio-media">
-              <img
+              <img {...imgSize("/assets/images/duo-architectes-supra-studio-portrait.webp")}
                 src="/assets/images/duo-architectes-supra-studio-portrait.webp"
                 alt="Beatrice et Paul, fondateurs de Supra Studio"
               />

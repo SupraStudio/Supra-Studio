@@ -6,6 +6,7 @@ import LandingTracker from "@/components/landing/LandingTracker";
 import HeroScroll from "@/components/landing/HeroScroll";
 import Gallery from "@/components/landing/Gallery";
 import { CALLBACK_PROMISE } from "@/lib/landing";
+import { imgSize } from "@/lib/image-sizes";
 
 // Landing page Google Ads : hors référencement naturel, hors sitemap, sans menu.
 export const metadata: Metadata = {
@@ -140,7 +141,7 @@ export default function VotreProjetPage() {
           {/* Enveloppe sans effet de mise en page : le formulaire s'élargit au défilement (voir HeroScroll) */}
           <div className="lp-hero-stage">
             <div className="lp-hero-media">
-              <img
+              <img {...imgSize("/assets/images/architecte-interieur-paris-salon-renove.webp")}
                 src="/assets/images/architecte-interieur-paris-salon-renove.webp"
                 alt="Salon d'un appartement parisien rénové"
                 fetchPriority="high"
@@ -242,7 +243,7 @@ export default function VotreProjetPage() {
         <section className="lp-section lp-duo">
           <div className="lp-wrap lp-duo-inner">
             <div className="lp-duo-img">
-              <img
+              <img {...imgSize("/assets/images/paul-beatrice-fondateurs-supra-studio.webp")}
                 src="/assets/images/paul-beatrice-fondateurs-supra-studio.webp"
                 alt="Paul Cohen et Beatrice Congiu, fondateurs de Supra Studio"
                 loading="lazy"

@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { imgSize } from "@/lib/image-sizes";
 
 type Img = { src: string; alt: string };
 
@@ -81,7 +82,7 @@ export default function Gallery({
     >
       <div className="lp-slider-media" style={{ aspectRatio: ratio }}>
         {images.map((im, i) => (
-          <img
+          <img {...imgSize(im.src)}
             key={im.src}
             src={im.src}
             alt={im.alt}

@@ -13,6 +13,7 @@ import { PROJECTS } from "@/lib/projects";
 import { localizeProject } from "@/lib/projects.i18n";
 import { getDict, localizedHref, type Lang } from "@/lib/i18n";
 import { articleLd, breadcrumbLd, jsonLdScript } from "@/lib/schema";
+import { imgSize } from "@/lib/image-sizes";
 
 export { getArticleBySlug };
 
@@ -124,7 +125,7 @@ const cleanHeading = (h: string) => h.replace(/^\d+\.\s*/, "");
 function ArticleImage({ src, alt, caption }: { src: string; alt: string; caption?: string }) {
   return (
     <figure className={`ja-fig${planClass(src)}`}>
-      <img src={src} alt={alt} loading="lazy" />
+      <img {...imgSize(src)} src={src} alt={alt} loading="lazy" />
       {caption && <figcaption>{caption}</figcaption>}
     </figure>
   );
@@ -175,7 +176,7 @@ export default function JournalDetail({ slug, lang }: { slug: string; lang: Lang
       <main>
         <section className="hero journal-hero">
           <div className="hero-media">
-            <img
+            <img {...imgSize(article.heroImage || article.cover)}
               src={article.heroImage || article.cover}
               alt={article.title}
               fetchPriority="high"
@@ -276,7 +277,7 @@ export default function JournalDetail({ slug, lang }: { slug: string; lang: Lang
                     href={localizedHref(`/projets/${p.slug}`, lang)}
                     key={p.slug}
                   >
-                    <img src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" />
+                    <img {...imgSize(p.img)} src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" />
                     <div className="overlay" />
                     <div className="info">
                       <p className="cat">{p.cat}</p>
@@ -304,7 +305,7 @@ export default function JournalDetail({ slug, lang }: { slug: string; lang: Lang
                     key={a.slug}
                   >
                     <div className="journal-card-media">
-                      <img src={a.cover} alt={a.title} loading="lazy" />
+                      <img {...imgSize(a.cover)} src={a.cover} alt={a.title} loading="lazy" />
                     </div>
                     <div className="journal-card-body">
                       <p className="journal-meta">

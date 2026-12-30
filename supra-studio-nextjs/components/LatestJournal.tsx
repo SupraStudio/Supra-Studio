@@ -1,6 +1,7 @@
 import { JOURNAL_ARTICLES } from "@/lib/journal";
 import { localizeArticle } from "@/lib/journal.i18n";
 import { getDict, localizedHref, type Lang } from "@/lib/i18n";
+import { imgSize } from "@/lib/image-sizes";
 
 function formatDate(iso: string, lang: Lang) {
   const localeMap: Record<Lang, string> = { fr: "fr-FR", en: "en-GB", it: "it-IT" };
@@ -41,7 +42,7 @@ export default function LatestJournal({ lang = "fr", count = 3 }: { lang?: Lang;
             return (
               <a className="jl-card reveal" href={localizedHref(`/journal/${a.slug}`, lang)} key={a.slug}>
                 <div className="jl-card-media">
-                  <img src={a.cover} alt={a.title} loading="lazy" />
+                  <img {...imgSize(a.cover)} src={a.cover} alt={a.title} loading="lazy" />
                 </div>
                 <p className="jl-meta">
                   <span>{a.category}</span>
