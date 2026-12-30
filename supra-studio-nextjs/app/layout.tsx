@@ -36,7 +36,6 @@ const jsonLd = {
   image: "https://www.suprastudio.fr/assets/images/maison-kleber-bordeaux-salon-escalier.jpg",
   "@id": "https://www.suprastudio.fr",
   url: "https://www.suprastudio.fr",
-  telephone: "+33643853761",
   email: "contact@suprastudio.fr",
   address: {
     "@type": "PostalAddress",

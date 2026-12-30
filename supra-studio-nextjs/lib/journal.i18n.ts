@@ -1,5 +1,6 @@
 import type { JournalArticle } from "./journal";
 import type { Lang } from "./i18n";
+import { JOURNAL_I18N_EXTRA } from "./journal.i18n.extra";
 
 type ArticleTranslation = {
   title?: string;
@@ -17,7 +18,7 @@ type ArticleTranslation = {
   keywords?: string[];
 };
 
-export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTranslation>>> = {
+const JOURNAL_I18N_BASE: Record<string, Partial<Record<"en" | "it", ArticleTranslation>>> = {
   "renovation-appartement-ancien-patrimoine-contemporain": {
     en: {
       title: "Renovating a period apartment: Successfully blending heritage and contemporary design",
@@ -3990,6 +3991,11 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
       ]
     }
   },
+};
+
+export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTranslation>>> = {
+  ...JOURNAL_I18N_BASE,
+  ...JOURNAL_I18N_EXTRA,
 };
 
 export function localizeArticle(article: JournalArticle, lang: Lang): JournalArticle {

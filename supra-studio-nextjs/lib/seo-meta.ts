@@ -128,9 +128,13 @@ export const ARTICLE_META: Record<string, Partial<Record<Lang, SeoMeta>>> = {
   },
   "pourquoi-choisir-supra-studio-architecte-interieur-paysagiste-paris": {
     fr: { title: "Pourquoi choisir Supra Studio, architecte d'intérieur", description: "Un duo franco-italien, une seule intention pour l'architecture d'intérieur, le paysage et le mobilier sur mesure : ce qui distingue Supra Studio." },
+    en: { title: "Why choose Supra Studio, interior architect in Paris", description: "A French-Italian duo, one intention for interior architecture, landscape and bespoke furniture: what sets Supra Studio apart, and for which projects." },
+    it: { title: "Perché scegliere Supra Studio, architetto d'interni", description: "Un duo franco-italiano, un'unica intenzione per architettura d'interni, paesaggio e arredi su misura: cosa distingue Supra Studio e per quali progetti." },
   },
   "etapes-renovation-appartement-paris-par-ou-commencer": {
     fr: { title: "Rénovation d'appartement à Paris : les étapes du projet", description: "Les étapes d'une rénovation d'appartement à Paris, de la première idée à la remise des clés : faisabilité, conception, chantier, réception." },
+    en: { title: "Apartment renovation in Paris: the stages of a project", description: "The stages of an apartment renovation in Paris, from the first idea to the handover of the keys: feasibility, design, site, completion." },
+    it: { title: "Ristrutturare un appartamento a Parigi: le fasi", description: "Le fasi di una ristrutturazione a Parigi, dalla prima idea alla consegna delle chiavi: fattibilità, progettazione, cantiere, collaudo." },
   },
 };
 
