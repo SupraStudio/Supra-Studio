@@ -76,6 +76,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         paragraphs: [
           "Un intérieur bien pensé — qui optimise la lumière, fluidifie les circulations et exploite intelligemment chaque mètre carré — a un impact direct sur la valeur d'un bien, particulièrement dans un marché parisien où chaque mètre carré compte. À l'inverse, une rénovation mal conçue, même avec des matériaux de qualité, peut au mieux ne rien apporter, au pire desservir la revente future.",
           "Faire appel à un architecte d'intérieur, c'est donc aussi un choix patrimonial : celui d'un lieu conçu pour traverser le temps, plutôt que de suivre une tendance qui se démodera.",
+          "Pour aller plus loin : [pourquoi choisir Supra Studio](/journal/pourquoi-choisir-supra-studio-architecte-interieur-paysagiste-paris) et [comment choisir son architecte d'intérieur à Paris](/journal/choisir-architecte-interieur-paris) et [les étapes d'une rénovation d'appartement à Paris](/journal/etapes-renovation-appartement-paris-par-ou-commencer).",
         ],
       },
       {
@@ -154,6 +155,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Penser le jardin depuis le salon consiste à créer des « tableaux vivants ». Chaque ouverture devient un cadre qui met en valeur la composition paysagère.",
           "En plaçant un sujet végétal sculptural (un olivier millénaire, un érable du Japon au feuillage flamboyant ou un pin taillé en nuage) dans l'axe d'une baie vitrée ou d'un couloir de circulation, l'extérieur devient un élément décoratif dynamique évoluant au fil des saisons.",
           "*« Un jardin bien pensé ne se contemple pas seulement quand on y marche ; il habite la maison chaque jour de l'année. »*",
+          "Pour aller plus loin : [végétaliser une terrasse ou un rooftop à Paris](/journal/comment-vegetaliser-terrasse-rooftop-urbain-paris).",
         ],
       },
       {
@@ -229,6 +231,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "**Les feuillages persistants et structurants :** faux jasmin (Trachelospermum jasminoides) pour ses fleurs odorantes et son feuillage vert sombre, pins pignons nains, ou myrtes.",
           "**Les vivaces et graminées légères :** gauras, lavandes, sauges arbustives et pennisetums qui apportent du mouvement et de la légèreté.",
           "**L'arrosage automatique goutte-à-goutte :** équipement indispensable pour garantir la pérennité des plantations sans gaspillage d'eau.",
+          "Pour aller plus loin : [le PLU bioclimatique de Paris et le rôle du paysagiste](/journal/plu-bioclimatique-paris-paysagiste).",
         ],
       },
       {
@@ -301,6 +304,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         paragraphs: [
           "L'insertion d'agencements sur-mesure au design très épuré (bibliothèques intégrées, dressing toute hauteur, îlots de cuisine minéraux) offre un contraste saisissant et élégant avec l'enveloppe classique.",
           "En dessinant des meubles qui s'alignent parfaitement avec les soubassements ou qui s'arrêtent à quelques centimètres des moulures sans jamais les étouffer, on crée un dialogue harmonieux entre le savoir-faire ébéniste d'aujourd'hui et l'artisanat d'autrefois.",
+          "Pour aller plus loin : [la rénovation globale d'un appartement ou d'une maison](/journal/renovation-globale-appartement-maison-architecture-interieur) et [concevoir une suite parentale avec dressing et salle de bains](/journal/suite-parentale-haut-de-gamme-dressing-salle-de-bains) et [la déclaration préalable de travaux à Paris](/journal/declaration-prealable-travaux-paris).",
         ],
         image: {
           src: "/assets/images/renovation-appartement-ancien-cuisine-ilot-marbre-paris.webp",
@@ -372,6 +376,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Pour réussir la jonction entre le séjour et la cuisine :",
           "**L'harmonie des sols :** soit en prolongeant le parquet en point de Hongrie dans la zone cuisine grâce à des traitements de surface haute résistance, soit en créant un calepinage sur-mesure en incrustant une pierre naturelle ou un terrazzo dans le bois.",
           "**La crédence comme œuvre d'art :** utilisation de laiton brossé, de miroir vieilli à la feuille ou de céramique artisanale pour refléter la lumière du séjour.",
+          "Pour aller plus loin : [concevoir une suite parentale avec dressing et salle de bains](/journal/suite-parentale-haut-de-gamme-dressing-salle-de-bains) et [aménager une cuisine ouverte à Paris](/journal/cuisine-ouverte-paris-amenagement-optimal).",
         ],
         image: {
           src: "/assets/images/cuisine-ouverte-bois-sur-mesure-famille.webp",
@@ -439,6 +444,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "**Menuiseries intérieures :** utilisation d'essences de bois chaleureuses (noyer, frêne teinté) associées à des inserts en cuir ou en suédine dans les tiroirs d'accessoires.",
           "**Jeux de transparence :** façades en verre teinté vitré avec structures aluminium ultra-fines pour laisser deviner les pièces sans charger visuellement l'espace.",
           "**Mise en lumière intégrée :** éclairage LED indirect à détection de présence sous chaque étagère pour un confort visuel digne des plus grandes maisons de luxe.",
+          "Pour aller plus loin : [la cuisine ouverte haut de gamme sur mesure](/journal/cuisine-ouverte-haut-de-gamme-agencement-sur-mesure) et [la rénovation globale d'un appartement ou d'une maison](/journal/renovation-globale-appartement-maison-architecture-interieur).",
         ],
         image: {
           src: "/assets/images/suite-parentale-dressing-sur-mesure-baignoire-ilot.webp",
@@ -511,6 +517,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         paragraphs: [
           "Pour offrir une sensation d'apaisement et d'harmonie globale, le choix des matériaux répond à un fil conducteur rigoureux.",
           "Plutôt que d'accumuler des effets de style différents dans chaque pièce, la rénovation globale privilégie une palette restreinte de matières nobles et intemporelles — parquets en bois massif, enduits à la chaux, pierres naturelles, laiton brossé — déclinée avec subtilité à travers l'ensemble du projet.",
+          "Pour aller plus loin : [notre vision de l'architecture : volumes, lumière et matière](/journal/vision-architecturale-volumes-lumiere-matiere) et [rénover un appartement ancien entre patrimoine et contemporain](/journal/renovation-appartement-ancien-patrimoine-contemporain).",
         ],
       },
       {
@@ -584,6 +591,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         paragraphs: [
           "L'architecture contemporaine s'éloigne des artifices pour célébrer la noblesse des matières texturées et pérennes.",
           "L'association de surfaces minérales (pierre naturelle adoucie, béton architectonique, enduits à la chaux ou à l'argile) et de touches chaleureuses (bois massif, laiton patiné, textiles en lin brut) crée une tension visuelle élégante. Ce contraste apporte à l'intérieur une présence tactile et une patine qui s'embellit avec le temps.",
+          "Pour aller plus loin : [la rénovation globale d'un appartement ou d'une maison](/journal/renovation-globale-appartement-maison-architecture-interieur) et [les matériaux biosourcés en architecture durable](/journal/materiaux-biosources-architecture-durable-interieur-paysage).",
         ],
         image: {
           src: "/assets/images/architecture-interieur-matiere-travertin-salle-de-bain.webp",
@@ -665,6 +673,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         paragraphs: [
           "L'approche biosourcée dépasse les limites du bâtiment et concerne également l'aménagement des espaces extérieurs. Dans un projet de paysage, le choix des matériaux influence fortement la relation entre architecture et environnement : terrasses en bois local, clôtures en bois non traité, mobilier extérieur en matériaux naturels, paillages végétaux, structures en fibres végétales, aménagements utilisant des ressources locales.",
           "L'objectif est de créer des espaces extérieurs qui s'intègrent naturellement dans leur contexte tout en limitant leur impact environnemental. Le paysage devient alors un prolongement de l'architecture, conçu avec la même attention portée aux matières et aux usages.",
+          "Pour aller plus loin : [le PLU bioclimatique de Paris et le rôle du paysagiste](/journal/plu-bioclimatique-paris-paysagiste) et [la rénovation énergétique d'un appartement ancien à Paris](/journal/renovation-energetique-appartement-ancien-paris).",
         ],
         image: {
           src: "/assets/images/patio-terre-crue-pierre-naturelle-materiaux-biosources.webp",
@@ -836,6 +845,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         paragraphs: [
           "Dans un studio, le rangement standard trouvé dans le commerce s'adapte rarement bien aux volumes disponibles — il laisse presque toujours des espaces perdus. L'agencement sur mesure permet au contraire d'exploiter des recoins autrement inutilisables : un renfoncement transformé en penderie, une hauteur sous plafond valorisée par des rangements en partie haute, un espace sous un lit surélevé converti en dressing ou en bureau.",
           "Les rangements toute hauteur, jusqu'au plafond, sont particulièrement efficaces dans un studio : ils multiplient la capacité de rangement sans ajouter d'emprise au sol, et leur ligne verticale continue donne également une impression de hauteur à la pièce.",
+          "Pour aller plus loin : [optimiser l'espace d'un appartement sans abattre de cloison](/journal/optimiser-espace-appartement-paris-sans-abattre-cloison) et [transformer un 2 pièces en 3 pièces à Paris](/journal/transformer-2-pieces-en-3-pieces-paris).",
         ],
       },
       {
@@ -1123,6 +1133,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         paragraphs: [
           "Un duplex réussi ne se limite pas à deux appartements superposés reliés par un escalier : il fonctionne comme un seul espace de vie continu, où le regard circule librement d'un niveau à l'autre. Un garde-corps en verre plutôt qu'une rambarde pleine, une trémie d'escalier qui laisse deviner l'étage depuis le séjour, des matériaux de sol ou des teintes murales qui se répondent entre les deux niveaux : ces choix renforcent la sensation d'unité architecturale, plutôt que de traiter chaque étage comme un lot indépendant.",
           "Cette continuité se joue aussi dans la lumière : une fenêtre de toit au niveau supérieur peut éclairer indirectement le rez-de-chaussée à travers un vide central, si l'implantation de l'escalier et des cloisons le permet. Anticiper cette circulation de la lumière dès la conception évite d'avoir, une fois les travaux terminés, un rez-de-chaussée sombre sous un étage lumineux.",
+          "Pour aller plus loin : [notre vision de l'architecture : volumes, lumière et matière](/journal/vision-architecturale-volumes-lumiere-matiere) et [rénover un appartement ancien entre patrimoine et contemporain](/journal/renovation-appartement-ancien-patrimoine-contemporain).",
         ],
       },
       {
@@ -1206,6 +1217,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         paragraphs: [
           "Le PLU bioclimatique renforce également la protection des éléments végétaux existants : espaces verts protégés, environ 100 000 arbres d'alignement, 266 arbres remarquables recensés sur le domaine public comme sur des parcelles privées, ainsi que des espaces libres protégés à végétaliser et des jardins partagés protégés.",
           "Pour un projet de paysage privé, cela signifie qu'il est essentiel de vérifier en amont si la parcelle concernée est soumise à l'une de ces protections, avant même d'esquisser un plan : un arbre remarquable présent sur le terrain, par exemple, encadre directement les possibilités d'implantation et de plantation. Cette vérification se fait via le Portail des règles d'urbanisme de Paris, qui recense les protections applicables parcelle par parcelle.",
+          "Pour aller plus loin : [les matériaux biosourcés en architecture durable](/journal/materiaux-biosources-architecture-durable-interieur-paysage) et [végétaliser une terrasse ou un rooftop à Paris](/journal/comment-vegetaliser-terrasse-rooftop-urbain-paris).",
         ],
       },
       {
@@ -1461,6 +1473,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         paragraphs: [
           "Un appartement parisien ancien, mal agencé, aux volumes complexes ou aux surfaces limitées, est souvent perçu par son propriétaire comme une suite de problèmes à résoudre : une pièce trop petite, un couloir qui mange de l'espace, une configuration qui semble figée depuis des décennies.",
           "C'est précisément là qu'intervient la valeur d'un bon architecte : là où vous ne voyez qu'une contrainte, il voit une opportunité de conception. Un mur jugé gênant peut devenir l'occasion de repenser toute une circulation. Une pièce borgne peut se transformer en espace à vivre grâce à un jeu de lumière indirecte. Cette capacité à retourner une difficulté en parti pris architectural est l'un des signes les plus fiables d'un professionnel expérimenté — et l'un des éléments les plus difficiles à évaluer sur un simple book de réalisations.",
+          "Pour aller plus loin : [pourquoi choisir Supra Studio](/journal/pourquoi-choisir-supra-studio-architecte-interieur-paysagiste-paris).",
         ],
       },
       {
@@ -1649,6 +1662,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         paragraphs: [
           "Il existe un troisième ensemble de postes que l'on ne remarque que par ses effets. Un plancher mal repris, et le parquet neuf grince. Un mur humide mal traité, et la peinture cloque en quelques mois. Une isolation phonique négligée, et le moindre bruit de l'étage supérieur devient une gêne permanente. Une ventilation insuffisante, et l'air intérieur se charge d'humidité.",
           "Ces défauts sont rarement attribués à leur véritable cause : on accuse le parquet, la peinture ou le voisin. Or ils trouvent presque toujours leur origine dans un support mal préparé, une paroi mal isolée ou un air mal renouvelé. Dans un appartement parisien, où les murs sont mitoyens et les planchers souvent anciens, ces points demandent une attention particulière dès la conception.",
+          "Pour aller plus loin : [la rénovation globale d'un appartement ou d'une maison](/journal/renovation-globale-appartement-maison-architecture-interieur).",
         ],
       },
       {
@@ -1745,7 +1759,8 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "**Un mois** est le délai de principe pour une déclaration préalable.",
           "**Deux mois** lorsque l'ABF est consulté, c'est-à-dire aux abords des monuments historiques et en site patrimonial remarquable. L'ABF dispose lui-même d'un mois pour rendre son avis sur une déclaration préalable.",
           "À Paris, la plupart des dossiers relèvent donc du délai de deux mois. En pratique, nous conseillons de compter **deux à trois mois entre le lancement du dossier et le démarrage des travaux concernés**, en incluant la préparation des plans, le dépôt, l'éventuel complément de pièces et l'affichage.",
-          "Quelques règles utiles à connaître : l'autorisation doit être affichée sur le site, visible depuis la voie publique, pendant la durée des travaux ; en cas d'autorisation tacite (absence de réponse dans le délai), il est recommandé de demander une attestation au service instructeur ; et à la fin du chantier, une déclaration attestant l'achèvement et la conformité des travaux doit être transmise."
+          "Quelques règles utiles à connaître : l'autorisation doit être affichée sur le site, visible depuis la voie publique, pendant la durée des travaux ; en cas d'autorisation tacite (absence de réponse dans le délai), il est recommandé de demander une attestation au service instructeur ; et à la fin du chantier, une déclaration attestant l'achèvement et la conformité des travaux doit être transmise.",
+          "Pour aller plus loin : [aménager des combles dans un dernier étage à Paris](/journal/amenager-combles-appartement-dernier-etage-paris)."
         ]
       },
       {
@@ -1861,7 +1876,8 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         "heading": "Ventilation et confort d'été : les deux oubliés",
         "paragraphs": [
           "On parle beaucoup d'hiver, beaucoup moins d'été. Pourtant, les épisodes de forte chaleur sont de plus en plus fréquents à Paris, et les appartements situés sous les toits ou exposés plein sud sont les premiers touchés. Les solutions sont souvent simples et peu coûteuses : protections solaires extérieures (volets, stores, sous réserve des règles de la copropriété et de la Ville), ventilation nocturne, choix de matériaux à bonne inertie, couleurs claires en toiture ou en façade lorsque c'est possible.",
-          "La ventilation mérite autant d'attention. Lorsqu'on améliore l'étanchéité à l'air d'un logement, il faut s'assurer qu'un renouvellement d'air suffisant est maintenu : entrées d'air dans les menuiseries, extraction dans les pièces humides, et dans certains cas une ventilation mécanique adaptée. C'est un travail de conception, qui doit être pensé avec le reste du projet."
+          "La ventilation mérite autant d'attention. Lorsqu'on améliore l'étanchéité à l'air d'un logement, il faut s'assurer qu'un renouvellement d'air suffisant est maintenu : entrées d'air dans les menuiseries, extraction dans les pièces humides, et dans certains cas une ventilation mécanique adaptée. C'est un travail de conception, qui doit être pensé avec le reste du projet.",
+          "Pour aller plus loin : [aménager des combles dans un dernier étage à Paris](/journal/amenager-combles-appartement-dernier-etage-paris) et [les matériaux biosourcés en architecture durable](/journal/materiaux-biosources-architecture-durable-interieur-paysage)."
         ]
       },
       {
