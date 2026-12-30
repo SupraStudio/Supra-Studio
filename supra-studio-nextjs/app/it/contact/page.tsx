@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageSchema from "@/components/PageSchema";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -11,6 +12,7 @@ export default function ContactPage() {
   return (
     <>
       <ScrollReveal />
+      <PageSchema lang="it" page="contact" />
       <Header hasHero={false} lang="it" />
       <main className="contact-page-main page-main-offset">
         <Contact asH1 lang="it" />

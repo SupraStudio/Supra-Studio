@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageSchema from "@/components/PageSchema";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -18,6 +19,7 @@ export default function StudioPage() {
   return (
     <>
       <ScrollReveal />
+      <PageSchema lang="it" page="studio" />
       <Header lang="it" />
       <main>
         <StudioHero lang="it" />

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageSchema from "@/components/PageSchema";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -17,6 +18,7 @@ export default function ServicesPage() {
   return (
     <>
       <ScrollReveal />
+      <PageSchema lang="it" page="services" />
       <Header hasHero={false} lang="it" />
       <main className="page-main-offset">
         <Services hideCta asH1 lang="it" />

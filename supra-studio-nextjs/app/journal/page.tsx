@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageSchema from "@/components/PageSchema";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -15,6 +16,7 @@ export default function JournalPage() {
   return (
     <>
       <ScrollReveal />
+      <PageSchema lang={lang} page="journal" />
       <Header hasHero={false} lang={lang} />
       <main>
         <section className="page-hero page-hero-journal">

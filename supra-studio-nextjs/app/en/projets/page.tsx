@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageSchema from "@/components/PageSchema";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -20,6 +21,7 @@ export default function ProjetsPage() {
   return (
     <>
       <ScrollReveal />
+      <PageSchema lang={lang} page="projects" />
       <Header hasHero={false} lang={lang} />
       <main>
         <section className="page-hero page-hero-projets">

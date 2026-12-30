@@ -1,3 +1,4 @@
+import PageSchema from "@/components/PageSchema";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Intro from "@/components/Intro";
@@ -21,6 +22,7 @@ export default function Home() {
   return (
     <>
       <ScrollReveal />
+      <PageSchema lang="fr" page="home" />
       <Header lang="fr" />
       <main>
         <Hero lang="fr" />
