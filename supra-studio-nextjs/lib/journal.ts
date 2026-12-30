@@ -2208,6 +2208,116 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     relatedProjects: ["casa-duy", "maison-kleber", "giardino-de-ninno"],
     pinned: true,
   },
+  {
+    slug: "etapes-renovation-appartement-paris-par-ou-commencer",
+    title: "Rénovation d'appartement à Paris : les étapes d'un projet, de l'idée à la remise des clés",
+    metaTitle: "Rénovation Appartement Paris : Les Étapes, Par Où Commencer ?",
+    excerpt:
+      "Janvier est le bon moment pour lancer un projet. Voici les étapes d'une rénovation d'appartement à Paris, de la première idée à la remise des clés : faisabilité, conception, copropriété, entreprises, chantier et réception.",
+    date: "2026-12-30",
+    category: "Conseils & expertise",
+    cover: "/assets/images/etapes-renovation-appartement-paris-chantier-salon-haussmannien.jpg",
+    readingTime: "8 min",
+    intro:
+      "Une nouvelle année commence, et avec elle l'envie de refaire enfin son appartement. Mais par où commencer : un architecte, des devis d'entreprises, une autorisation de la copropriété, un budget ? La confusion est normale. Une rénovation est une suite d'étapes qui s'enchaînent dans un ordre précis, et la plupart des mauvaises surprises viennent d'une étape sautée, ou abordée trop tard. Voici comment se déroule un projet de rénovation d'appartement à Paris, de la première idée à la remise des clés, et ce qu'il faut décider à chaque moment.",
+    sections: [
+      {
+        heading: "Avant tout : dire ce que vous attendez de votre logement",
+        paragraphs: [
+          "Avant de parler de matériaux ou de budget, la première étape se fait chez soi, sur une feuille de papier. Qui vit dans l'appartement, et comment ? Faut-il un bureau, une chambre de plus, davantage de rangements, une cuisine ouverte sur le séjour ? Qu'est-ce qui fonctionne déjà, et qu'on veut garder ? Qu'est-ce qui vous gêne au quotidien ?",
+          "Il vaut mieux décrire des usages que des solutions. « Je voudrais abattre le mur de la cuisine » est une solution ; « je veux cuisiner sans tourner le dos à mes invités » est un besoin, auquel un architecte pourra proposer plusieurs réponses. Notez aussi trois choses : l'enveloppe que vous êtes prêt à consacrer au projet, la date à laquelle vous voudriez avoir terminé, et ce qui compte le plus si tout ne peut pas être fait. Pour calibrer l'enveloppe, notre article sur le [coût d'une rénovation d'appartement à Paris](/journal/cout-renovation-appartement-paris-budget-complet) donne des repères.",
+        ],
+      },
+      {
+        heading: "Étape 1 : la visite et la faisabilité",
+        paragraphs: [
+          "Tout projet sérieux commence sur place. Une visite permet de comprendre le lieu : la lumière selon les heures, les volumes, l'état général, la structure, la position des réseaux. Elle permet surtout de dire si ce que vous imaginez est possible dans le bâti, dans les règles de la copropriété et dans votre budget.",
+          "C'est l'étape de la faisabilité : un temps court et cadré, avant d'engager une conception détaillée. Elle identifie les points qui conditionnent tout le reste : un mur porteur, une colonne d'évacuation, une hauteur sous plafond, une règle de copropriété. Si vous n'avez pas encore acheté votre bien, cette étape est encore plus utile avant la signature : nous l'expliquons dans notre article sur [l'intérêt de faire appel à un architecte avant d'acheter](/journal/architecte-avant-achat-appartement-paris-faisabilite).",
+        ],
+      },
+      {
+        heading: "Étape 2 : la conception, de l'esquisse à l'avant-projet",
+        paragraphs: [
+          "Vient ensuite la conception. Elle commence par l'esquisse : les grandes intentions, la répartition des pièces, la circulation, la lumière. Puis l'avant-projet précise le tout : plans détaillés, volumes, choix des matériaux et des couleurs, éclairage, mobilier sur mesure, présentés en plans et en perspectives pour que vous puissiez juger ce que vous allez obtenir.",
+          "C'est la phase où il est le plus facile, et le moins coûteux, de changer d'avis. Déplacer une cloison sur un plan ne coûte qu'un peu de temps de dessin ; la déplacer une fois montée coûte des journées d'entreprise et du matériel. Prendre le temps d'ajuster le projet à ce stade est le meilleur investissement d'une rénovation.",
+        ],
+        image: {
+          src: "/assets/images/conception-renovation-appartement-paris-architecte-plans-materiaux.jpg",
+          caption: "La conception : plans, échantillons de matières et perspectives, avant tout chantier",
+          afterParagraph: 0,
+        },
+      },
+      {
+        heading: "Étape 3 : la copropriété et les autorisations",
+        paragraphs: [
+          "À Paris, presque tous les appartements sont en copropriété, et cette étape est celle qui surprend le plus souvent. Des travaux limités à l'intérieur de votre lot ne demandent en général pas d'accord, mais il faut respecter le règlement de copropriété : horaires de chantier, protection des parties communes, usage de l'ascenseur, évacuation des gravats. En revanche, dès que le projet touche aux parties communes (structure, façade, colonnes, aspect extérieur), l'accord de la copropriété est nécessaire, et il se vote en assemblée générale.",
+          "C'est là que le calendrier peut s'allonger : une assemblée générale n'a lieu en principe qu'une fois par an, sauf demande de réunion exceptionnelle. Il faut donc l'anticiper, et préparer le dossier avec des plans clairs pour faciliter la décision. Selon la nature des travaux, une démarche d'urbanisme peut aussi s'imposer, par exemple pour modifier des fenêtres ou une façade : tout est détaillé dans notre article sur la [déclaration préalable de travaux à Paris](/journal/declaration-prealable-travaux-paris).",
+        ],
+      },
+      {
+        heading: "Étape 4 : le dossier technique et la consultation des entreprises",
+        paragraphs: [
+          "Une fois le projet validé, on prépare le dossier technique : plans d'exécution et descriptif détaillé des travaux, lot par lot (démolition, maçonnerie, électricité, plomberie, menuiseries, sols, peinture, mobilier sur mesure). C'est ce document qui permet de demander des devis comparables.",
+          "Plusieurs entreprises sont alors consultées sur la même base. Cette précision est essentielle : comparer deux devis rédigés différemment, l'un détaillé et l'autre sommaire, n'a pas de sens, et le moins cher n'est pas toujours celui qui couvre tout. L'architecte analyse les offres avec vous, signale ce qui manque ou ce qui est surévalué, et vous aide à choisir les entreprises, en fonction du prix mais aussi de leur sérieux et de leur disponibilité. Cette phase explique en grande partie la fameuse [part invisible du budget travaux](/journal/budget-travaux-renovation-paris-part-invisible), celle qui ne se voit pas une fois le chantier terminé.",
+        ],
+      },
+      {
+        heading: "Étape 5 : le chantier",
+        paragraphs: [
+          "Le chantier suit un ordre logique, qui évite de refaire ce qui vient d'être fini. On commence par la dépose et les démolitions, puis les éventuels renforts de structure ; viennent ensuite les réseaux (électricité, plomberie, ventilation), les cloisons et les doublages, les menuiseries, les sols, puis les peintures, et enfin la pose du mobilier sur mesure, de la cuisine et des finitions.",
+          "Pendant tout ce temps, le suivi compte autant que la conception : des réunions de chantier régulières, la vérification de ce qui est réalisé par rapport au projet, et des décisions prises à temps. Un chantier sans imprévu n'existe presque pas, surtout dans un immeuble ancien : un mur qui cache une surprise, un réseau en mauvais état. Ce qui compte, c'est de traiter chaque imprévu sans attendre, de savoir ce qu'il change au budget et au calendrier, et de faire valider les modifications par écrit avant de les engager.",
+        ],
+        image: {
+          src: "/assets/images/chantier-cloisons-reseaux-appartement-haussmannien-paris.jpg",
+          caption: "En cours de chantier : ossature des cloisons, réseaux visibles avant fermeture et menuiseries sur mesure en attente",
+          afterParagraph: 0,
+        },
+      },
+      {
+        heading: "Étape 6 : la réception et la remise des clés",
+        paragraphs: [
+          "À la fin des travaux vient la réception : une visite détaillée du logement, pièce par pièce, pour vérifier que tout correspond au projet et noter les défauts éventuels. Ceux-ci sont listés dans un procès-verbal de réception, sous forme de réserves que les entreprises doivent lever dans un délai convenu. C'est aussi à ce moment que le paiement du solde est organisé.",
+          "La réception ouvre les garanties légales : la garantie de parfait achèvement, d'une durée d'un an, qui oblige les entreprises à réparer les défauts signalés, et la garantie décennale, qui couvre pendant dix ans les dommages les plus graves touchant la solidité de l'ouvrage. Il est donc important de ne pas réceptionner à la légère, et de vérifier que chaque entreprise est bien assurée avant le début du chantier.",
+        ],
+        image: {
+          src: "/assets/images/appartement-haussmannien-renove-parquet-verriere-remise-des-cles.jpg",
+          caption: "La remise des clés : un appartement haussmannien rénové, avec cloison vitrée et rangements sur mesure",
+        },
+      },
+      {
+        heading: "Combien de temps faut-il prévoir ?",
+        paragraphs: [
+          "La durée d'un projet dépend de son ampleur, et il serait trompeur d'annoncer un chiffre sans connaître le bien. Pour une rénovation complète d'appartement, il faut raisonner en mois, pas en semaines, en additionnant la conception, les autorisations, la consultation des entreprises et le chantier lui-même.",
+          "Ce qui allonge le calendrier : un projet qui touche la structure, un accord de copropriété à obtenir, une démarche d'urbanisme, des choix tardifs ou des changements en cours de chantier, des fabrications sur mesure à commander. Ce qui le sécurise : un projet décidé avant le chantier, un dossier technique complet, des entreprises consultées tôt et un suivi régulier. Notre conseil est de partir de la date à laquelle vous voulez avoir terminé, puis de remonter le calendrier en arrière, étape par étape, pour savoir quand il faut réellement commencer.",
+        ],
+      },
+      {
+        heading: "Par où commencer, concrètement, ce mois-ci ?",
+        paragraphs: [
+          "Quatre gestes simples suffisent pour lancer un projet sur de bonnes bases. Écrire vos usages et vos priorités, sur une page. Rassembler les documents du logement : plans, règlement de copropriété, procès-verbaux des dernières assemblées générales. Fixer une enveloppe de travaux réaliste, en gardant une marge pour les imprévus. Et prendre rendez-vous avec un architecte pour une première visite.",
+          "**Vous avez un projet de rénovation à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une visite sur place offerte, ou [contactez-nous](/contact) pour nous présenter votre projet. Notre [accompagnement d'architecte d'intérieur à Paris](/services) couvre chaque étape décrite ici, de la faisabilité à la réception du chantier, et nous détaillons dans un article la façon dont se calculent les [honoraires d'un architecte d'intérieur](/journal/honoraires-architecte-interieur-paris).",
+        ],
+      },
+      {
+        heading: "Questions fréquentes",
+        paragraphs: [
+          "**Faut-il un architecte pour rénover un appartement ?** La loi n'impose pas d'architecte pour la plupart des travaux intérieurs d'un appartement. Mais dès que le projet modifie les espaces, touche à la structure, suppose une autorisation de la copropriété ou mobilise plusieurs corps de métier, son rôle est précieux : il conçoit, prépare le dossier technique, consulte les entreprises et suit le chantier. Notre article pour [bien choisir son architecte d'intérieur à Paris](/journal/choisir-architecte-interieur-paris) détaille les critères.",
+          "**Combien de temps avant le début du chantier ?** Entre la première visite et le premier jour de chantier, il faut compter plusieurs mois pour une rénovation complète : conception, éventuelles autorisations, consultation des entreprises et planification de leur intervention.",
+          "**Peut-on habiter l'appartement pendant les travaux ?** Pour une rénovation complète, c'est fortement déconseillé : poussière, bruit, coupures d'eau et d'électricité, circulation des entreprises. Pour des travaux limités à une ou deux pièces, c'est possible avec une bonne organisation.",
+          "**Quand faut-il parler du budget ?** Dès le début. Une enveloppe réaliste conditionne les choix de conception, et la comparer avec une première estimation permet d'ajuster le projet avant de dessiner trop loin. Nos articles sur le [budget d'une rénovation à Paris](/journal/cout-renovation-appartement-paris-budget-complet) et sur la [part invisible du budget travaux](/journal/budget-travaux-renovation-paris-part-invisible) vous aident à anticiper.",
+        ],
+      },
+    ],
+    keywords: [
+      "Étapes rénovation appartement Paris",
+      "Par où commencer rénovation appartement",
+      "Rénovation appartement Paris 2027",
+      "Planning rénovation appartement",
+      "Déroulé d'un projet de rénovation",
+      "Architecte d'intérieur Paris",
+    ],
+    relatedProjects: ["studio-paris-12e", "casa-duy", "maison-kleber"],
+  },
 ];
 
 export function getArticleBySlug(slug: string) {
