@@ -68,12 +68,9 @@ export default function RootLayout({
               "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});",
           }}
         />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
-          rel="stylesheet"
-        />
+        {/* Polices auto-hébergées : on précharge celles du premier écran (texte courant et titres). */}
+        <link rel="preload" href="/assets/fonts/Roboto-300.woff2" as="font" type="font/woff2" crossOrigin="" />
+        <link rel="preload" href="/assets/fonts/PPRadioGrotesk-Regular.woff2" as="font" type="font/woff2" crossOrigin="" />
       </head>
       <body>
         <CookieConsent gaId={gaId} />
