@@ -26,8 +26,8 @@ export type Project = {
 export const PROJECTS: Project[] = [
   {
     slug: "studio-paris-12e",
-    img: "/assets/images/studio-paris-12e-cuisine-semi-ouverte-alcove.jpg",
-    images: ["/assets/images/studio-paris-12e-cuisine-semi-ouverte-alcove.jpg"],
+    img: "/assets/images/studio-paris-12e-cuisine-semi-ouverte-alcove.webp",
+    images: ["/assets/images/studio-paris-12e-cuisine-semi-ouverte-alcove.webp"],
     cat: "Architecture d'intérieur",
     name: "Vingt-deux mètres carrés de clarté",
     location: "Paris 12e, France",
@@ -42,12 +42,12 @@ export const PROJECTS: Project[] = [
       "Dans un petit appartement, tout se joue dans la justesse : apporter de la clarté, de la chaleur, des lignes précises, et retirer le bruit. C'est ainsi que naît un espace soigné, à la mesure de ceux qui l'habitent.",
     ],
     gallery: [
-      "/assets/images/studio-paris-12e-piece-de-vie-meuble-toute-hauteur.jpg",
-      "/assets/images/studio-paris-12e-etageres-angle-bois-verriere.jpg",
-      "/assets/images/studio-paris-12e-salle-d-eau-verre-depoli.jpg",
+      "/assets/images/studio-paris-12e-piece-de-vie-meuble-toute-hauteur.webp",
+      "/assets/images/studio-paris-12e-etageres-angle-bois-verriere.webp",
+      "/assets/images/studio-paris-12e-salle-d-eau-verre-depoli.webp",
     ],
-    plans: [{ src: "/assets/images/plan-studio-paris-12e-amenagement.jpg", caption: "Plan d'aménagement" }],
-    locationImage: "/assets/images/localisation-studio-paris-12e.jpg",
+    plans: [{ src: "/assets/images/plan-studio-paris-12e-amenagement.webp", caption: "Plan d'aménagement" }],
+    locationImage: "/assets/images/localisation-studio-paris-12e.webp",
     longSections: [
       {
         heading: "Le projet",
@@ -103,8 +103,8 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "giardino-de-ninno",
-    img: "/assets/images/jardin-piscine-villa-sabaudia-italie.jpg",
-    images: ["/assets/images/jardin-piscine-villa-sabaudia-italie.jpg"],
+    img: "/assets/images/jardin-piscine-villa-sabaudia-italie.webp",
+    images: ["/assets/images/jardin-piscine-villa-sabaudia-italie.webp"],
     cat: "Paysage",
     name: "Giardino De Ninno",
     location: "Sabaudia, Latina, Italia",
@@ -117,15 +117,15 @@ export const PROJECTS: Project[] = [
       "La palette végétale, choisie pour résister au climat local et évoluer avec les saisons, s'accorde aux matériaux en terre cuite et à la pierre existante, pour un jardin qui semble avoir toujours été là.",
     ],
     gallery: [
-      "/assets/images/jardin-mediterraneen-terrasse-bois-sabaudia.jpg",
-      "/assets/images/jardin-eclairage-nocturne-piscine-sabaudia.jpg",
-      "/assets/images/jardin-vegetation-mediterraneenne-sabaudia.jpg",
+      "/assets/images/jardin-mediterraneen-terrasse-bois-sabaudia.webp",
+      "/assets/images/jardin-eclairage-nocturne-piscine-sabaudia.webp",
+      "/assets/images/jardin-vegetation-mediterraneenne-sabaudia.webp",
     ],
     plans: [
-      { src: "/assets/images/plan-jardin-piscine-sabaudia-rdc.jpg", caption: "Plan RDC" },
-      { src: "/assets/images/coupe-jardin-piscine-sabaudia.jpg", caption: "Coupe AA" },
+      { src: "/assets/images/plan-jardin-piscine-sabaudia-rdc.webp", caption: "Plan RDC" },
+      { src: "/assets/images/coupe-jardin-piscine-sabaudia.webp", caption: "Coupe AA" },
     ],
-    locationImage: "/assets/images/localisation-jardin-sabaudia-italie.jpg",
+    locationImage: "/assets/images/localisation-jardin-sabaudia-italie.webp",
     longSections: [
       {
         heading: "Un jardin conçu comme une extension de la maison",
@@ -183,10 +183,10 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "maison-kleber",
-    img: "/assets/images/maison-kleber-bordeaux-salon-escalier.jpg",
+    img: "/assets/images/maison-kleber-bordeaux-salon-escalier.webp",
     images: [
-      "/assets/images/maison-kleber-bordeaux-salon-escalier.jpg",
-      "/assets/images/maison-kleber-bordeaux-facade-jour.jpg",
+      "/assets/images/maison-kleber-bordeaux-salon-escalier.webp",
+      "/assets/images/maison-kleber-bordeaux-facade-jour.webp",
     ],
     cat: "Architecture & architecture d'intérieur",
     name: "Maison Kléber",
@@ -196,23 +196,23 @@ export const PROJECTS: Project[] = [
     surface: "120 m²",
     annee: "2026",
     gallery: [
-      "/assets/images/maison-kleber-bordeaux-facade-jour.jpg",
-      "/assets/images/maison-kleber-bordeaux-facade-nuit.jpg",
-      "/assets/images/maison-kleber-bordeaux-garage-transforme.jpg",
-      "/assets/images/maison-kleber-bordeaux-salon-cuisine-ouverte.jpg",
-      "/assets/images/maison-kleber-bordeaux-cuisine-bois.jpg",
-      "/assets/images/maison-kleber-bordeaux-chambre-toiture.jpg",
-      "/assets/images/maison-kleber-bordeaux-chambre-claustra.jpg",
-      "/assets/images/maison-kleber-bordeaux-chambre-bureau.jpg",
-      "/assets/images/maison-kleber-bordeaux-salle-de-bain-double-vasque.jpg",
-      "/assets/images/maison-kleber-bordeaux-salle-de-bain-douche.jpg",
+      "/assets/images/maison-kleber-bordeaux-facade-jour.webp",
+      "/assets/images/maison-kleber-bordeaux-facade-nuit.webp",
+      "/assets/images/maison-kleber-bordeaux-garage-transforme.webp",
+      "/assets/images/maison-kleber-bordeaux-salon-cuisine-ouverte.webp",
+      "/assets/images/maison-kleber-bordeaux-cuisine-bois.webp",
+      "/assets/images/maison-kleber-bordeaux-chambre-toiture.webp",
+      "/assets/images/maison-kleber-bordeaux-chambre-claustra.webp",
+      "/assets/images/maison-kleber-bordeaux-chambre-bureau.webp",
+      "/assets/images/maison-kleber-bordeaux-salle-de-bain-double-vasque.webp",
+      "/assets/images/maison-kleber-bordeaux-salle-de-bain-douche.webp",
     ],
     plans: [
-      { src: "/assets/images/maison-kleber-bordeaux-plan-existant-rdc.jpg", caption: "Existant / RDC projet" },
-      { src: "/assets/images/maison-kleber-bordeaux-plan-r1-r2.jpg", caption: "R+1 / R+2" },
-      { src: "/assets/images/maison-kleber-bordeaux-plan-r3-toiture.jpg", caption: "R+3 / Toiture" },
+      { src: "/assets/images/maison-kleber-bordeaux-plan-existant-rdc.webp", caption: "Existant / RDC projet" },
+      { src: "/assets/images/maison-kleber-bordeaux-plan-r1-r2.webp", caption: "R+1 / R+2" },
+      { src: "/assets/images/maison-kleber-bordeaux-plan-r3-toiture.webp", caption: "R+3 / Toiture" },
     ],
-    locationImage: "/assets/images/maison-kleber-bordeaux-localisation.jpg",
+    locationImage: "/assets/images/maison-kleber-bordeaux-localisation.webp",
     longSections: [
       {
         heading: "Transformation architecturale : D'un espace de stationnement à une maison familiale",
@@ -269,8 +269,8 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "casa-duy",
-    img: "/assets/images/casa-duy-rome-renovation-appartement-salon.jpg",
-    images: ["/assets/images/casa-duy-rome-renovation-appartement-salon.jpg"],
+    img: "/assets/images/casa-duy-rome-renovation-appartement-salon.webp",
+    images: ["/assets/images/casa-duy-rome-renovation-appartement-salon.webp"],
     cat: "Architecture d'intérieur",
     name: "Casa Duy",
     location: "Rome, Lazio, Italia",
@@ -282,8 +282,8 @@ export const PROJECTS: Project[] = [
       "Casa Duy réinvente un appartement romain autour d'une palette chaleureuse de bois et de tons crème, où chaque pièce dialogue avec la lumière naturelle. Le salon et la salle à manger s'organisent autour d'une bibliothèque sur-mesure, point d'ancrage du lieu.",
       "Le mobilier, choisi avec soin, mêle pièces contemporaines et objets plus intemporels, pour un intérieur sensible, sans être figé dans un style unique.",
     ],
-    gallery: ["/assets/images/casa-duy-rome-bibliotheque-sur-mesure.jpg", "/assets/images/casa-duy-rome-plan-appartement.jpg"],
-    locationImage: "/assets/images/casa-duy-rome-localisation.jpg",
+    gallery: ["/assets/images/casa-duy-rome-bibliotheque-sur-mesure.webp", "/assets/images/casa-duy-rome-plan-appartement.webp"],
+    locationImage: "/assets/images/casa-duy-rome-localisation.webp",
     longSections: [
       {
         heading: "Rénovation d'appartement : Révéler le potentiel d'un espace des années 1970",
@@ -337,10 +337,10 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "brasserie",
-    img: "/assets/images/brasserie-paris-salle-restaurant-renovee.jpg",
+    img: "/assets/images/brasserie-paris-salle-restaurant-renovee.webp",
     images: [
-      "/assets/images/brasserie-paris-salle-restaurant-renovee.jpg",
-      "/assets/images/brasserie-paris-facade-angle.jpg",
+      "/assets/images/brasserie-paris-salle-restaurant-renovee.webp",
+      "/assets/images/brasserie-paris-facade-angle.webp",
     ],
     cat: "Architecture d'intérieur",
     name: "Brasserie",
@@ -350,14 +350,14 @@ export const PROJECTS: Project[] = [
     surface: "205 m²",
     annee: "2026",
     gallery: [
-      "/assets/images/brasserie-paris-facade.jpg",
-      "/assets/images/brasserie-paris-facade-angle.jpg",
-      "/assets/images/brasserie-paris-bar-comptoir.jpg",
-      "/assets/images/brasserie-paris-comptoir-detail.jpg",
+      "/assets/images/brasserie-paris-facade.webp",
+      "/assets/images/brasserie-paris-facade-angle.webp",
+      "/assets/images/brasserie-paris-bar-comptoir.webp",
+      "/assets/images/brasserie-paris-comptoir-detail.webp",
     ],
     plans: [
-      { src: "/assets/images/brasserie-paris-plan-rdc.jpg", caption: "RDC existant / RDC projet" },
-      { src: "/assets/images/brasserie-paris-plan-r1-sous-sol.jpg", caption: "R-1 existant / R-1 projet" },
+      { src: "/assets/images/brasserie-paris-plan-rdc.webp", caption: "RDC existant / RDC projet" },
+      { src: "/assets/images/brasserie-paris-plan-r1-sous-sol.webp", caption: "R-1 existant / R-1 projet" },
     ],
     longSections: [
       {
@@ -411,8 +411,8 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "une-maison-dans-le-paysage",
-    img: "/assets/images/maison-le-porge-foret-landaise-paysage.jpg",
-    images: ["/assets/images/maison-le-porge-foret-landaise-paysage.jpg"],
+    img: "/assets/images/maison-le-porge-foret-landaise-paysage.webp",
+    images: ["/assets/images/maison-le-porge-foret-landaise-paysage.webp"],
     cat: "Architecture, architecture d'intérieur & paysage",
     name: "Une Maison dans le Paysage",
     location: "Le Porge, Gironde, France",

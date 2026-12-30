@@ -12,6 +12,7 @@ import { localizeArticle } from "@/lib/journal.i18n";
 import { PROJECTS } from "@/lib/projects";
 import { localizeProject } from "@/lib/projects.i18n";
 import { getDict, localizedHref, type Lang } from "@/lib/i18n";
+import { articleLd, breadcrumbLd, jsonLdScript } from "@/lib/schema";
 
 export { getArticleBySlug };
 
@@ -148,6 +149,26 @@ export default function JournalDetail({ slug, lang }: { slug: string; lang: Lang
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLdScript([
+          articleLd({
+            lang,
+            slug: article.slug,
+            title: article.title,
+            description: article.excerpt,
+            date: article.date,
+            cover: article.cover,
+            keywords: article.keywords,
+            section: article.category,
+          }),
+          breadcrumbLd([
+            { name: lang === "fr" ? "Accueil" : "Home", path: localizedHref("/", lang) },
+            { name: t.nav.journal, path: localizedHref("/journal", lang) },
+            { name: article.title, path: localizedHref(`/journal/${article.slug}`, lang) },
+          ]),
+        ])}
+      />
       <ScrollReveal />
       <ArticleProgress />
       <Header lang={lang} />

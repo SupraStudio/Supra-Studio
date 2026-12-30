@@ -7,6 +7,7 @@ import Contact from "@/components/Contact";
 import { PROJECTS } from "@/lib/projects";
 import { localizeProject } from "@/lib/projects.i18n";
 import { getDict, localizedHref, type Lang } from "@/lib/i18n";
+import { projectLd, breadcrumbLd, jsonLdScript } from "@/lib/schema";
 
 // Titre « Thème : sous-titre » → libellé discret + titre principal
 function splitHeading(h: string): { kicker?: string; title: string } {
@@ -55,6 +56,25 @@ export default function ProjectDetail({ slug, lang }: { slug: string; lang: Lang
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLdScript([
+          projectLd({
+            lang,
+            slug: project.slug,
+            name: project.name,
+            description: (project.description && project.description[0]) || `${project.cat} — ${project.location}`,
+            images: project.images,
+            location: project.location,
+            keywords: project.keywords,
+          }),
+          breadcrumbLd([
+            { name: lang === "fr" ? "Accueil" : "Home", path: localizedHref("/", lang) },
+            { name: t.nav.projects, path: localizedHref("/projets", lang) },
+            { name: project.name, path: localizedHref(`/projets/${project.slug}`, lang) },
+          ]),
+        ])}
+      />
       <ScrollReveal />
       <Header lang={lang} />
       <main>

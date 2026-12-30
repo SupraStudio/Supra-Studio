@@ -6,7 +6,7 @@ export default function StudioHero({ lang = "fr" }: { lang?: Lang }) {
     <section className="hero">
       <div className="hero-media">
         <img
-          src="/assets/images/toits-paris-architecte-interieur-paysagiste.jpg"
+          src="/assets/images/toits-paris-architecte-interieur-paysagiste.webp"
           alt="Toits de Paris, vue depuis Montmartre"
           fetchPriority="high"
         />

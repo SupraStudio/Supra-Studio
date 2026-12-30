@@ -42,7 +42,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Rénovation, gain de temps, réseau d'artisans, valorisation du bien : découvrez pourquoi faire appel à un architecte d'intérieur à Paris change tout dans votre projet.",
     date: "2026-07-28",
     category: "Conseils & expertise",
-    cover: "/assets/images/architectes-echange-materiaux-projet-paris.png",
+    cover: "/assets/images/architectes-echange-materiaux-projet-paris.webp",
     readingTime: "6 min",
     sections: [
       {
@@ -53,7 +53,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Un architecte d'intérieur conçoit un projet global — plans, volumes, matières, lumière, usages — avant de s'intéresser à la décoration. C'est cette vision d'ensemble qui distingue un intérieur pensé d'un intérieur simplement décoré.",
         ],
         image: {
-          src: "/assets/images/architectes-echange-materiaux-projet-paris.png",
+          src: "/assets/images/architectes-echange-materiaux-projet-paris.webp",
           caption: "Échange autour des matériaux et des plans d'un projet, Supra Studio",
         },
       },
@@ -94,7 +94,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "**Vous avez un projet de rénovation ou d'aménagement intérieur à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une première visite conseil, ou [contactez-nous](/contact) pour en discuter. Découvrez [notre accompagnement d'architecte d'intérieur à Paris](/services).",
         ],
         image: {
-          src: "/assets/images/paul-beatrice-fondateurs-supra-studio.jpg",
+          src: "/assets/images/paul-beatrice-fondateurs-supra-studio.webp",
           caption: "Paul et Beatrice, fondateurs de Supra Studio",
           afterParagraph: 0,
         },
@@ -116,7 +116,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Découvrez comment l'architecture d'intérieur et le design paysager s'unissent pour effacer les frontières entre maison et jardin. Conseils d'expert In & Out.",
     date: "2026-06-30",
     category: "Architecture d'Intérieur & Paysage",
-    cover: "/assets/images/continuite-interieur-jardin-terrasse-jour.png",
+    cover: "/assets/images/continuite-interieur-jardin-terrasse-jour.webp",
     readingTime: "5 min",
     intro:
       "Effacer la frontière entre le cocon intérieur et le paysage extérieur est l'un des piliers de l'architecture contemporaine. Quand le séjour semble se prolonger sur la terrasse et que le jardin s'invite dans le salon, l'espace gagne en volume, en sérénité et en clarté. Décryptage d'une démarche de conception In & Out.",
@@ -137,7 +137,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "**La trame de pose :** conserver le même sens de pose pour les lames de parquet d'intérieur et les lames de terrasse en bois ou grès cérame extérieur.",
         ],
         image: {
-          src: "/assets/images/continuite-interieur-jardin-terrasse-jour.png",
+          src: "/assets/images/continuite-interieur-jardin-terrasse-jour.webp",
           caption: "Continuité du sol entre le séjour et la terrasse",
         },
       },
@@ -163,7 +163,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "En éclairant avec sobriété des éléments cibles du jardin (un massif de graminées, un tronc d'arbre, un mur en pierre sèche), vous étirez la profondeur de champ depuis votre canapé. Privilégiez des lumières rasantes et chaudes (2700K à 3000K) pour préserver la magie du lieu sans éblouir.",
         ],
         image: {
-          src: "/assets/images/continuite-interieur-jardin-eclairage-nuit.jpg",
+          src: "/assets/images/continuite-interieur-jardin-eclairage-nuit.webp",
           caption: "Le jardin mis en scène par la lumière, à la tombée de la nuit",
         },
       },
@@ -186,8 +186,8 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Comment végétaliser et aménager une terrasse ou un rooftop urbain à Paris ? Contraintes techniques, choix des plantes et mobilier sur-mesure.",
     date: "2026-06-16",
     category: "Design Paysager & Espaces Urbains",
-    cover: "/assets/images/rooftop-vegetalise-paris-tour-eiffel.png",
-    heroImage: "/assets/images/rooftop-vegetalise-paris-tour-eiffel.png",
+    cover: "/assets/images/rooftop-vegetalise-paris-tour-eiffel.webp",
+    heroImage: "/assets/images/rooftop-vegetalise-paris-tour-eiffel.webp",
     readingTime: "5 min",
     intro:
       "En milieu urbain, disposer d'une terrasse ou d'un rooftop est un privilège rare. Transformer ces mètres carrés en ciel ouvert en de véritables pépites végétales suspendues exige toutefois une maîtrise rigoureuse des contraintes techniques, climatiques et esthétiques.",
@@ -198,7 +198,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Aménager un rooftop à Paris ou dans une métropole ne s'improvise pas. Contrairement à un jardin en pleine terre, les espaces extérieurs en étage sont soumis à des contraintes structurelles strictes (charge au m², prise au vent, exposition solaire intense) et nécessitent des solutions sur-mesure.",
         ],
         image: {
-          src: "/assets/images/rooftop-vegetalise-paris-tour-eiffel.png",
+          src: "/assets/images/rooftop-vegetalise-paris-tour-eiffel.webp",
           caption: "Rooftop végétalisé avec vue sur la tour Eiffel",
         },
       },
@@ -218,7 +218,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Pour y parvenir, privilégiez un écran végétal dynamique plutôt qu'un mur occultant rigide. L'association de bambous non traçants (Fargesia), de graminées hautes (Miscanthus, Stipa) et d'arbustes à feuillage persistant crée un filtre végétal léger qui bouge sous la brise et préserve votre intimité avec élégance.",
         ],
         image: {
-          src: "/assets/images/rooftop-bordeaux-vue-cathedrale.png",
+          src: "/assets/images/rooftop-bordeaux-vue-cathedrale.webp",
           caption: "Bacs sur-mesure et vue sur les toits de Bordeaux",
         },
       },
@@ -238,7 +238,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "L'intégration de bancs coffres en bois imputrescible (Ipé ou Kebony), d'une cuisine d'été discrète et d'un ombrage rétractable transforme la terrasse en une véritable pièce de vie supplémentaire, utilisable du printemps à l'automne.",
         ],
         image: {
-          src: "/assets/images/rooftop-rome-cuisine-ete-colisee.png",
+          src: "/assets/images/rooftop-rome-cuisine-ete-colisee.webp",
           caption: "Cuisine d'été et pergola sur-mesure, rooftop à Rome",
         },
       },
@@ -261,7 +261,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Comment rénover un appartement haussmannien ou ancien à Paris ? Conservation des moulures, agencement contemporain et matériaux nobles.",
     date: "2026-07-14",
     category: "Rénovation & Architecture d'Intérieur",
-    cover: "/assets/images/renovation-appartement-ancien-salon-cheminee-marbre-paris.jpg",
+    cover: "/assets/images/renovation-appartement-ancien-salon-cheminee-marbre-paris.webp",
     readingTime: "5 min",
     intro:
       "Parquets Point de Hongrie, moulures sculptées, cheminées en marbre et belles hauteurs sous plafond : le charme de l'ancien demeure une valeur sûre. Comment sublimer cet héritage architectural tout en l'adaptant aux modes de vie contemporains ?",
@@ -281,7 +281,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "**Les cheminées et miroirs dorés :** restauration du marbre et intégration comme pièces maîtresses dans la nouvelle scénographie.",
         ],
         image: {
-          src: "/assets/images/renovation-appartement-haussmannien-chantier-moulures-paris.jpg",
+          src: "/assets/images/renovation-appartement-haussmannien-chantier-moulures-paris.webp",
           caption: "Chantier de restauration d'un appartement ancien, moulures et parquet Point de Hongrie",
         },
       },
@@ -292,7 +292,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "L'ouverture de grands espaces de vie (séjour/cuisine) se fait grâce à la dépose de cloisons non porteuses ou à la création d'ouvertures sous IPN. Pour conserver la mémoire des pièces d'origine, on conserve au plafond les retombées de moulures qui marquent subtilement les anciennes limites.",
         ],
         image: {
-          src: "/assets/images/renovation-appartement-ancien-salon-cheminee-marbre-paris.jpg",
+          src: "/assets/images/renovation-appartement-ancien-salon-cheminee-marbre-paris.webp",
           caption: "Salon rénové : cheminée en marbre et parquet Point de Hongrie restaurés",
         },
       },
@@ -303,7 +303,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "En dessinant des meubles qui s'alignent parfaitement avec les soubassements ou qui s'arrêtent à quelques centimètres des moulures sans jamais les étouffer, on crée un dialogue harmonieux entre le savoir-faire ébéniste d'aujourd'hui et l'artisanat d'autrefois.",
         ],
         image: {
-          src: "/assets/images/renovation-appartement-ancien-cuisine-ilot-marbre-paris.jpg",
+          src: "/assets/images/renovation-appartement-ancien-cuisine-ilot-marbre-paris.webp",
           caption: "Îlot de cuisine minéral intégré dans une rénovation d'appartement ancien",
         },
       },
@@ -335,7 +335,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Comment intégrer une cuisine ouverte sur-mesure dans une pièce de vie haut de gamme ? Matériaux nobles, îlot central minéral et électroménager invisible.",
     date: "2026-07-07",
     category: "Architecture d'Intérieur & Agencement",
-    cover: "/assets/images/cuisine-ouverte-sur-mesure-salon-vue-paris.jpg",
+    cover: "/assets/images/cuisine-ouverte-sur-mesure-salon-vue-paris.webp",
     readingTime: "5 min",
     intro:
       "Longtemps reléguée aux fonctions purement techniques, la cuisine s'impose désormais comme le cœur battant de l'habitat contemporain. Lorsqu'elle s'ouvre sur le séjour, l'enjeu architectural consiste à effacer son caractère utilitaire pour en faire un objet de design d'exception, parfaitement intégré au vocabulaire de la pièce de vie.",
@@ -355,7 +355,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "**Les fonctions dissimulées :** plaques d'induction à aspiration intégrée à la table de cuisson pour supprimer la hotte suspendue traditionnelle et libérer totalement les perspectives visuelles.",
         ],
         image: {
-          src: "/assets/images/cuisine-ouverte-piece-de-vie-salon-rome.jpg",
+          src: "/assets/images/cuisine-ouverte-piece-de-vie-salon-rome.webp",
           caption: "L'îlot de cuisine en dialogue avec le mobilier de la pièce de vie",
         },
       },
@@ -374,7 +374,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "**La crédence comme œuvre d'art :** utilisation de laiton brossé, de miroir vieilli à la feuille ou de céramique artisanale pour refléter la lumière du séjour.",
         ],
         image: {
-          src: "/assets/images/cuisine-ouverte-bois-sur-mesure-famille.jpg",
+          src: "/assets/images/cuisine-ouverte-bois-sur-mesure-famille.webp",
           caption: "Matériaux nobles et bois sur-mesure dans une cuisine ouverte familiale",
         },
       },
@@ -386,7 +386,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "**Un éclairage d'ambiance théâtral :** suspensions design au-dessus de l'îlot et spots encastrés basse luminance pour créer une atmosphère chaleureuse et intimiste dès que le repas est servi.",
         ],
         image: {
-          src: "/assets/images/cuisine-ouverte-sur-mesure-salon-vue-paris.jpg",
+          src: "/assets/images/cuisine-ouverte-sur-mesure-salon-vue-paris.webp",
           caption: "Cuisine ouverte en mode réception, à la tombée du jour",
         },
       },
@@ -409,7 +409,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Comment aménager une suite parentale haut de gamme ? Organisation de l'espace, dressing sur-mesure et salle de bains d'hôtel particulier.",
     date: "2026-06-23",
     category: "Architecture d'Intérieur & Espaces Privés",
-    cover: "/assets/images/suite-parentale-dressing-sur-mesure-baignoire-ilot.jpg",
+    cover: "/assets/images/suite-parentale-dressing-sur-mesure-baignoire-ilot.webp",
     readingTime: "5 min",
     intro:
       "Véritable sanctuaire privé au cœur de l'habitat, la suite parentale a profondément évolué. Loin de la simple chambre avec salle d'eau attenante, elle est aujourd'hui pensée comme une suite d'hôtel particulier : un espace fluide et intime regroupant nuit, dressing sur-mesure et salle de bains bien-être.",
@@ -420,7 +420,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "L'agencement d'une suite parentale réussie repose sur la circulation. Les frontières s'allègent : les portes battantes traditionnelles s'effacent au profit de claustras en bois, de verrières en métal patiné ou de cloisons japonaises coulissantes, permettant à la lumière de traverser toute la profondeur du volume.",
         ],
         image: {
-          src: "/assets/images/suite-parentale-chambre-parisienne-salle-de-bain-marbre.jpg",
+          src: "/assets/images/suite-parentale-chambre-parisienne-salle-de-bain-marbre.webp",
           caption: "Suite parentale parisienne, chambre et salle de bains en marbre",
         },
       },
@@ -441,7 +441,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "**Mise en lumière intégrée :** éclairage LED indirect à détection de présence sous chaque étagère pour un confort visuel digne des plus grandes maisons de luxe.",
         ],
         image: {
-          src: "/assets/images/suite-parentale-dressing-sur-mesure-baignoire-ilot.jpg",
+          src: "/assets/images/suite-parentale-dressing-sur-mesure-baignoire-ilot.webp",
           caption: "Dressing sur-mesure et salle de bains ouverte, suite parentale",
         },
       },
@@ -454,7 +454,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "**Gestion de la ventilation et de la lumière :** intégration discrète des équipements techniques et valorisation de la lumière naturelle par des verrières dépolies ou du verre strié.",
         ],
         image: {
-          src: "/assets/images/suite-parentale-salle-de-bain-terre-cuite-douche-italienne.jpg",
+          src: "/assets/images/suite-parentale-salle-de-bain-terre-cuite-douche-italienne.webp",
           caption: "Douche à l'italienne et matériaux naturels, salle de bains suite parentale",
         },
       },
@@ -477,7 +477,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Comment aborder la rénovation globale et la restructuration complète d'un bien d'exception ? Processus, redistribution des volumes et valeur patrimoniale.",
     date: "2026-07-21",
     category: "Rénovation & Architecture d'Intérieur",
-    cover: "/assets/images/renovation-globale-chantier-restructuration-appartement.jpg",
+    cover: "/assets/images/renovation-globale-chantier-restructuration-appartement.webp",
     readingTime: "6 min",
     intro:
       "S'engager dans la rénovation globale d'un appartement ou d'une maison d'exception dépasse la simple remise au goût du jour. C'est l'opportunité de repenser intégralement l'expérience de l'habitat, d'adapter un lieu à un mode de vie contemporain et d'en pérenniser la valeur patrimoniale par des choix d'agencement et de matériaux exigeants.",
@@ -519,10 +519,10 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Mener à bien une rénovation complète exige une méthode d'accompagnement éprouvée :",
           "**Phase de conception (APS/APD) :** plans 2D, modélisations 3D, choix des matériaux et chiffrage détaillé.",
           "**Consultation et sélection des artisans :** mobilisation d'un réseau de compagnons et d'entreprises qualifiées pour chaque corps d'état.",
-          "**Maîtrise d'œuvre et suivi de chantier :** coordination rigoureuse des plannings, contrôle de la qualité d'exécution et respect des engagements budgétaires jusqu'à la livraison clé en main.",
+          "**Maîtrise d'œuvre et suivi de chantier :** coordination rigoureuse des plannings, contrôle de la qualité d'exécution et respect des engagements budgétaires jusqu'à la livraison clé en main. Le déroulement complet d'un projet est décrit dans notre article sur [les étapes d'une rénovation d'appartement à Paris](/journal/etapes-renovation-appartement-paris-par-ou-commencer).",
         ],
         image: {
-          src: "/assets/images/renovation-globale-suivi-chantier-artisans-cuisine.jpg",
+          src: "/assets/images/renovation-globale-suivi-chantier-artisans-cuisine.webp",
           caption: "Suivi de chantier et coordination des artisans, rénovation globale",
         },
       },
@@ -533,7 +533,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "**Vous avez un projet de rénovation globale ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour une première visite conseil, ou [contactez-nous](/contact) pour en discuter. Découvrez [notre accompagnement d'architecte d'intérieur à Paris](/services).",
         ],
         image: {
-          src: "/assets/images/renovation-globale-maitrise-oeuvre-architecte-client.jpg",
+          src: "/assets/images/renovation-globale-maitrise-oeuvre-architecte-client.webp",
           caption: "Une relation de confiance entre l'architecte et le client, du premier échange à la livraison",
         },
       },
@@ -549,7 +549,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Comment la vision architecturale transforme un espace ? Découvrez l'art de sculpter les volumes, d'apprivoiser la lumière et d'orchestrer les matières nobles.",
     date: "2026-06-09",
     category: "Vision & Architecture d'Intérieur",
-    cover: "/assets/images/architecture-interieur-volumes-lumiere-escalier-suspendu.jpg",
+    cover: "/assets/images/architecture-interieur-volumes-lumiere-escalier-suspendu.webp",
     readingTime: "6 min",
     intro:
       "Au-delà de l'agencement et de l'ameublement, l'architecture d'intérieur s'attache à la substance même du lieu. Elle n'habille pas des pièces existantes : elle orchestre les vides, façonne les volumes et capture la lumière pour créer des lieux de vie qui suscitent une émotion durable.",
@@ -563,7 +563,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "**Les perspectives et alignements :** créer des enfilades visuelles et des axes de fuite clairs qui traversent l'appartement ou la maison de part en part.",
         ],
         image: {
-          src: "/assets/images/architecture-interieur-volumes-lumiere-escalier-suspendu.jpg",
+          src: "/assets/images/architecture-interieur-volumes-lumiere-escalier-suspendu.webp",
           caption: "Escalier suspendu et puits de lumière, jeu de volumes architecturaux",
         },
       },
@@ -575,7 +575,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "**L'éclairage architectural nocturne :** bannir le point lumineux central unique au profit d'une scénographie lumineuse invisible. L'intégration de gorges lumineuses, de fentes encastrées et de spots basse luminance permet de sculpter les formes dès le crépuscule.",
         ],
         image: {
-          src: "/assets/images/architecture-interieur-matiere-cuisine-travertin-oliviers.jpg",
+          src: "/assets/images/architecture-interieur-matiere-cuisine-travertin-oliviers.webp",
           caption: "La lumière naturelle sublime la matière, cuisine ouverte sur une oliveraie",
         },
       },
@@ -586,7 +586,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "L'association de surfaces minérales (pierre naturelle adoucie, béton architectonique, enduits à la chaux ou à l'argile) et de touches chaleureuses (bois massif, laiton patiné, textiles en lin brut) crée une tension visuelle élégante. Ce contraste apporte à l'intérieur une présence tactile et une patine qui s'embellit avec le temps.",
         ],
         image: {
-          src: "/assets/images/architecture-interieur-matiere-travertin-salle-de-bain.jpg",
+          src: "/assets/images/architecture-interieur-matiere-travertin-salle-de-bain.webp",
           caption: "Pierre naturelle et matières nobles, salle de bains contemporaine",
         },
       },
@@ -620,7 +620,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Bois, chanvre, paille, liège : comment les matériaux biosourcés transforment l'architecture, l'aménagement intérieur et le paysage vers plus de sobriété et de sensibilité.",
     date: "2026-08-06",
     category: "Matériaux & Éco-conception",
-    cover: "/assets/images/salon-materiaux-biosources-bois-pierre-paris.png",
+    cover: "/assets/images/salon-materiaux-biosources-bois-pierre-paris.webp",
     readingTime: "6 min",
     intro:
       "Face aux enjeux environnementaux actuels, l'architecture évolue vers des pratiques plus responsables, intégrant davantage de matériaux naturels et renouvelables dans la conception des bâtiments, des espaces intérieurs et des jardins. Chez Supra Studio, nous considérons les matériaux biosourcés comme une véritable opportunité architecturale : ils permettent de créer des lieux plus sensibles, plus durables et davantage connectés à leur environnement.",
@@ -639,7 +639,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Au-delà de ses performances techniques, le bois apporte une dimension sensible à l'architecture. Sa texture, son vieillissement naturel et ses variations de teintes créent des espaces vivants et authentiques. Dans une approche architecturale globale, le choix de l'essence, de son origine et de sa mise en œuvre devient un véritable parti pris esthétique.",
         ],
         image: {
-          src: "/assets/images/salon-materiaux-biosources-bois-pierre-paris.png",
+          src: "/assets/images/salon-materiaux-biosources-bois-pierre-paris.webp",
           caption:
             "Salon parisien associant bois massif, pierre naturelle et terre cuite, Supra Studio",
         },
@@ -667,7 +667,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "L'objectif est de créer des espaces extérieurs qui s'intègrent naturellement dans leur contexte tout en limitant leur impact environnemental. Le paysage devient alors un prolongement de l'architecture, conçu avec la même attention portée aux matières et aux usages.",
         ],
         image: {
-          src: "/assets/images/patio-terre-crue-pierre-naturelle-materiaux-biosources.png",
+          src: "/assets/images/patio-terre-crue-pierre-naturelle-materiaux-biosources.webp",
           caption:
             "Patio en terre crue et pierre naturelle, végétation méditerranéenne",
           afterParagraph: 1,
@@ -725,7 +725,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Tarif horaire, forfait au m² ou pourcentage des travaux : les fourchettes de prix pratiquées à Paris en 2026 et les critères qui font varier le budget d'un projet à l'autre.",
     date: "2026-08-11",
     category: "Conseils & expertise",
-    cover: "/assets/images/visite-technique-metre-laser-appartement-paris.png",
+    cover: "/assets/images/visite-technique-metre-laser-appartement-paris.webp",
     readingTime: "7 min",
     intro:
       "Rénover un appartement à Paris soulève rapidement une question : combien coûte réellement l'intervention d'un architecte d'intérieur ? Entre tarif horaire, forfait au mètre carré et pourcentage du montant des travaux, les modes de facturation varient d'une agence à l'autre, ce qui rend la comparaison des devis difficile pour qui n'est pas familier du secteur. Chez Supra Studio, nous pensons qu'un budget clair, expliqué en amont, fait partie intégrante d'une relation de confiance avec nos clients.",
@@ -742,7 +742,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Très répandu pour une mission de conception — plans, perspectives, sélection des matériaux — le forfait au m² permet de connaître le budget dès le lancement du projet. À Paris, il oscille en 2026 entre 90 € et 200 € par m² pour une conception seule, et peut grimper entre 150 € et 300 € par m² lorsque la mission inclut un dossier technique détaillé (plans d'exécution, coordination avec un bureau d'études). L'avantage de cette formule est sa prévisibilité : le montant est fixé avant le démarrage des travaux, quelle que soit la durée réelle de conception.",
         ],
         image: {
-          src: "/assets/images/rendez-vous-architecte-interieur-devis-paris.png",
+          src: "/assets/images/rendez-vous-architecte-interieur-devis-paris.webp",
           caption: "Établissement d'un devis personnalisé lors d'une visite-conseil, Supra Studio",
         },
       },
@@ -801,7 +801,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Plan, lit escamotable ou mezzanine, cuisine compacte, rangements sur mesure : comment un studio parisien de 30 m² peut offrir un vrai confort de vie, sans jamais paraître à l'étroit.",
     date: "2026-08-18",
     category: "Architecture d'Intérieur & Agencement",
-    cover: "/assets/images/studio-parisien-agencement-sur-mesure-cuisine-bureau.jpg",
+    cover: "/assets/images/studio-parisien-agencement-sur-mesure-cuisine-bureau.webp",
     readingTime: "6 min",
     intro:
       "Un studio de 30 m² à Paris n'est pas un petit appartement : c'est un exercice de conception à part entière, où chaque mètre carré doit remplir plusieurs fonctions à la fois. Dormir, cuisiner, travailler, recevoir — dans un studio, toutes ces vies se déroulent dans la même pièce, parfois dans le même mètre carré selon l'heure de la journée. Bien aménagé, un studio de cette taille peut pourtant offrir un confort de vie réel, sans jamais donner l'impression d'être à l'étroit.",
@@ -820,7 +820,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "La mezzanine reste la solution la plus radicale et la plus efficace en termes de mètres carrés regagnés : elle libère entièrement le sol pour un salon ou un bureau, au prix d'une hauteur sous plafond réduite pour dormir. Le lit escamotable, lui, offre un compromis intéressant dans les studios à plafond standard, à condition d'être intégré dans un agencement sur mesure qui dissimule le mécanisme et prolonge l'esthétique du reste de la pièce.",
         ],
         image: {
-          src: "/assets/images/lit-escamotable-kitchenette-studio-paris.jpg",
+          src: "/assets/images/lit-escamotable-kitchenette-studio-paris.webp",
           caption: "Lit escamotable intégré et kitchenette sur mesure, studio parisien, Supra Studio",
         },
       },
@@ -884,7 +884,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Diviser le séjour, repenser le plan, déplacer la cuisine : comment transformer un 2 pièces parisien en 3 pièces sans assombrir l'appartement ni perdre en confort.",
     date: "2026-08-26",
     category: "Rénovation & Architecture d'Intérieur",
-    cover: "/assets/images/transformation-2-pieces-3-pieces-paris-cuisine-verte.jpg",
+    cover: "/assets/images/transformation-2-pieces-3-pieces-paris-cuisine-verte.webp",
     readingTime: "8 min",
     intro:
       "À Paris, chaque mètre carré compte. Lorsque les besoins évoluent, un appartement de deux pièces peut rapidement devenir trop petit : arrivée d'un enfant, création d'un espace de télétravail, besoin d'une chambre supplémentaire ou simplement envie de mieux répartir les fonctions du logement. Transformer un 2 pièces en 3 pièces à Paris est pourtant rarement une simple question de cloisonnement : dans un appartement compact, créer une pièce supplémentaire sans assombrir le séjour, réduire les circulations ou donner une impression d'exiguïté demande une véritable réflexion d'architecture intérieure. L'enjeu est de gagner une pièce sans perdre la qualité de l'espace.",
@@ -903,7 +903,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Une cloison pleine peut rapidement rendre le séjour sombre. Selon la configuration, on peut alors travailler avec une verrière, une cloison vitrée, une imposte, une porte vitrée ou une séparation partiellement ouverte. L'objectif est de créer une véritable pièce tout en conservant la circulation de la lumière.",
         ],
         image: {
-          src: "/assets/images/verriere-cloison-vitree-bureau-appartement-paris.jpg",
+          src: "/assets/images/verriere-cloison-vitree-bureau-appartement-paris.webp",
           caption: "Verrière séparant un bureau du séjour, appartement parisien, Supra Studio",
         },
       },
@@ -992,7 +992,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Triangle d'activité, îlot ou péninsule, gestion des odeurs et du bruit : comment penser l'aménagement d'une cuisine ouverte parisienne pour qu'elle reste confortable au quotidien.",
     date: "2026-08-31",
     category: "Architecture d'Intérieur & Agencement",
-    cover: "/assets/images/cuisine-ouverte-ilot-central-paris-vue-tour-eiffel.jpg",
+    cover: "/assets/images/cuisine-ouverte-ilot-central-paris-vue-tour-eiffel.webp",
     readingTime: "7 min",
     intro:
       "Ouvrir sa cuisine sur le séjour est devenu, à Paris, l'un des projets de rénovation les plus demandés. Plus de lumière, une pièce de vie qui semble plus grande, une convivialité retrouvée entre la préparation d'un repas et la vie du foyer : les bénéfices sont réels. Mais abattre une cloison ne suffit jamais à faire une bonne cuisine ouverte. Une cuisine ouverte mal pensée peut au contraire devenir une source de gêne quotidienne : odeurs qui envahissent le séjour, bruit de la hotte pendant une conversation, désordre visible depuis le canapé, circulation entravée entre deux personnes qui cuisinent. L'aménagement optimal d'une cuisine ouverte n'est donc pas une question d'esthétique seule : c'est un exercice d'architecture intérieure à part entière, qui doit anticiper les usages avant de choisir les matériaux.",
@@ -1011,7 +1011,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Dans une cuisine ouverte, ce triangle doit rester compact et sans obstacle, tout en laissant une circulation fluide vers le séjour. Un plan de travail trop long oblige à des déplacements inutiles ; un triangle trop resserré peut au contraire créer des croisements gênants lorsque plusieurs personnes cuisinent ensemble. L'équilibre juste dépend de la surface disponible, de la forme de la pièce et du nombre d'utilisateurs réguliers de la cuisine. C'est également à ce stade que se décide l'implantation de l'îlot ou de la péninsule, souvent le point central de l'aménagement.",
         ],
         image: {
-          src: "/assets/images/ilot-cuisine-ouverte-convivialite-appartement-parisien.jpg",
+          src: "/assets/images/ilot-cuisine-ouverte-convivialite-appartement-parisien.webp",
           caption: "Îlot central et circulation fluide vers le séjour, appartement parisien, Supra Studio",
         },
       },
@@ -1080,7 +1080,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Escalier, double hauteur, niveau sous combles : comment penser l'aménagement d'un duplex parisien pour que la hauteur devienne un atout architectural plutôt qu'un volume perdu.",
     date: "2026-09-07",
     category: "Vision & Architecture d'Intérieur",
-    cover: "/assets/images/duplex-parisien-double-hauteur-charpente-bois-verriere.jpg",
+    cover: "/assets/images/duplex-parisien-double-hauteur-charpente-bois-verriere.webp",
     readingTime: "8 min",
     intro:
       "Un duplex parisien est un privilège rare : la hauteur, l'escalier intérieur, parfois une double hauteur sous verrière ou sous charpente — autant d'éléments qui distinguent immédiatement ce type de bien de l'appartement standard. Mais cette hauteur, si elle n'est pas pensée avec rigueur, se transforme vite en volume perdu : un plafond haut ne fait pas à lui seul un appartement réussi. L'enjeu d'un aménagement de duplex n'est donc pas de constater la hauteur disponible, mais de la faire vivre — par la lumière, la circulation, les proportions et le choix des matériaux. Chez Supra Studio, nous abordons chaque duplex comme un projet à part entière, où l'escalier, le niveau sous combles et la double hauteur deviennent des éléments de composition architecturale, et non de simples contraintes à gérer.",
@@ -1100,7 +1100,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "L'espace sous l'escalier, souvent négligé, représente également un gisement de rangement précieux dans un duplex parisien où chaque mètre carré compte : placards sur mesure, bibliothèque intégrée, ou même un bureau glissé dans la hauteur disponible.",
         ],
         image: {
-          src: "/assets/images/escalier-duplex-mezzanine-bibliotheque-appartement-paris.jpg",
+          src: "/assets/images/escalier-duplex-mezzanine-bibliotheque-appartement-paris.webp",
           caption: "Escalier et mezzanine bibliothèque sous charpente, duplex parisien, Supra Studio",
         },
       },
@@ -1171,7 +1171,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Pleine terre, végétalisation du bâti, arbres protégés : ce que change le PLU bioclimatique de Paris pour votre jardin, et pourquoi l'accompagnement d'un paysagiste devient essentiel.",
     date: "2026-09-15",
     category: "Design Paysager & Espaces Urbains",
-    cover: "/assets/images/toiture-vegetalisee-paris-vue-tour-eiffel-sacre-coeur.jpg",
+    cover: "/assets/images/toiture-vegetalisee-paris-vue-tour-eiffel-sacre-coeur.webp",
     readingTime: "7 min",
     intro:
       "Depuis novembre 2024, tout projet touchant à un espace extérieur à Paris — jardin, cour, toiture, façade — s'inscrit dans un cadre réglementaire renouvelé : le Plan Local d'Urbanisme bioclimatique, ou PLU bioclimatique. Premier document de ce type adopté en France, il redéfinit en profondeur la place du végétal dans la ville, avec des règles précises sur la pleine terre, la désimperméabilisation des sols et la végétalisation du bâti. Pour un particulier ou une entreprise qui envisage d'aménager un extérieur à Paris, ce nouveau cadre change la donne : un projet de jardin ou de terrasse ne se pense plus seulement en fonction de l'usage et de l'esthétique, mais aussi de ratios réglementaires précis, propres à chaque parcelle. C'est dans ce contexte que l'accompagnement d'un paysagiste devient un vrai atout — non plus seulement pour la conception, mais pour la conformité même du projet.",
@@ -1190,7 +1190,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Le PLU bioclimatique introduit également une nouvelle définition des espaces libres de construction (ELC), qui prend désormais en compte l'espace disponible en élévation comme en sous-sol. Un taux minimal d'ELC est imposé selon les zones, avec l'obligation de les réaliser en pleine terre ou de les végétaliser, et des exigences de densité de plantation qui augmentent avec la surface du projet. Concrètement, cela signifie que la conception d'un jardin ou d'une cour doit désormais intégrer ces ratios dès les premières esquisses, sous peine de devoir revoir le projet en cours de dépôt de permis.",
         ],
         image: {
-          src: "/assets/images/cour-parisienne-vegetalisee-pleine-terre-jardin.jpg",
+          src: "/assets/images/cour-parisienne-vegetalisee-pleine-terre-jardin.webp",
           caption: "Cour parisienne végétalisée en pleine terre, Supra Studio",
         },
       },
@@ -1248,7 +1248,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Pourcentage des travaux, forfait, taux horaire ou tarif au m² : comment se construit le montant des honoraires d'un architecte d'intérieur à Paris, et comment bien évaluer un devis.",
     date: "2026-09-21",
     category: "Conseils & expertise",
-    cover: "/assets/images/architecte-interieur-paris-conception-plans-materiaux.jpg",
+    cover: "/assets/images/architecte-interieur-paris-conception-plans-materiaux.webp",
     readingTime: "7 min",
     intro:
       "Faire appel à un architecte d'intérieur à Paris soulève rapidement une question centrale : comment se construit le montant des honoraires ? Contrairement à une idée répandue, il n'existe pas de grille tarifaire unique ni de norme réglementaire fixant un prix standard. Chaque studio définit sa propre méthode de facturation, en fonction de la nature de la mission, de l'ampleur du projet et du niveau d'accompagnement proposé. Comprendre ces mécanismes permet d'aborder un projet de rénovation ou d'aménagement avec une vision budgétaire claire, et d'éviter les mauvaises surprises entre le premier rendez-vous et la livraison du chantier.",
@@ -1274,7 +1274,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Plus rare, la facturation au mètre carré s'applique surtout aux projets de grande envergure, où un tarif est fixé par mètre carré aménagé, généralement entre 100 € et 300 €/m² selon le niveau de prestation. Elle permet une estimation rapide dès les premières esquisses, avant même d'avoir un chiffrage détaillé des travaux.",
         ],
         image: {
-          src: "/assets/images/moodboard-materiaux-architecte-interieur-salon-parisien.jpg",
+          src: "/assets/images/moodboard-materiaux-architecte-interieur-salon-parisien.webp",
           caption: "Sélection de matériaux et d'ambiances, salon parisien, Supra Studio",
         },
       },
@@ -1290,7 +1290,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "Ce que couvrent généralement les honoraires",
         paragraphs: [
           "Une mission complète d'architecture d'intérieur inclut habituellement plusieurs volets, qu'il est essentiel de clarifier avant signature : la phase de conception avec les plans d'aménagement et les propositions d'esquisses, le choix des matériaux, finitions et mobilier avec constitution d'un book de prescription, la coordination des artisans et le pilotage du calendrier de chantier, les démarches administratives nécessaires — notamment auprès du syndic ou pour certaines autorisations d'urbanisme — et le suivi jusqu'à la livraison, incluant généralement un nombre défini de visites de chantier.",
-          "Ce périmètre varie sensiblement d'un studio à l'autre : certains incluent un nombre illimité de retouches de plans, d'autres facturent chaque modification au-delà d'un seuil défini. C'est précisément ce qui justifie une lecture attentive du devis avant tout engagement.",
+          "Ce périmètre varie sensiblement d'un studio à l'autre : certains incluent un nombre illimité de retouches de plans, d'autres facturent chaque modification au-delà d'un seuil défini. C'est précisément ce qui justifie une lecture attentive du devis avant tout engagement. Ces prestations s'enchaînent dans l'ordre détaillé dans [les étapes d'une rénovation d'appartement à Paris](/journal/etapes-renovation-appartement-paris-par-ou-commencer).",
         ],
       },
       {
@@ -1332,7 +1332,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Rafraîchissement, rénovation complète ou rénovation lourde : découvrez le budget réel des travaux de rénovation d'un appartement à Paris en 2026, poste par poste.",
     date: "2026-09-28",
     category: "Conseils & expertise",
-    cover: "/assets/images/budget-renovation-appartement-paris-2026-repartition-travaux.jpg",
+    cover: "/assets/images/budget-renovation-appartement-paris-2026-repartition-travaux.webp",
     readingTime: "8 min",
     intro:
       "Combien coûte réellement la rénovation d'un appartement à Paris ? C'est la première question que se posent presque tous nos futurs clients, bien avant de penser aux matériaux ou au style. Et c'est une question légitime : entre un simple rafraîchissement et une rénovation lourde avec redistribution complète des volumes, l'écart de budget peut aller de un à dix. Cet article ne traite pas des honoraires d'architecte, mais exclusivement du **budget des travaux eux-mêmes** — gros œuvre, second œuvre, finitions, cuisine, salle de bains, électricité, plomberie — pour vous donner une vision réaliste et chiffrée du coût total d'un chantier à Paris en 2026.",
@@ -1348,7 +1348,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "À titre d'exemple concret, pour un appartement parisien de 50 m² : un rafraîchissement représente un budget de 20 000 € à 40 000 €, une rénovation complète se situe le plus souvent entre 60 000 € et 100 000 €, et une rénovation lourde avec redistribution peut atteindre 100 000 € à 160 000 €.",
         ],
         image: {
-          src: "/assets/images/chantier-renovation-appartement-haussmannien-paris-parquet-plans.jpg",
+          src: "/assets/images/chantier-renovation-appartement-haussmannien-paris-parquet-plans.webp",
           caption: "Chantier de rénovation dans un appartement haussmannien parisien, Supra Studio",
         },
       },
@@ -1390,7 +1390,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       {
         heading: "Combien de temps dure un chantier, et pourquoi cela compte pour le budget",
         paragraphs: [
-          "La durée du chantier a un impact direct sur le coût final, car chaque semaine supplémentaire représente des frais fixes (location d'engins, gardiennage de chantier, coordination). Un rafraîchissement simple se réalise en 2 à 4 semaines. Une rénovation complète avec reprise des réseaux demande généralement 2 à 4 mois. Une rénovation lourde avec modification du plan et démarches d'autorisation peut s'étendre sur 3 à 6 mois de travaux, auxquels s'ajoutent les délais de conception et d'instruction administrative en amont — portant la durée totale du projet, de la décision initiale à la livraison, à 4 à 6 mois en moyenne.",
+          "La durée du chantier a un impact direct sur le coût final, car chaque semaine supplémentaire représente des frais fixes (location d'engins, gardiennage de chantier, coordination). Un rafraîchissement simple se réalise en 2 à 4 semaines. Une rénovation complète avec reprise des réseaux demande généralement 2 à 4 mois. Une rénovation lourde avec modification du plan et démarches d'autorisation peut s'étendre sur 3 à 6 mois de travaux, auxquels s'ajoutent les délais de conception et d'instruction administrative en amont — portant la durée totale du projet, de la décision initiale à la livraison, à 4 à 6 mois en moyenne. Pour savoir dans quel ordre se déroule un projet, voyez [les étapes d'une rénovation d'appartement à Paris](/journal/etapes-renovation-appartement-paris-par-ou-commencer).",
         ],
       },
       {
@@ -1426,7 +1426,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Au-delà d'un book de réalisations, comment bien choisir son architecte d'intérieur à Paris ? Les vrais critères : écoute, raisonnement, capacité à transformer vos contraintes en atouts.",
     date: "2026-10-05",
     category: "Conseils & expertise",
-    cover: "/assets/images/choisir-architecte-interieur-paris-visite-chantier-echange.jpg",
+    cover: "/assets/images/choisir-architecte-interieur-paris-visite-chantier-echange.webp",
     readingTime: "7 min",
     intro:
       "La plupart des recherches commencent de la même façon : des heures passées à collectionner des images, des comptes à suivre, des intérieurs qui plaisent sans qu'on sache toujours pourquoi. C'est une étape naturelle, et même nécessaire. Mais elle entretient une confusion fréquente : choisir un architecte d'intérieur sur la base de ce qu'il a déjà produit, comme s'il s'agissait d'un catalogue dans lequel piocher un style. Chez Supra Studio, nous pensons que cette approche passe à côté de l'essentiel — et qu'elle expose à une déception fréquente, une fois le projet lancé : un intérieur esthétiquement réussi, mais qui ne ressemble pas à ses habitants.",
@@ -1445,7 +1445,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Un bon architecte ne se contente pas d'optimiser un plan. Il observe comment vous décrivez votre quotidien, il repère ce que vous ne dites pas explicitement mais que vos habitudes révèlent, et il transforme cette matière en décisions concrètes : où placer une cloison, comment organiser une circulation, quelle pièce mérite la meilleure lumière de la journée. Cette double compétence — technique et humaine — est précisément ce qui distingue un projet pensé d'un projet simplement décoré.",
         ],
         image: {
-          src: "/assets/images/architecte-interieur-paris-conception-plans-bureau-etude.jpg",
+          src: "/assets/images/architecte-interieur-paris-conception-plans-bureau-etude.webp",
           caption: "Étude de plans et conception d'un projet, Supra Studio",
         },
       },
@@ -1481,7 +1481,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "L'approche de Supra Studio",
         paragraphs: [
           "Chez Supra Studio, chaque projet commence par une conversation, bien avant le premier croquis. Comprendre comment vous vivez, ce qui vous pèse dans votre logement actuel, ce à quoi vous ne voulez surtout pas renoncer : cette phase d'écoute conditionne toutes les décisions qui suivront. Notre rôle n'est pas de vous proposer un style qui nous est propre et que nous dupliquerions d'un projet à l'autre, mais de concevoir, à partir de votre identité et des contraintes réelles de votre bien, un intérieur qui vous ressemble durablement.",
-          "**Vous envisagez un projet de rénovation ou d'aménagement à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour un premier échange, ou [contactez-nous](/contact) pour en discuter. Retrouvez [notre démarche et nos missions](/services).",
+          "**Vous envisagez un projet de rénovation ou d'aménagement à Paris ?** [Prenez rendez-vous](https://calendly.com/paul-cohen-suprastudio/30min) pour un premier échange, ou [contactez-nous](/contact) pour en discuter. Retrouvez [notre démarche et nos missions](/services). Pour savoir à quoi ressemble un projet de bout en bout, lisez [les étapes d'une rénovation d'appartement à Paris](/journal/etapes-renovation-appartement-paris-par-ou-commencer).",
         ],
       },
       {
@@ -1509,7 +1509,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Hauteur, sur-mesure, recoins, modularité, lumière : comment gagner de la place dans un appartement parisien sans toucher à la structure, en repensant l'usage de chaque volume.",
     date: "2026-10-12",
     category: "Conseils & expertise",
-    cover: "/assets/images/optimiser-espace-appartement-paris-verriere-claustra-banquette-sur-mesure.jpg",
+    cover: "/assets/images/optimiser-espace-appartement-paris-verriere-claustra-banquette-sur-mesure.webp",
     readingTime: "7 min",
     intro:
       "Dans un appartement parisien, on pense presque toujours à la même solution quand l'espace manque : abattre une cloison. Elle est parfois pertinente, mais elle est rarement la première question à se poser. Dans la plupart des logements que nous visitons, les mètres carrés ne manquent pas : ils sont mal distribués, mal exploités ou mal perçus. Avant de toucher à la structure, il existe une façon plus fine, plus économique et souvent plus élégante de gagner de la place, qui consiste à repenser l'usage de chaque volume existant.",
@@ -1535,7 +1535,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Ce que l'on gagne n'est pas seulement du volume de rangement. On gagne aussi de la continuité visuelle : des façades alignées, des joints discrets et des teintes homogènes donnent l'impression d'une pièce plus calme, donc plus grande. C'est dans ce sens que le sur-mesure est une solution d'optimisation à part entière et non un simple supplément de confort.",
         ],
         image: {
-          src: "/assets/images/rangements-sur-mesure-hauteur-appartement-haussmannien-paris.jpg",
+          src: "/assets/images/rangements-sur-mesure-hauteur-appartement-haussmannien-paris.webp",
           caption: "Rangements sur mesure jusqu'au plafond et banquette de fenêtre, appartement haussmannien, Supra Studio",
         },
       },
@@ -1607,7 +1607,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Électricité, plomberie, étanchéité, supports : près de la moitié d'un budget de rénovation disparaît derrière les murs. Pourquoi c'est là qu'il ne faut jamais économiser.",
     date: "2026-10-19",
     category: "Conseils & expertise",
-    cover: "/assets/images/reseaux-plomberie-electricite-chantier-renovation-appartement-paris.jpg",
+    cover: "/assets/images/reseaux-plomberie-electricite-chantier-renovation-appartement-paris.webp",
     readingTime: "8 min",
     intro:
       "Quand on imagine un projet de rénovation, on pense à une cuisine, à un parquet, à la teinte d'un mur. On pense rarement à ce qui se trouve derrière. Pourtant, une fois le chantier terminé, une part considérable du budget a disparu sous le plâtre, le carrelage et la peinture : câbles, canalisations, étanchéité, supports, isolation. Ces postes ne se photographient pas et ne se montrent à personne, mais ce sont eux qui décident de la façon dont votre appartement vieillira. Savoir les reconnaître, c'est la première condition pour arbitrer un budget sans le regretter dans dix ans.",
@@ -1619,7 +1619,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Il s'agit d'un ordre de grandeur, et non d'une règle : la répartition varie selon l'état du bâti, le niveau de finition et la surface. Mais l'enseignement est constant. Plus un appartement est ancien, plus la part cachée du budget augmente, et plus elle mérite d'être traitée en priorité. À Paris, où l'on rénove surtout de l'ancien, cette part est rarement négociable.",
         ],
         image: {
-          src: "/assets/images/cloison-verriere-appartement-haussmannien-apres-travaux-paris.jpg",
+          src: "/assets/images/cloison-verriere-appartement-haussmannien-apres-travaux-paris.webp",
           caption: "Le même espace une fois les cloisons refermées : réseaux et supports ont disparu derrière la verrière",
         },
       },
@@ -1704,7 +1704,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     "excerpt": "Fenêtres, façades, Marais, 7e arrondissement : quand une déclaration préalable est nécessaire à Paris, quels délais prévoir et comment constituer un dossier accepté.",
     "date": "2026-11-16",
     "category": "Conseils & expertise",
-    "cover": "/assets/images/facade-pierre-fenetres-renovees-declaration-prealable-travaux-paris-marais.jpg",
+    "cover": "/assets/images/facade-pierre-fenetres-renovees-declaration-prealable-travaux-paris-marais.webp",
     "readingTime": "8 min",
     "intro": "À Paris, une même fenêtre peut être remplacée en quelques jours dans une rue, et nécessiter deux mois d'instruction et l'accord d'un architecte des Bâtiments de France dans la rue d'à côté. La déclaration préalable de travaux est la démarche la plus courante, et pourtant l'une des plus mal comprises : on la croit réservée aux grands projets, alors qu'elle concerne des travaux très ordinaires, et l'on découvre trop tard que le quartier change tout. Voici comment s'y retrouver : quand elle s'impose, ce que les quartiers patrimoniaux changent, les délais réels, le contenu du dossier, et la façon dont nous accompagnons nos clients.",
     "sections": [
@@ -1756,7 +1756,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Côté dépôt, la démarche se fait en ligne via le téléservice de la Ville. Il est obligatoire pour les personnes morales (copropriétés, sociétés) depuis le 7 avril 2025 ; les particuliers peuvent encore déposer en version papier."
         ],
         "image": {
-          "src": "/assets/images/salon-haussmannien-plans-architecte-autorisation-travaux-paris.jpg",
+          "src": "/assets/images/salon-haussmannien-plans-architecte-autorisation-travaux-paris.webp",
           "caption": "Plans, façades et photomontages : le dossier se prépare avant tout dépôt",
           "afterParagraph": 0
         }
@@ -1814,7 +1814,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     "excerpt": "DPE, interdictions de location, isolation, fenêtres, copropriété : par où commencer la rénovation énergétique d'un appartement ancien à Paris, sans en perdre le caractère.",
     "date": "2026-11-23",
     "category": "Conseils & expertise",
-    "cover": "/assets/images/salon-haussmannien-fenetres-bois-renovation-energetique-paris.jpg",
+    "cover": "/assets/images/salon-haussmannien-fenetres-bois-renovation-energetique-paris.webp",
     "readingTime": "8 min",
     "intro": "Un appartement haussmannien a de nombreuses qualités : des volumes généreux, de la lumière, des murs épais, des moulures, un parquet qui a traversé un siècle. Il a aussi, très souvent, un diagnostic de performance énergétique médiocre. Entre les interdictions de location qui se rapprochent, les aides qui évoluent et les contraintes propres à Paris, la question revient dans presque tous nos premiers rendez-vous : que faut-il faire, dans quel ordre, et comment améliorer le confort sans abîmer ce qui fait le caractère du lieu ? Voici notre méthode pour aborder la rénovation énergétique d'un appartement ancien, avec un regard d'architectes.",
     "sections": [
@@ -1922,7 +1922,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     "excerpt": "Hauteur sous rampant, fenêtres de toit, isolation, sur-mesure, autorisations et copropriété : comment transformer des combles en chambre, bureau ou suite dans un appartement parisien.",
     "date": "2026-11-30",
     "category": "Conseils & expertise",
-    "cover": "/assets/images/chambre-mansardee-poutres-fenetre-de-toit-amenagement-combles-paris.jpg",
+    "cover": "/assets/images/chambre-mansardee-poutres-fenetre-de-toit-amenagement-combles-paris.webp",
     "readingTime": "8 min",
     "intro": "Sous la charpente d'un immeuble parisien se cache souvent l'un des volumes les plus attachants d'un appartement : des pentes de toit, des poutres, une lumière zénithale, parfois une vue sur les cheminées et les toits de zinc. Mal aménagés, les combles restent un grenier encombré ou une chambre d'appoint inconfortable. Bien pensés, ils deviennent une suite parentale, un bureau baigné de lumière ou un salon haut perché, avec un caractère que l'on ne trouve nulle part ailleurs. Voici comment nous abordons l'aménagement de combles à Paris : ce que valent vraiment ces volumes, comment les éclairer, les isoler, les dessiner, et quelles autorisations prévoir.",
     "sections": [
@@ -1958,7 +1958,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Chaque pièce se pense avec cette logique : une suite parentale avec dressing sous les pentes, un bureau avec bibliothèque intégrée, un salon-mezzanine ouvert sur le niveau inférieur. Les matériaux suivent : bois clair, enduits, couleurs douces, pour donner de la cohérence à un volume souvent irrégulier. Nous avons développé cette approche dans notre article sur [l'aménagement d'un duplex à Paris](/journal/amenagement-duplex-paris-exploiter-hauteur)."
         ],
         "image": {
-          "src": "/assets/images/salle-de-bains-sous-rampant-fenetre-de-toit-amenagement-combles-paris.jpg",
+          "src": "/assets/images/salle-de-bains-sous-rampant-fenetre-de-toit-amenagement-combles-paris.webp",
           "caption": "Une salle de bains sous rampant : la pente devient un atout, la lumière vient du toit",
           "afterParagraph": 1
         }
@@ -2016,7 +2016,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     "excerpt": "Quels travaux sont possibles, pour quel budget et avec quelles règles de copropriété ? Comment un architecte vous aide à décider avant de signer le compromis d'un appartement à Paris.",
     "date": "2026-12-07",
     "category": "Conseils & expertise",
-    "cover": "/assets/images/appartement-haussmannien-avant-apres-plans-faisabilite-architecte-paris.jpg",
+    "cover": "/assets/images/appartement-haussmannien-avant-apres-plans-faisabilite-architecte-paris.webp",
     "readingTime": "9 min",
     "intro": "Vous avez trouvé un appartement à Paris. Les volumes vous plaisent, la lumière aussi, mais il faudra des travaux : abattre une cloison, déplacer la cuisine, créer une chambre, refaire les salles d'eau. La question n'est pas de savoir si ces travaux sont souhaitables, mais s'ils sont possibles, dans quelle mesure, et pour quel budget. Or cette réponse a un moment idéal : avant la signature du compromis, quand il est encore possible de négocier, de renoncer ou de choisir un autre bien. Voici comment un architecte peut vous éclairer à ce stade, ce qu'il regarde, et ce que vous devez vérifier de votre côté.",
     "sections": [
@@ -2035,7 +2035,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "En une heure sur place, il ne peut pas tout vérifier, mais il peut dire si le projet imaginé est plausible, risqué ou irréaliste. C'est précisément l'information dont un acheteur a besoin pour décider."
         ],
         "image": {
-          "src": "/assets/images/visite-architecte-avant-achat-appartement-haussmannien-paris.jpg",
+          "src": "/assets/images/visite-architecte-avant-achat-appartement-haussmannien-paris.webp",
           "caption": "Une visite sur place avant l'achat : lire la structure, la lumière et les possibilités du lieu",
           "afterParagraph": 0
         }
@@ -2077,7 +2077,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         "paragraphs": [
           "Quand le projet est sérieux, la visite ne suffit pas : on passe à une mission de faisabilité. Il s'agit d'une étape courte et cadrée, avant l'engagement d'une mission complète. L'architecte relève l'existant, analyse la structure, la lumière et les réseaux, vérifie le cadre réglementaire et celui de la copropriété, puis propose un ou plusieurs scénarios d'aménagement, avec une estimation du budget.",
           "Le résultat est un dossier clair qui permet de décider : acheter, négocier, ou renoncer. Si vous achetez, ce travail ne sera pas perdu : il sert de base à la conception et à la mission complète, de la définition précise du projet jusqu'au suivi de chantier.",
-          "Cette mission est proposée sur devis, selon la taille et la complexité du bien. Notre article sur [les honoraires d'un architecte d'intérieur à Paris](/journal/honoraires-architecte-interieur-paris) explique comment ils sont calculés."
+          "Cette mission est proposée sur devis, selon la taille et la complexité du bien. Notre article sur [les honoraires d'un architecte d'intérieur à Paris](/journal/honoraires-architecte-interieur-paris) explique comment ils sont calculés. Une fois le bien acheté, [les étapes d'une rénovation d'appartement à Paris](/journal/etapes-renovation-appartement-paris-par-ou-commencer) détaillent la suite du projet, de la conception à la remise des clés."
         ]
       },
       {
@@ -2125,7 +2125,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Un duo franco-italien, une seule intention pour l'architecture d'intérieur, le paysage et le mobilier sur mesure : ce qui distingue Supra Studio, et pour quels projets.",
     date: "2026-12-14",
     category: "Conseils & expertise",
-    cover: "/assets/images/maison-kleber-bordeaux-facade-jour.jpg",
+    cover: "/assets/images/maison-kleber-bordeaux-facade-jour.webp",
     readingTime: "7 min",
     intro:
       "Choisir un architecte d'intérieur à Paris, c'est confier le lieu où l'on vit, et souvent une part importante de son budget, à quelqu'un dont on ne connaît encore que quelques images. Plutôt que de multiplier les promesses, nous préférons dire simplement comment nous travaillons, ce qui nous distingue, et à quels projets notre approche convient le mieux. À vous de juger si elle correspond à ce que vous cherchez.",
@@ -2137,7 +2137,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Supra Studio est né de la conviction inverse : penser l'espace dans sa totalité. L'architecture d'intérieur, le paysage et le mobilier sur mesure y sont conçus par la même équipe, avec la même intention. Le salon dialogue avec la terrasse, le seuil entre la pièce de vie et le jardin est dessiné comme un moment à part entière, et la bibliothèque ou la cuisine sur mesure prolonge l'architecture au lieu de s'y ajouter après coup.",
         ],
         image: {
-          src: "/assets/images/jardin-piscine-villa-sabaudia-italie.jpg",
+          src: "/assets/images/jardin-piscine-villa-sabaudia-italie.webp",
           caption: "Giardino De Ninno, Sabaudia (Italie) : réaménagement paysager d'un jardin autour d'une piscine existante, projet en conception, Supra Studio",
         },
       },
@@ -2155,7 +2155,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Cette simplicité n'est possible que si le détail est maîtrisé. Un détail bien traité, comme un bijou, peut à lui seul sublimer une ligne, un volume ou une perspective, et créer ce petit silence d'observation qui fait qu'un lieu paraît évident. C'est là que se joue, selon nous, la différence entre un intérieur bien décoré et un espace qui élève le quotidien.",
         ],
         image: {
-          src: "/assets/images/casa-duy-rome-renovation-appartement-salon.jpg",
+          src: "/assets/images/casa-duy-rome-renovation-appartement-salon.webp",
           caption: "Casa Duy, Rome : rénovation d'un appartement de 81 m², projet en conception, Supra Studio",
         },
       },
@@ -2175,7 +2175,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Le studio est assuré en responsabilité civile professionnelle et en décennale, et nous nous appuyons sur notre expérience du chantier pour coordonner les entreprises et garder la maîtrise du budget et du calendrier.",
         ],
         image: {
-          src: "/assets/images/brasserie-paris-salle-restaurant-renovee.jpg",
+          src: "/assets/images/brasserie-paris-salle-restaurant-renovee.webp",
           caption: "Réhabilitation d'une brasserie, Paris Rive Gauche : projet en conception, Supra Studio",
         },
       },
@@ -2216,7 +2216,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       "Janvier est le bon moment pour lancer un projet. Voici les étapes d'une rénovation d'appartement à Paris, de la première idée à la remise des clés : faisabilité, conception, copropriété, entreprises, chantier et réception.",
     date: "2026-12-30",
     category: "Conseils & expertise",
-    cover: "/assets/images/etapes-renovation-appartement-paris-chantier-salon-haussmannien.jpg",
+    cover: "/assets/images/etapes-renovation-appartement-paris-chantier-salon-haussmannien.webp",
     readingTime: "8 min",
     intro:
       "Une nouvelle année commence, et avec elle l'envie de refaire enfin son appartement. Mais par où commencer : un architecte, des devis d'entreprises, une autorisation de la copropriété, un budget ? La confusion est normale. Une rénovation est une suite d'étapes qui s'enchaînent dans un ordre précis, et la plupart des mauvaises surprises viennent d'une étape sautée, ou abordée trop tard. Voici comment se déroule un projet de rénovation d'appartement à Paris, de la première idée à la remise des clés, et ce qu'il faut décider à chaque moment.",
@@ -2242,7 +2242,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "C'est la phase où il est le plus facile, et le moins coûteux, de changer d'avis. Déplacer une cloison sur un plan ne coûte qu'un peu de temps de dessin ; la déplacer une fois montée coûte des journées d'entreprise et du matériel. Prendre le temps d'ajuster le projet à ce stade est le meilleur investissement d'une rénovation.",
         ],
         image: {
-          src: "/assets/images/conception-renovation-appartement-paris-architecte-plans-materiaux.jpg",
+          src: "/assets/images/conception-renovation-appartement-paris-architecte-plans-materiaux.webp",
           caption: "La conception : plans, échantillons de matières et perspectives, avant tout chantier",
           afterParagraph: 0,
         },
@@ -2268,7 +2268,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "Pendant tout ce temps, le suivi compte autant que la conception : des réunions de chantier régulières, la vérification de ce qui est réalisé par rapport au projet, et des décisions prises à temps. Un chantier sans imprévu n'existe presque pas, surtout dans un immeuble ancien : un mur qui cache une surprise, un réseau en mauvais état. Ce qui compte, c'est de traiter chaque imprévu sans attendre, de savoir ce qu'il change au budget et au calendrier, et de faire valider les modifications par écrit avant de les engager.",
         ],
         image: {
-          src: "/assets/images/chantier-cloisons-reseaux-appartement-haussmannien-paris.jpg",
+          src: "/assets/images/chantier-cloisons-reseaux-appartement-haussmannien-paris.webp",
           caption: "En cours de chantier : ossature des cloisons, réseaux visibles avant fermeture et menuiseries sur mesure en attente",
           afterParagraph: 0,
         },
@@ -2280,7 +2280,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
           "La réception ouvre les garanties légales : la garantie de parfait achèvement, d'une durée d'un an, qui oblige les entreprises à réparer les défauts signalés, et la garantie décennale, qui couvre pendant dix ans les dommages les plus graves touchant la solidité de l'ouvrage. Il est donc important de ne pas réceptionner à la légère, et de vérifier que chaque entreprise est bien assurée avant le début du chantier.",
         ],
         image: {
-          src: "/assets/images/appartement-haussmannien-renove-parquet-verriere-remise-des-cles.jpg",
+          src: "/assets/images/appartement-haussmannien-renove-parquet-verriere-remise-des-cles.webp",
           caption: "La remise des clés : un appartement haussmannien rénové, avec cloison vitrée et rangements sur mesure",
         },
       },

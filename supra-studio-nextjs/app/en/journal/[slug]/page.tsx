@@ -31,7 +31,7 @@ export function generateMetadata({
       type: "article",
       images: [
         {
-          url: `${SITE_URL}${article.cover}`,
+          url: `${SITE_URL}${article.cover.replace(/\.webp$/, ".jpg")}`,
           width: 1200,
           height: 630,
           alt: article.title,

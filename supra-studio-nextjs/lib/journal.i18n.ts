@@ -44,7 +44,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Fireplaces and gilded mirrors:** marble restoration and integration as centrepieces within the new scenography.",
           ],
           image: {
-            src: "/assets/images/renovation-appartement-haussmannien-chantier-moulures-paris.jpg",
+            src: "/assets/images/renovation-appartement-haussmannien-chantier-moulures-paris.webp",
             caption: "Restoration site of a period apartment, mouldings and herringbone parquet",
           },
         },
@@ -55,7 +55,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Opening up large living spaces (living room/kitchen) is achieved by removing non-load-bearing partitions or creating openings under steel beams. To preserve the memory of the original rooms, ceiling mouldings that subtly mark the former boundaries are kept.",
           ],
           image: {
-            src: "/assets/images/renovation-appartement-ancien-salon-cheminee-marbre-paris.jpg",
+            src: "/assets/images/renovation-appartement-ancien-salon-cheminee-marbre-paris.webp",
             caption: "Renovated living room: restored marble fireplace and herringbone parquet",
           },
         },
@@ -66,7 +66,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "By designing furniture that aligns perfectly with the wainscoting or stops just short of the mouldings without ever crowding them, a harmonious dialogue is created between today's cabinetmaking craft and the artisanship of the past.",
           ],
           image: {
-            src: "/assets/images/renovation-appartement-ancien-cuisine-ilot-marbre-paris.jpg",
+            src: "/assets/images/renovation-appartement-ancien-cuisine-ilot-marbre-paris.webp",
             caption: "Mineral kitchen island integrated into a period apartment renovation",
           },
         },
@@ -114,7 +114,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**I camini e gli specchi dorati:** restauro del marmo e integrazione come elementi centrali nella nuova scenografia.",
           ],
           image: {
-            src: "/assets/images/renovation-appartement-haussmannien-chantier-moulures-paris.jpg",
+            src: "/assets/images/renovation-appartement-haussmannien-chantier-moulures-paris.webp",
             caption: "Cantiere di restauro di un appartamento d'epoca, cornici e parquet a spina ungherese",
           },
         },
@@ -125,7 +125,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "L'apertura di grandi spazi di vita (soggiorno/cucina) avviene grazie alla rimozione di tramezzature non portanti o alla creazione di aperture su travi metalliche. Per conservare la memoria degli ambienti originali, si mantengono a soffitto le cornici che segnano sottilmente gli antichi limiti.",
           ],
           image: {
-            src: "/assets/images/renovation-appartement-ancien-salon-cheminee-marbre-paris.jpg",
+            src: "/assets/images/renovation-appartement-ancien-salon-cheminee-marbre-paris.webp",
             caption: "Salotto ristrutturato: camino in marmo e parquet a spina ungherese restaurati",
           },
         },
@@ -136,7 +136,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Disegnando mobili che si allineano perfettamente agli zoccoli o che si fermano a pochi centimetri dalle cornici senza mai soffocarle, si crea un dialogo armonioso tra il saper fare ebanista di oggi e l'artigianato di un tempo.",
           ],
           image: {
-            src: "/assets/images/renovation-appartement-ancien-cuisine-ilot-marbre-paris.jpg",
+            src: "/assets/images/renovation-appartement-ancien-cuisine-ilot-marbre-paris.webp",
             caption: "Isola cucina minerale integrata in una ristrutturazione di appartamento d'epoca",
           },
         },
@@ -186,7 +186,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Hidden functions:** induction hobs with integrated extraction built into the cooktop to remove the traditional suspended hood and fully free up the visual perspectives.",
           ],
           image: {
-            src: "/assets/images/cuisine-ouverte-piece-de-vie-salon-rome.jpg",
+            src: "/assets/images/cuisine-ouverte-piece-de-vie-salon-rome.webp",
             caption: "The kitchen island in dialogue with the living space furniture",
           },
         },
@@ -205,7 +205,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**The splashback as a work of art:** using brushed brass, aged leaf-gilded mirror or artisanal ceramic to reflect the living room's light.",
           ],
           image: {
-            src: "/assets/images/cuisine-ouverte-bois-sur-mesure-famille.jpg",
+            src: "/assets/images/cuisine-ouverte-bois-sur-mesure-famille.webp",
             caption: "Noble materials and bespoke wood in a family open-plan kitchen",
           },
         },
@@ -217,7 +217,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Theatrical ambient lighting:** designer pendants above the island and recessed low-glare spotlights to create a warm, intimate atmosphere once the meal is served.",
           ],
           image: {
-            src: "/assets/images/cuisine-ouverte-sur-mesure-salon-vue-paris.jpg",
+            src: "/assets/images/cuisine-ouverte-sur-mesure-salon-vue-paris.webp",
             caption: "Open-plan kitchen in entertaining mode, at dusk",
           },
         },
@@ -256,7 +256,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Le funzioni dissimulate:** piani a induzione con aspirazione integrata nel piano cottura per eliminare la cappa sospesa tradizionale e liberare completamente le prospettive visive.",
           ],
           image: {
-            src: "/assets/images/cuisine-ouverte-piece-de-vie-salon-rome.jpg",
+            src: "/assets/images/cuisine-ouverte-piece-de-vie-salon-rome.webp",
             caption: "L'isola cucina in dialogo con l'arredo dell'ambiente di vita",
           },
         },
@@ -275,7 +275,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Il rivestimento come opera d'arte:** utilizzo di ottone spazzolato, specchio invecchiato a foglia o ceramica artigianale per riflettere la luce del soggiorno.",
           ],
           image: {
-            src: "/assets/images/cuisine-ouverte-bois-sur-mesure-famille.jpg",
+            src: "/assets/images/cuisine-ouverte-bois-sur-mesure-famille.webp",
             caption: "Materiali nobili e legno su misura in una cucina open space familiare",
           },
         },
@@ -287,7 +287,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Un'illuminazione d'atmosfera teatrale:** sospensioni di design sopra l'isola e faretti incassati a bassa luminanza per creare un'atmosfera calda e intima non appena il pasto viene servito.",
           ],
           image: {
-            src: "/assets/images/cuisine-ouverte-sur-mesure-salon-vue-paris.jpg",
+            src: "/assets/images/cuisine-ouverte-sur-mesure-salon-vue-paris.webp",
             caption: "Cucina open space in modalità ricevimento, al calar della sera",
           },
         },
@@ -319,7 +319,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "A successful primary suite layout is built around circulation. Boundaries become lighter: traditional hinged doors give way to wooden screens, patinated metal glazed partitions or sliding Japanese-style panels, allowing light to travel through the full depth of the space.",
           ],
           image: {
-            src: "/assets/images/suite-parentale-chambre-parisienne-salle-de-bain-marbre.jpg",
+            src: "/assets/images/suite-parentale-chambre-parisienne-salle-de-bain-marbre.webp",
             caption: "Parisian primary suite, bedroom and marble bathroom",
           },
         },
@@ -340,7 +340,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Integrated lighting:** indirect LED lighting with presence detection under every shelf, for a visual comfort worthy of the grandest luxury houses.",
           ],
           image: {
-            src: "/assets/images/suite-parentale-dressing-sur-mesure-baignoire-ilot.jpg",
+            src: "/assets/images/suite-parentale-dressing-sur-mesure-baignoire-ilot.webp",
             caption: "Bespoke dressing room and open bathroom, primary suite",
           },
         },
@@ -353,7 +353,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Managing ventilation and light:** discreet integration of technical equipment and enhancement of natural light through frosted glazing or ribbed glass.",
           ],
           image: {
-            src: "/assets/images/suite-parentale-salle-de-bain-terre-cuite-douche-italienne.jpg",
+            src: "/assets/images/suite-parentale-salle-de-bain-terre-cuite-douche-italienne.webp",
             caption: "Walk-in shower and natural materials, primary suite bathroom",
           },
         },
@@ -383,7 +383,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "L'organizzazione di una suite padronale riuscita si basa sulla circolazione. I confini si alleggeriscono: le porte battenti tradizionali lasciano il posto a frangivista in legno, vetrate in metallo patinato o pareti scorrevoli in stile giapponese, permettendo alla luce di attraversare tutta la profondità del volume.",
           ],
           image: {
-            src: "/assets/images/suite-parentale-chambre-parisienne-salle-de-bain-marbre.jpg",
+            src: "/assets/images/suite-parentale-chambre-parisienne-salle-de-bain-marbre.webp",
             caption: "Suite padronale parigina, camera e bagno in marmo",
           },
         },
@@ -404,7 +404,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Illuminazione integrata:** luce LED indiretta con rilevamento di presenza sotto ogni ripiano, per un comfort visivo degno delle più grandi maison di lusso.",
           ],
           image: {
-            src: "/assets/images/suite-parentale-dressing-sur-mesure-baignoire-ilot.jpg",
+            src: "/assets/images/suite-parentale-dressing-sur-mesure-baignoire-ilot.webp",
             caption: "Cabina armadio su misura e bagno aperto, suite padronale",
           },
         },
@@ -417,7 +417,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Gestione della ventilazione e della luce:** integrazione discreta degli impianti tecnici e valorizzazione della luce naturale attraverso vetrate satinate o vetro striato.",
           ],
           image: {
-            src: "/assets/images/suite-parentale-salle-de-bain-terre-cuite-douche-italienne.jpg",
+            src: "/assets/images/suite-parentale-salle-de-bain-terre-cuite-douche-italienne.webp",
             caption: "Doccia walk-in e materiali naturali, bagno della suite padronale",
           },
         },
@@ -483,7 +483,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Site supervision and project management:** rigorous coordination of schedules, quality control of execution and adherence to budget commitments through to turnkey handover.",
           ],
           image: {
-            src: "/assets/images/renovation-globale-suivi-chantier-artisans-cuisine.jpg",
+            src: "/assets/images/renovation-globale-suivi-chantier-artisans-cuisine.webp",
             caption: "Site supervision and coordination of craftspeople, whole-home renovation",
           },
         },
@@ -494,7 +494,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Have a whole-home renovation project?** [Book an appointment](https://calendly.com/paul-cohen-suprastudio/30min) for a first consultation visit, or [get in touch](/en/contact) to discuss it.",
           ],
           image: {
-            src: "/assets/images/renovation-globale-maitrise-oeuvre-architecte-client.jpg",
+            src: "/assets/images/renovation-globale-maitrise-oeuvre-architecte-client.webp",
             caption: "A trusted relationship between architect and client, from first conversation to handover",
           },
         },
@@ -551,7 +551,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Direzione lavori e monitoraggio del cantiere:** coordinamento rigoroso dei tempi, controllo della qualità di esecuzione e rispetto degli impegni di budget fino alla consegna chiavi in mano.",
           ],
           image: {
-            src: "/assets/images/renovation-globale-suivi-chantier-artisans-cuisine.jpg",
+            src: "/assets/images/renovation-globale-suivi-chantier-artisans-cuisine.webp",
             caption: "Monitoraggio del cantiere e coordinamento degli artigiani, ristrutturazione globale",
           },
         },
@@ -562,7 +562,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Avete un progetto di ristrutturazione globale?** [Prenotate un appuntamento](https://calendly.com/paul-cohen-suprastudio/30min) per una prima visita conoscitiva, oppure [contattateci](/it/contact) per parlarne.",
           ],
           image: {
-            src: "/assets/images/renovation-globale-maitrise-oeuvre-architecte-client.jpg",
+            src: "/assets/images/renovation-globale-maitrise-oeuvre-architecte-client.webp",
             caption: "Un rapporto di fiducia tra architetto e cliente, dal primo incontro alla consegna",
           },
         },
@@ -590,7 +590,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Perspectives and alignments:** creating visual enfilades and clear vanishing lines that run through the apartment or house from end to end.",
           ],
           image: {
-            src: "/assets/images/architecture-interieur-volumes-lumiere-escalier-suspendu.jpg",
+            src: "/assets/images/architecture-interieur-volumes-lumiere-escalier-suspendu.webp",
             caption: "Suspended staircase and skylight, a play of architectural volumes",
           },
         },
@@ -602,7 +602,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Night-time architectural lighting:** banishing the single central light fixture in favour of invisible lighting design. Integrating light coves, recessed slots and low-glare spotlights allows forms to be sculpted from dusk onward.",
           ],
           image: {
-            src: "/assets/images/architecture-interieur-matiere-cuisine-travertin-oliviers.jpg",
+            src: "/assets/images/architecture-interieur-matiere-cuisine-travertin-oliviers.webp",
             caption: "Natural light enhances the material, a kitchen opening onto an olive grove",
           },
         },
@@ -613,7 +613,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "The pairing of mineral surfaces (honed natural stone, architectural concrete, lime or clay renders) with warm touches (solid wood, patinated brass, raw linen textiles) creates an elegant visual tension. This contrast brings the interior a tactile presence and a patina that grows more beautiful with time.",
           ],
           image: {
-            src: "/assets/images/architecture-interieur-matiere-travertin-salle-de-bain.jpg",
+            src: "/assets/images/architecture-interieur-matiere-travertin-salle-de-bain.webp",
             caption: "Natural stone and noble materials, contemporary bathroom",
           },
         },
@@ -655,7 +655,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Le prospettive e gli allineamenti:** creare infilate visive e assi di fuga chiari che attraversano l'appartamento o la casa da un capo all'altro.",
           ],
           image: {
-            src: "/assets/images/architecture-interieur-volumes-lumiere-escalier-suspendu.jpg",
+            src: "/assets/images/architecture-interieur-volumes-lumiere-escalier-suspendu.webp",
             caption: "Scala sospesa e lucernario, un gioco di volumi architettonici",
           },
         },
@@ -667,7 +667,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**L'illuminazione architettonica notturna:** bandire il punto luce centrale unico a favore di una scenografia luminosa invisibile. L'integrazione di velette luminose, fessure incassate e faretti a bassa luminanza permette di scolpire le forme fin dal crepuscolo.",
           ],
           image: {
-            src: "/assets/images/architecture-interieur-matiere-cuisine-travertin-oliviers.jpg",
+            src: "/assets/images/architecture-interieur-matiere-cuisine-travertin-oliviers.webp",
             caption: "La luce naturale esalta la materia, una cucina aperta su un uliveto",
           },
         },
@@ -678,7 +678,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "L'associazione di superfici minerali (pietra naturale levigata, cemento architettonico, intonaci a calce o all'argilla) e tocchi caldi (legno massello, ottone patinato, tessuti in lino grezzo) crea una tensione visiva elegante. Questo contrasto conferisce all'interno una presenza tattile e una patina che si abbellisce nel tempo.",
           ],
           image: {
-            src: "/assets/images/architecture-interieur-matiere-travertin-salle-de-bain.jpg",
+            src: "/assets/images/architecture-interieur-matiere-travertin-salle-de-bain.webp",
             caption: "Pietra naturale e materiali nobili, bagno contemporaneo",
           },
         },
@@ -719,7 +719,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Designing a rooftop in Paris — or in any major city — isn't something to improvise. Unlike a garden at ground level, elevated outdoor spaces are subject to strict structural constraints (load per square metre, wind exposure, intense sun exposure) and require bespoke solutions.",
           ],
           image: {
-            src: "/assets/images/rooftop-vegetalise-paris-tour-eiffel.png",
+            src: "/assets/images/rooftop-vegetalise-paris-tour-eiffel.webp",
             caption: "Planted rooftop with a view of the Eiffel Tower",
           },
         },
@@ -739,7 +739,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "To achieve this, favour a dynamic planted screen over a rigid, view-blocking wall. Combining non-invasive clumping bamboo (Fargesia), tall ornamental grasses (Miscanthus, Stipa) and evergreen shrubs creates a light green filter that moves in the breeze and preserves your privacy with elegance.",
           ],
           image: {
-            src: "/assets/images/rooftop-bordeaux-vue-cathedrale.png",
+            src: "/assets/images/rooftop-bordeaux-vue-cathedrale.webp",
             caption: "Bespoke planters and rooftop view over Bordeaux",
           },
         },
@@ -759,7 +759,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Adding built-in storage benches in rot-resistant timber (Ipe or Kebony), a discreet summer kitchen and retractable shade turns the terrace into a genuine extra living room, usable from spring through autumn.",
           ],
           image: {
-            src: "/assets/images/rooftop-rome-cuisine-ete-colisee.png",
+            src: "/assets/images/rooftop-rome-cuisine-ete-colisee.webp",
             caption: "Summer kitchen and bespoke pergola, rooftop in Rome",
           },
         },
@@ -789,7 +789,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Sistemare un rooftop a Parigi, o in qualsiasi metropoli, non si improvvisa. A differenza di un giardino a terra, gli spazi esterni in quota sono soggetti a rigidi vincoli strutturali (carico al m², esposizione al vento, forte irraggiamento solare) e richiedono soluzioni su misura.",
           ],
           image: {
-            src: "/assets/images/rooftop-vegetalise-paris-tour-eiffel.png",
+            src: "/assets/images/rooftop-vegetalise-paris-tour-eiffel.webp",
             caption: "Rooftop con vista sulla Torre Eiffel",
           },
         },
@@ -809,7 +809,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Per riuscirci, privilegiate uno schermo vegetale dinamico piuttosto che un muro rigido che oscura la vista. L'abbinamento di bambù non invasivi (Fargesia), graminacee alte (Miscanthus, Stipa) e arbusti sempreverdi crea un filtro vegetale leggero che si muove con la brezza e preserva la vostra intimità con eleganza.",
           ],
           image: {
-            src: "/assets/images/rooftop-bordeaux-vue-cathedrale.png",
+            src: "/assets/images/rooftop-bordeaux-vue-cathedrale.webp",
             caption: "Fioriere su misura e vista sui tetti di Bordeaux",
           },
         },
@@ -829,7 +829,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "L'integrazione di panche contenitore in legno imputrescibile (Ipé o Kebony), di una cucina estiva discreta e di un ombreggiamento retrattile trasforma la terrazza in un vero e proprio ambiente di vita supplementare, utilizzabile dalla primavera all'autunno.",
           ],
           image: {
-            src: "/assets/images/rooftop-rome-cuisine-ete-colisee.png",
+            src: "/assets/images/rooftop-rome-cuisine-ete-colisee.webp",
             caption: "Cucina estiva e pergola su misura, rooftop a Roma",
           },
         },
@@ -871,7 +871,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**The laying pattern:** keeping the same laying direction for indoor flooring and outdoor timber or porcelain stoneware decking.",
           ],
           image: {
-            src: "/assets/images/continuite-interieur-jardin-terrasse-jour.png",
+            src: "/assets/images/continuite-interieur-jardin-terrasse-jour.webp",
             caption: "Continuity of the floor between the living room and the terrace",
           },
         },
@@ -897,7 +897,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "By subtly lighting target features in the garden (a bed of ornamental grasses, a tree trunk, a dry-stone wall), you extend the depth of field as seen from your sofa. Favour warm, grazing light (2700K to 3000K) to preserve the magic of the place without glare.",
           ],
           image: {
-            src: "/assets/images/continuite-interieur-jardin-eclairage-nuit.jpg",
+            src: "/assets/images/continuite-interieur-jardin-eclairage-nuit.webp",
             caption: "The garden staged by light, at nightfall",
           },
         },
@@ -937,7 +937,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**La trama di posa:** mantenere lo stesso senso di posa per le doghe del parquet interno e le doghe della terrazza in legno o gres porcellanato esterno.",
           ],
           image: {
-            src: "/assets/images/continuite-interieur-jardin-terrasse-jour.png",
+            src: "/assets/images/continuite-interieur-jardin-terrasse-jour.webp",
             caption: "Continuità del pavimento tra il soggiorno e la terrazza",
           },
         },
@@ -963,7 +963,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Illuminando con sobrietà elementi mirati del giardino (una macchia di graminacee, un tronco d'albero, un muro in pietra a secco), estendete la profondità di campo dal vostro divano. Privilegiate luci radenti e calde (2700K-3000K) per preservare la magia del luogo senza abbagliare.",
           ],
           image: {
-            src: "/assets/images/continuite-interieur-jardin-eclairage-nuit.jpg",
+            src: "/assets/images/continuite-interieur-jardin-eclairage-nuit.webp",
             caption: "Il giardino messo in scena dalla luce, al calar della notte",
           },
         },
@@ -993,7 +993,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "An interior architect designs a project as a whole — layout, volumes, materials, light, uses — before turning to decoration. It's this overall vision that sets a thoughtfully designed interior apart from one that has simply been decorated.",
           ],
           image: {
-            src: "/assets/images/architectes-echange-materiaux-projet-paris.png",
+            src: "/assets/images/architectes-echange-materiaux-projet-paris.webp",
             caption: "Discussing materials and plans for a project, Supra Studio",
           },
         },
@@ -1034,7 +1034,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Have a renovation or interior design project in Paris?** [Book an appointment](https://calendly.com/paul-cohen-suprastudio/30min) for a first consultation visit, or [get in touch](/en/contact) to discuss it.",
           ],
           image: {
-            src: "/assets/images/paul-beatrice-fondateurs-supra-studio.jpg",
+            src: "/assets/images/paul-beatrice-fondateurs-supra-studio.webp",
             caption: "Paul and Beatrice, founders of Supra Studio",
             afterParagraph: 0,
           },
@@ -1056,7 +1056,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Un architetto d'interni concepisce un progetto globale — piante, volumi, materiali, luce, usi — prima di occuparsi della decorazione. È questa visione d'insieme a distinguere un interno pensato da un interno semplicemente decorato.",
           ],
           image: {
-            src: "/assets/images/architectes-echange-materiaux-projet-paris.png",
+            src: "/assets/images/architectes-echange-materiaux-projet-paris.webp",
             caption: "Confronto sui materiali e sulle piante di un progetto, Supra Studio",
           },
         },
@@ -1097,7 +1097,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "**Avete un progetto di ristrutturazione o di sistemazione d'interni a Parigi?** [Prenotate un appuntamento](https://calendly.com/paul-cohen-suprastudio/30min) per una prima visita conoscitiva, oppure [contattateci](/it/contact) per parlarne.",
           ],
           image: {
-            src: "/assets/images/paul-beatrice-fondateurs-supra-studio.jpg",
+            src: "/assets/images/paul-beatrice-fondateurs-supra-studio.webp",
             caption: "Paul e Beatrice, fondatori di Supra Studio",
             afterParagraph: 0,
           },
@@ -1136,7 +1136,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Beyond its technical performance, wood brings a sensory dimension to architecture. Its texture, natural ageing and variations in tone create spaces that feel alive and authentic. In an overall architectural approach, the choice of species, origin and implementation becomes a genuine aesthetic statement.",
           ],
           image: {
-            src: "/assets/images/salon-materiaux-biosources-bois-pierre-paris.png",
+            src: "/assets/images/salon-materiaux-biosources-bois-pierre-paris.webp",
             caption:
               "Parisian living room combining solid wood, natural stone and terracotta, Supra Studio",
           },
@@ -1163,7 +1163,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "The aim is to create outdoor spaces that blend naturally into their context while limiting their environmental impact. The landscape then becomes an extension of the architecture, designed with the same attention to materials and uses.",
           ],
           image: {
-            src: "/assets/images/patio-terre-crue-pierre-naturelle-materiaux-biosources.png",
+            src: "/assets/images/patio-terre-crue-pierre-naturelle-materiaux-biosources.webp",
             caption: "Courtyard in raw earth and natural stone, Mediterranean planting",
             afterParagraph: 1,
           },
@@ -1231,7 +1231,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Oltre alle prestazioni tecniche, il legno porta una dimensione sensibile all'architettura. La sua texture, l'invecchiamento naturale e le variazioni di tonalità creano spazi vivi e autentici. In un approccio architettonico globale, la scelta dell'essenza, della sua origine e della sua messa in opera diventa una vera scelta estetica.",
           ],
           image: {
-            src: "/assets/images/salon-materiaux-biosources-bois-pierre-paris.png",
+            src: "/assets/images/salon-materiaux-biosources-bois-pierre-paris.webp",
             caption:
               "Salotto parigino che unisce legno massello, pietra naturale e cotto, Supra Studio",
           },
@@ -1258,7 +1258,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "L'obiettivo è creare spazi esterni che si integrino naturalmente nel loro contesto limitando l'impatto ambientale. Il paesaggio diventa così un prolungamento dell'architettura, progettato con la stessa attenzione ai materiali e agli usi.",
           ],
           image: {
-            src: "/assets/images/patio-terre-crue-pierre-naturelle-materiaux-biosources.png",
+            src: "/assets/images/patio-terre-crue-pierre-naturelle-materiaux-biosources.webp",
             caption: "Patio in terra cruda e pietra naturale, vegetazione mediterranea",
             afterParagraph: 1,
           },
@@ -1326,7 +1326,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Widely used for a design brief — plans, renderings, material selection — the price per m² makes it possible to know the budget from the launch of the project. In Paris, it ranges in 2026 from €90 to €200 per m² for design alone, and can rise to between €150 and €300 per m² when the brief includes a detailed technical file (execution drawings, coordination with a structural consultant). The advantage of this formula is its predictability: the amount is fixed before work begins, whatever the actual design time required.",
           ],
           image: {
-            src: "/assets/images/rendez-vous-architecte-interieur-devis-paris.png",
+            src: "/assets/images/rendez-vous-architecte-interieur-devis-paris.webp",
             caption: "Drawing up a personalised quote during a consultation visit, Supra Studio",
           },
         },
@@ -1399,7 +1399,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Molto diffuso per un incarico di progettazione — piani, rendering, scelta dei materiali — il forfait al m² permette di conoscere il budget già dall'avvio del progetto. A Parigi, nel 2026 oscilla tra 90 € e 200 € al m² per la sola progettazione, e può salire tra 150 € e 300 € al m² quando l'incarico include un fascicolo tecnico dettagliato (piani esecutivi, coordinamento con uno studio tecnico). Il vantaggio di questa formula è la sua prevedibilità: l'importo è fissato prima dell'avvio dei lavori, indipendentemente dalla durata reale della progettazione.",
           ],
           image: {
-            src: "/assets/images/rendez-vous-architecte-interieur-devis-paris.png",
+            src: "/assets/images/rendez-vous-architecte-interieur-devis-paris.webp",
             caption: "Elaborazione di un preventivo personalizzato durante una visita conoscitiva, Supra Studio",
           },
         },
@@ -1475,7 +1475,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "The mezzanine remains the most radical and most effective solution in terms of square metres regained: it completely frees the floor for a living area or an office, at the cost of a reduced ceiling height for sleeping. The fold-down bed, meanwhile, offers an interesting compromise in studios with standard ceiling heights, provided it is integrated into a bespoke fitting that hides the mechanism and extends the aesthetic of the rest of the room.",
           ],
           image: {
-            src: "/assets/images/lit-escamotable-kitchenette-studio-paris.jpg",
+            src: "/assets/images/lit-escamotable-kitchenette-studio-paris.webp",
             caption: "Integrated fold-down bed and bespoke kitchenette, Parisian studio, Supra Studio",
           },
         },
@@ -1553,7 +1553,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Il soppalco resta la soluzione più radicale e più efficace in termini di metri quadri recuperati: libera completamente il pavimento per un soggiorno o uno studio, al prezzo di un'altezza ridotta per dormire. Il letto a scomparsa, invece, offre un compromesso interessante nei monolocali con altezza standard, a condizione di essere integrato in un arredo su misura che nasconda il meccanismo e prolunghi l'estetica del resto della stanza.",
           ],
           image: {
-            src: "/assets/images/lit-escamotable-kitchenette-studio-paris.jpg",
+            src: "/assets/images/lit-escamotable-kitchenette-studio-paris.webp",
             caption: "Letto a scomparsa integrato e cucina compatta su misura, monolocale parigino, Supra Studio",
           },
         },
@@ -1634,7 +1634,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "A solid partition can quickly make the living room feel dark. Depending on the layout, it may be worth working with a glazed screen, a glass partition, a fanlight, a glazed door, or a partially open divider. The aim is to create a genuine room while keeping light flowing through the space.",
           ],
           image: {
-            src: "/assets/images/verriere-cloison-vitree-bureau-appartement-paris.jpg",
+            src: "/assets/images/verriere-cloison-vitree-bureau-appartement-paris.webp",
             caption: "Glazed partition separating a home office from the living room, Parisian apartment, Supra Studio",
           },
         },
@@ -1739,7 +1739,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Un tramezzo pieno può rapidamente rendere il soggiorno buio. A seconda della configurazione, si può allora lavorare con una vetrata, una parete vetrata, un sopraluce, una porta vetrata o una separazione parzialmente aperta. L'obiettivo è creare una vera stanza conservando al contempo la circolazione della luce.",
           ],
           image: {
-            src: "/assets/images/verriere-cloison-vitree-bureau-appartement-paris.jpg",
+            src: "/assets/images/verriere-cloison-vitree-bureau-appartement-paris.webp",
             caption: "Vetrata che separa uno studio dal soggiorno, appartamento parigino, Supra Studio",
           },
         },
@@ -1845,7 +1845,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "In an open-plan kitchen, this triangle needs to stay compact and unobstructed, while still allowing smooth circulation towards the living room. A worktop that's too long forces unnecessary trips back and forth; a triangle that's too tight can instead create awkward crossovers when several people cook together. The right balance depends on the available floor area, the shape of the room and how many people regularly use the kitchen. This is also the stage at which the position of the island or peninsula — often the centrepiece of the layout — gets decided.",
           ],
           image: {
-            src: "/assets/images/ilot-cuisine-ouverte-convivialite-appartement-parisien.jpg",
+            src: "/assets/images/ilot-cuisine-ouverte-convivialite-appartement-parisien.webp",
             caption: "Kitchen island and smooth circulation towards the living room, Parisian apartment, Supra Studio",
           },
         },
@@ -1929,7 +1929,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "In una cucina open space, questo triangolo deve restare compatto e senza ostacoli, pur lasciando una circolazione fluida verso il soggiorno. Un piano di lavoro troppo lungo obbliga a spostamenti inutili; un triangolo troppo stretto può al contrario creare incroci fastidiosi quando più persone cucinano insieme. L'equilibrio giusto dipende dalla superficie disponibile, dalla forma della stanza e dal numero di utilizzatori abituali della cucina. È anche a questo punto che si decide la posizione dell'isola o della penisola, spesso il fulcro dell'allestimento.",
           ],
           image: {
-            src: "/assets/images/ilot-cuisine-ouverte-convivialite-appartement-parisien.jpg",
+            src: "/assets/images/ilot-cuisine-ouverte-convivialite-appartement-parisien.webp",
             caption: "Isola centrale e circolazione fluida verso il soggiorno, appartamento parigino, Supra Studio",
           },
         },
@@ -2016,7 +2016,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "The space under the stairs, often overlooked, also represents a valuable storage opportunity in a Parisian duplex where every square metre counts: bespoke cupboards, an integrated bookcase, or even a desk slotted into the available height.",
           ],
           image: {
-            src: "/assets/images/escalier-duplex-mezzanine-bibliotheque-appartement-paris.jpg",
+            src: "/assets/images/escalier-duplex-mezzanine-bibliotheque-appartement-paris.webp",
             caption: "Staircase and mezzanine library under the roof frame, Parisian duplex, Supra Studio",
           },
         },
@@ -2102,7 +2102,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Lo spazio sotto la scala, spesso trascurato, rappresenta inoltre una preziosa risorsa di contenimento in un duplex parigino dove ogni metro quadro conta: armadi su misura, libreria integrata, o persino una scrivania inserita nell'altezza disponibile.",
           ],
           image: {
-            src: "/assets/images/escalier-duplex-mezzanine-bibliotheque-appartement-paris.jpg",
+            src: "/assets/images/escalier-duplex-mezzanine-bibliotheque-appartement-paris.webp",
             caption: "Scala e mezzanino biblioteca sotto la capriata, duplex parigino, Supra Studio",
           },
         },
@@ -2190,7 +2190,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "The bioclimatic local plan also introduces a new definition of \"espaces libres de construction\" (ELC, open spaces free of construction), which now takes into account space available both above and below ground. A minimum ELC rate is required depending on the zone, with an obligation to keep these areas unsealed or planted, and planting-density requirements that increase with the size of the project. In practice, this means a garden or courtyard design now has to factor in these ratios from the very first sketches, or risk having to be reworked once the planning application is filed.",
           ],
           image: {
-            src: "/assets/images/cour-parisienne-vegetalisee-pleine-terre-jardin.jpg",
+            src: "/assets/images/cour-parisienne-vegetalisee-pleine-terre-jardin.webp",
             caption: "Planted Parisian courtyard on unsealed ground, Supra Studio",
           },
         },
@@ -2264,7 +2264,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Il PLU bioclimatico introduce inoltre una nuova definizione degli spazi liberi da costruzione (ELC), che tiene ora conto dello spazio disponibile sia in elevazione che in sottosuolo. Un tasso minimo di ELC è imposto secondo le zone, con l'obbligo di realizzarli in piena terra o di renderli verdi, e requisiti di densità di piantumazione che aumentano con la superficie del progetto. In pratica, questo significa che la progettazione di un giardino o di un cortile deve ormai integrare questi rapporti fin dai primi schizzi, pena dover rivedere il progetto in corso di presentazione del permesso.",
           ],
           image: {
-            src: "/assets/images/cour-parisienne-vegetalisee-pleine-terre-jardin.jpg",
+            src: "/assets/images/cour-parisienne-vegetalisee-pleine-terre-jardin.webp",
             caption: "Cortile parigino verdeggiante in piena terra, Supra Studio",
           },
         },
@@ -2346,7 +2346,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Rarer, pricing per square metre mainly applies to large-scale projects, where a rate is set per square metre fitted out, generally between €100 and €300/m² depending on the level of service. It allows for a quick estimate from the earliest sketches, even before a detailed costing of the works is available.",
           ],
           image: {
-            src: "/assets/images/moodboard-materiaux-architecte-interieur-salon-parisien.jpg",
+            src: "/assets/images/moodboard-materiaux-architecte-interieur-salon-parisien.webp",
             caption: "Material and mood selection, Parisian living room, Supra Studio",
           },
         },
@@ -2426,7 +2426,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Più rara, la fatturazione al metro quadro si applica soprattutto ai progetti di grande portata, dove viene fissata una tariffa per metro quadro allestito, generalmente tra 100 € e 300 €/m² secondo il livello di prestazione. Permette una stima rapida fin dai primi schizzi, ancor prima di avere un computo dettagliato dei lavori.",
           ],
           image: {
-            src: "/assets/images/moodboard-materiaux-architecte-interieur-salon-parisien.jpg",
+            src: "/assets/images/moodboard-materiaux-architecte-interieur-salon-parisien.webp",
             caption: "Selezione di materiali e atmosfere, salotto parigino, Supra Studio",
           },
         },
@@ -2498,7 +2498,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "As a concrete example, for a 50 m² Parisian apartment: a light refresh represents a budget of €20,000 to €40,000, a full renovation is most often between €60,000 and €100,000, and a heavy renovation with redistribution can reach €100,000 to €160,000.",
           ],
           image: {
-            src: "/assets/images/chantier-renovation-appartement-haussmannien-paris-parquet-plans.jpg",
+            src: "/assets/images/chantier-renovation-appartement-haussmannien-paris-parquet-plans.webp",
             caption: "Renovation site in a Haussmann-era Parisian apartment, Supra Studio",
           },
         },
@@ -2588,7 +2588,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "A titolo di esempio concreto, per un appartamento parigino di 50 m²: un rinfresco rappresenta un budget di 20.000 € - 40.000 €, una ristrutturazione completa si situa il più delle volte tra 60.000 € e 100.000 €, e una ristrutturazione pesante con ridistribuzione può raggiungere 100.000 € - 160.000 €.",
           ],
           image: {
-            src: "/assets/images/chantier-renovation-appartement-haussmannien-paris-parquet-plans.jpg",
+            src: "/assets/images/chantier-renovation-appartement-haussmannien-paris-parquet-plans.webp",
             caption: "Cantiere di ristrutturazione in un appartamento haussmanniano parigino, Supra Studio",
           },
         },
@@ -2683,7 +2683,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "A good architect doesn't just optimise a floor plan. They observe how you describe your daily life, pick up on what you don't say explicitly but your habits reveal, and turn that material into concrete decisions: where to place a partition, how to organise circulation, which room deserves the best light of the day. This dual skill — technical and human — is precisely what sets a truly designed project apart from one that has simply been decorated.",
           ],
           image: {
-            src: "/assets/images/architecte-interieur-paris-conception-plans-bureau-etude.jpg",
+            src: "/assets/images/architecte-interieur-paris-conception-plans-bureau-etude.webp",
             caption: "Working on plans and project design, Supra Studio",
           },
         },
@@ -2762,7 +2762,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Un buon architetto non si limita a ottimizzare una pianta. Osserva come descrivete la vostra quotidianità, coglie ciò che non dite esplicitamente ma che le vostre abitudini rivelano, e trasforma questa materia in decisioni concrete: dove collocare una parete, come organizzare un percorso, quale ambiente merita la luce migliore della giornata. Questa doppia competenza — tecnica e umana — è proprio ciò che distingue un progetto pensato da un progetto semplicemente decorato.",
           ],
           image: {
-            src: "/assets/images/architecte-interieur-paris-conception-plans-bureau-etude.jpg",
+            src: "/assets/images/architecte-interieur-paris-conception-plans-bureau-etude.webp",
             caption: "Studio di piante e progettazione di un progetto, Supra Studio",
           },
         },
@@ -2850,7 +2850,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "What you gain is not just storage volume. You also gain visual continuity: aligned fronts, discreet joints and consistent tones give the impression of a calmer, and therefore larger, room. In this sense, bespoke joinery is an optimisation solution in its own right, not simply an added comfort.",
           ],
           image: {
-            src: "/assets/images/rangements-sur-mesure-hauteur-appartement-haussmannien-paris.jpg",
+            src: "/assets/images/rangements-sur-mesure-hauteur-appartement-haussmannien-paris.webp",
             caption: "Bespoke storage up to the ceiling and window seat, Haussmann-era apartment, Supra Studio",
           },
         },
@@ -2944,7 +2944,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Ciò che si guadagna non è solo volume di contenimento. Si guadagna anche continuità visiva: ante allineate, giunti discreti e tonalità omogenee danno l'impressione di una stanza più calma, quindi più grande. In questo senso il su misura è una soluzione di ottimizzazione a pieno titolo e non un semplice extra di comfort.",
           ],
           image: {
-            src: "/assets/images/rangements-sur-mesure-hauteur-appartement-haussmannien-paris.jpg",
+            src: "/assets/images/rangements-sur-mesure-hauteur-appartement-haussmannien-paris.webp",
             caption: "Contenitori su misura fino al soffitto e panca alla finestra, appartamento haussmanniano, Supra Studio",
           },
         },
@@ -3026,7 +3026,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "This is an order of magnitude, not a rule: the breakdown varies with the condition of the building, the level of finish and the floor area. But the lesson is constant. The older an apartment, the larger the hidden share of the budget, and the more it deserves to be dealt with first. In Paris, where most renovation work is on older buildings, this share is rarely negotiable.",
           ],
           image: {
-            src: "/assets/images/cloison-verriere-appartement-haussmannien-apres-travaux-paris.jpg",
+            src: "/assets/images/cloison-verriere-appartement-haussmannien-apres-travaux-paris.webp",
             caption: "The same space once the partitions are closed up: services and substrates have disappeared behind the glazed partition",
           },
         },
@@ -3120,7 +3120,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Si tratta di un ordine di grandezza, non di una regola: la ripartizione varia secondo lo stato dell'edificio, il livello di finitura e la superficie. Ma la lezione è costante. Più un appartamento è antico, più aumenta la parte nascosta del budget, e più merita di essere trattata con priorità. A Parigi, dove si ristruttura soprattutto l'antico, questa parte è raramente negoziabile.",
           ],
           image: {
-            src: "/assets/images/cloison-verriere-appartement-haussmannien-apres-travaux-paris.jpg",
+            src: "/assets/images/cloison-verriere-appartement-haussmannien-apres-travaux-paris.webp",
             caption: "Lo stesso spazio a pareti chiuse: impianti e supporti sono scomparsi dietro la vetrata",
           },
         },
@@ -3255,7 +3255,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "As for filing, it is done online through the City's e-service. It is mandatory for legal entities (co-ownerships, companies) since 7 April 2025; individuals may still file on paper."
           ],
           "image": {
-            "src": "/assets/images/salon-haussmannien-plans-architecte-autorisation-travaux-paris.jpg",
+            "src": "/assets/images/salon-haussmannien-plans-architecte-autorisation-travaux-paris.webp",
             "caption": "Plans, façades and photomontages: the file is prepared before anything is filed",
             "afterParagraph": 0
           }
@@ -3358,7 +3358,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Quanto alla presentazione, avviene online tramite il servizio telematico della Città. È obbligatoria per le persone giuridiche (condomini, società) dal 7 aprile 2025; i privati possono ancora presentare la pratica in formato cartaceo."
           ],
           "image": {
-            "src": "/assets/images/salon-haussmannien-plans-architecte-autorisation-travaux-paris.jpg",
+            "src": "/assets/images/salon-haussmannien-plans-architecte-autorisation-travaux-paris.webp",
             "caption": "Piante, prospetti e fotomontaggi: la pratica si prepara prima di ogni presentazione",
             "afterParagraph": 0
           }
@@ -3651,7 +3651,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Every room is thought through with this logic: a master suite with a dressing room under the slopes, an office with built-in bookcase, a mezzanine living room open to the floor below. Materials follow: light wood, plasters, soft colours, to give coherence to an often irregular volume. We developed this approach in our article on [duplex layout in Paris](/en/journal/amenagement-duplex-paris-exploiter-hauteur)."
           ],
           "image": {
-            "src": "/assets/images/salle-de-bains-sous-rampant-fenetre-de-toit-amenagement-combles-paris.jpg",
+            "src": "/assets/images/salle-de-bains-sous-rampant-fenetre-de-toit-amenagement-combles-paris.webp",
             "caption": "A bathroom under the slope: the pitch becomes an asset, the light comes from the roof",
             "afterParagraph": 1
           }
@@ -3738,7 +3738,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "Ogni stanza si pensa con questa logica: una suite padronale con cabina armadio sotto le falde, uno studio con libreria integrata, un salotto a soppalco aperto sul livello inferiore. I materiali seguono: legno chiaro, intonaci, colori morbidi, per dare coerenza a un volume spesso irregolare. Abbiamo sviluppato questo approccio nel nostro articolo sulla [sistemazione di un duplex a Parigi](/it/journal/amenagement-duplex-paris-exploiter-hauteur)."
           ],
           "image": {
-            "src": "/assets/images/salle-de-bains-sous-rampant-fenetre-de-toit-amenagement-combles-paris.jpg",
+            "src": "/assets/images/salle-de-bains-sous-rampant-fenetre-de-toit-amenagement-combles-paris.webp",
             "caption": "Un bagno sotto la falda: l'inclinazione diventa un pregio, la luce arriva dal tetto",
             "afterParagraph": 1
           }
@@ -3810,7 +3810,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "In an hour on site, an architect cannot verify everything, but can say whether the imagined project is plausible, risky or unrealistic. This is precisely the information a buyer needs to decide."
           ],
           "image": {
-            "src": "/assets/images/visite-architecte-avant-achat-appartement-haussmannien-paris.jpg",
+            "src": "/assets/images/visite-architecte-avant-achat-appartement-haussmannien-paris.webp",
             "caption": "A site visit before buying: reading the structure, the light and the possibilities of the place",
             "afterParagraph": 0
           }
@@ -3911,7 +3911,7 @@ export const JOURNAL_I18N: Record<string, Partial<Record<"en" | "it", ArticleTra
             "In un'ora sul posto non può verificare tutto, ma può dire se il progetto immaginato è plausibile, rischioso o irrealistico. È esattamente l'informazione di cui un acquirente ha bisogno per decidere."
           ],
           "image": {
-            "src": "/assets/images/visite-architecte-avant-achat-appartement-haussmannien-paris.jpg",
+            "src": "/assets/images/visite-architecte-avant-achat-appartement-haussmannien-paris.webp",
             "caption": "Una visita sul posto prima dell'acquisto: leggere la struttura, la luce e le possibilità del luogo",
             "afterParagraph": 0
           }
