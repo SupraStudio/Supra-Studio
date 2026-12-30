@@ -22,7 +22,7 @@ export const ARTICLE_META: Record<string, Partial<Record<Lang, SeoMeta>>> = {
     it: { title: "Progettare una terrazza o un rooftop a Parigi: guida", description: "Come rinverdire e sistemare un rooftop o una terrazza a Parigi: vincoli tecnici, scelta delle piante e arredi su misura." },
   },
   "renovation-appartement-ancien-patrimoine-contemporain": {
-    fr: { title: "Rénovation d'appartement ancien : patrimoine et modernité", description: "Rénover un appartement haussmannien ou ancien à Paris : conserver les moulures, repenser l'agencement, choisir des matériaux nobles." },
+    fr: { title: "Rénovation d'appartement haussmannien ou ancien à Paris", description: "Rénover un appartement haussmannien ou ancien à Paris : conserver les moulures, repenser l'agencement, choisir des matériaux nobles." },
     en: { title: "Renovating a Period Apartment: Heritage and Modernity", description: "How to renovate a Haussmannian or period apartment in Paris: preserving mouldings, a contemporary layout and noble materials." },
     it: { title: "Ristrutturare un appartamento d'epoca: tra storia e design", description: "Come ristrutturare un appartamento haussmanniano o d'epoca a Parigi: cornici da conservare, layout contemporaneo e materiali nobili." },
   },
@@ -87,7 +87,7 @@ export const ARTICLE_META: Record<string, Partial<Record<Lang, SeoMeta>>> = {
     it: { title: "Onorari architetto d'interni a Parigi: come si calcolano", description: "Percentuale sui lavori, forfait, tariffa oraria o al m²: come si costruiscono gli onorari di un architetto d'interni a Parigi." },
   },
   "cout-renovation-appartement-paris-budget-complet": {
-    fr: { title: "Coût d'une rénovation d'appartement à Paris en 2026", description: "Rafraîchissement, rénovation complète ou lourde : le budget réel des travaux d'un appartement à Paris en 2026, poste par poste." },
+    fr: { title: "Prix rénovation appartement Paris 2026 : coût et budget", description: "Prix, coût et devis d'une rénovation d'appartement à Paris en 2026 : rafraîchissement, rénovation complète ou lourde, budget poste par poste." },
     en: { title: "Apartment Renovation Cost in Paris: 2026 Budget", description: "Light refresh, full or heavy renovation: the real cost of renovating an apartment in Paris in 2026, item by item." },
     it: { title: "Costo di ristrutturazione di un appartamento a Parigi 2026", description: "Rinfresco, ristrutturazione completa o pesante: il budget reale dei lavori per un appartamento a Parigi nel 2026, voce per voce." },
   },

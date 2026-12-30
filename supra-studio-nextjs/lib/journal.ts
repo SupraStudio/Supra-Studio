@@ -258,8 +258,8 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
   },
   {
     slug: "renovation-appartement-ancien-patrimoine-contemporain",
-    title: "Rénovation d'un appartement ancien : Réussir l'alliance du patrimoine et du contemporain",
-    metaTitle: "Rénovation d'Appartement Ancien : Allier Patrimoine et Modernité",
+    title: "Rénovation d'un appartement haussmannien ou ancien : réussir l'alliance du patrimoine et du contemporain",
+    metaTitle: "Rénovation d'Appartement Haussmannien ou Ancien : Patrimoine et Modernité",
     excerpt:
       "Comment rénover un appartement haussmannien ou ancien à Paris ? Conservation des moulures, agencement contemporain et matériaux nobles.",
     date: "2026-07-14",
@@ -267,12 +267,13 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     cover: "/assets/images/renovation-appartement-ancien-salon-cheminee-marbre-paris.webp",
     readingTime: "5 min",
     intro:
-      "Parquets Point de Hongrie, moulures sculptées, cheminées en marbre et belles hauteurs sous plafond : le charme de l'ancien demeure une valeur sûre. Comment sublimer cet héritage architectural tout en l'adaptant aux modes de vie contemporains ?",
+      "Parquets Point de Hongrie, moulures sculptées, cheminées en marbre et belles hauteurs sous plafond : le charme de l'ancien demeure une valeur sûre. Comment sublimer cet héritage architectural tout en l'adaptant aux modes de vie contemporains ? Voici notre méthode pour rénover un appartement haussmannien, ou tout appartement ancien à Paris.",
     sections: [
       {
         heading: "Sublimer l'histoire sans la figer",
         paragraphs: [
           "Rénover un appartement haussmannien ou ancien nécessite un équilibre délicat. Il ne s'agit ni de transformer le lieu en musée nostalgique, ni de gommer son histoire par un minimalisme froid. L'enjeu est de faire dialoguer le vocabulaire classique avec des lignes architecturales sur-mesure, épurées et fonctionnelles.",
+          "Pour situer ce type de chantier dans un budget global, notre article sur le [prix d'une rénovation d'appartement à Paris](/journal/cout-renovation-appartement-paris-budget-complet) détaille les postes de travaux, y compris dans le bâti ancien.",
         ],
       },
       {
@@ -1338,8 +1339,8 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
   },
   {
     slug: "cout-renovation-appartement-paris-budget-complet",
-    title: "Coût rénovation appartement Paris : budget complet 2026",
-    metaTitle: "Coût Rénovation Appartement Paris : Budget Complet des Travaux 2026",
+    title: "Prix et coût d'une rénovation d'appartement à Paris : budget complet 2026",
+    metaTitle: "Prix Rénovation Appartement Paris : Coût et Budget des Travaux 2026",
     excerpt:
       "Rafraîchissement, rénovation complète ou rénovation lourde : découvrez le budget réel des travaux de rénovation d'un appartement à Paris en 2026, poste par poste.",
     date: "2026-09-28",
@@ -1347,7 +1348,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     cover: "/assets/images/budget-renovation-appartement-paris-2026-repartition-travaux.webp",
     readingTime: "8 min",
     intro:
-      "Combien coûte réellement la rénovation d'un appartement à Paris ? C'est la première question que se posent presque tous nos futurs clients, bien avant de penser aux matériaux ou au style. Et c'est une question légitime : entre un simple rafraîchissement et une rénovation lourde avec redistribution complète des volumes, l'écart de budget peut aller de un à dix. Cet article ne traite pas des honoraires d'architecte, mais exclusivement du **budget des travaux eux-mêmes** — gros œuvre, second œuvre, finitions, cuisine, salle de bains, électricité, plomberie — pour vous donner une vision réaliste et chiffrée du coût total d'un chantier à Paris en 2026.",
+      "Quel est le prix d'une rénovation d'appartement à Paris, et combien coûte réellement un chantier ? C'est la première question que se posent presque tous nos futurs clients, bien avant de penser aux matériaux ou au style. Et c'est une question légitime : entre un simple rafraîchissement et une rénovation lourde avec redistribution complète des volumes, l'écart de budget peut aller de un à dix. Cet article ne traite pas des honoraires d'architecte, mais exclusivement du **budget des travaux eux-mêmes** — gros œuvre, second œuvre, finitions, cuisine, salle de bains, électricité, plomberie — pour vous donner une vision réaliste et chiffrée du coût total d'un chantier à Paris en 2026.",
     sections: [
       {
         heading: "Les quatre niveaux de rénovation et leur coût au m²",
@@ -1403,6 +1404,14 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
         heading: "Combien de temps dure un chantier, et pourquoi cela compte pour le budget",
         paragraphs: [
           "La durée du chantier a un impact direct sur le coût final, car chaque semaine supplémentaire représente des frais fixes (location d'engins, gardiennage de chantier, coordination). Un rafraîchissement simple se réalise en 2 à 4 semaines. Une rénovation complète avec reprise des réseaux demande généralement 2 à 4 mois. Une rénovation lourde avec modification du plan et démarches d'autorisation peut s'étendre sur 3 à 6 mois de travaux, auxquels s'ajoutent les délais de conception et d'instruction administrative en amont — portant la durée totale du projet, de la décision initiale à la livraison, à 4 à 6 mois en moyenne. Pour savoir dans quel ordre se déroule un projet, voyez [les étapes d'une rénovation d'appartement à Paris](/journal/etapes-renovation-appartement-paris-par-ou-commencer).",
+        ],
+      },
+      {
+        heading: "Comment lire et comparer un devis de rénovation",
+        paragraphs: [
+          "Un devis de rénovation n'est comparable à un autre que s'il porte sur le même périmètre. Avant de regarder le montant total, vérifiez que chaque devis détaille les travaux lot par lot (démolition, électricité, plomberie, menuiseries, revêtements, peinture), avec pour chaque ligne la quantité, l'unité et le prix unitaire. Un devis qui n'indique qu'un forfait global ne permet ni de comparer ni de maîtriser les avenants.",
+          "**Les points à contrôler :** le taux de TVA appliqué et sa justification, la présence de l'assurance décennale de l'entreprise, la durée de validité du devis, l'échéancier de paiement, les délais annoncés et ce qui est explicitement exclu (évacuation des gravats, protection des parties communes, fournitures laissées à votre charge).",
+          "Deux devis très éloignés pour un même projet signalent presque toujours une différence de périmètre ou de qualité de matériaux, rarement une différence d'efficacité. C'est pourquoi nous faisons chiffrer chaque poste sur la base d'un même descriptif, afin que les offres reçues soient réellement comparables.",
         ],
       },
       {

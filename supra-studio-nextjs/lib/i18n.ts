@@ -39,11 +39,11 @@ export const dict = {
     home: {
       heroTitleLines: ["Architecte d'intérieur Paris", "Paysagiste Paris"],
       heroSub:
-        "Rénovation d'appartements, maisons neuves, commerces, hôtels, restaurants, bureaux et jardins, conçus dans une même vision architecturale.",
+        "Architecte d'intérieur à Paris, nous concevons et suivons la rénovation d'appartements, les maisons neuves, les commerces, hôtels, restaurants, bureaux et jardins, dans une même vision architecturale.",
       introQuote:
         "« Nous sommes un studio d'architectes d'intérieurs et de paysage à Paris, Rome et Bordeaux. »",
       introText:
-        "Fondé par un duo franco-italien, Supra Studio est un atelier d'architecture d'intérieur et de paysage basé à Paris, spécialisé dans la rénovation d'appartements, la conception de maisons individuelles et l'aménagement d'espaces extérieurs haut de gamme, entre Paris, Bordeaux et Rome.",
+        "Fondé par un duo franco-italien, Supra Studio est un cabinet d'architecture d'intérieur et de paysage basé à Paris, spécialisé dans la rénovation d'appartements, la conception de maisons individuelles et l'aménagement d'espaces extérieurs haut de gamme, entre Paris, Bordeaux et Rome.",
       stats: [
         { figure: "3 villes, 2 pays, 1 vision", label: "Paris · Bordeaux · Rome" },
         { figure: "+ 15 ans", label: "D'expérience cumulée" },
@@ -74,7 +74,7 @@ export const dict = {
       title: "Deux parcours, une vision de l'Architecture d'Intérieur et du Paysage",
       titleHome: "Un duo, deux parcours :\nL'Alliance de l'Architecture d'Intérieur et de l'Aménagement Extérieur",
       p1: "Supra Studio, c'est la rencontre de deux parcours complémentaires et internationaux. Beatrice, diplômée de La Sapienza à Rome et habilitée HMONP à Paris, a travaillé au sein d'agences d'architecture à Paris. Paul, formé à Bordeaux en architecture d'intérieur et en paysage, a lui aussi travaillé à Paris, au sein d'agences d'architecture et de paysage.",
-      p2: "Ensemble, ils mettent en commun leurs expertises en architecture d'intérieur et en architecture paysagère, guidés par une même exigence de justesse, de créativité et de qualité, de la conception au suivi de chantier.",
+      p2: "Ensemble, ils font de Supra Studio un cabinet d'architecture à Paris qui met en commun leurs expertises en architecture d'intérieur et en architecture paysagère, guidés par une même exigence de justesse, de créativité et de qualité, de la conception au suivi de chantier.",
       partnersLabel: "Nos partenaires",
       partnersTitle: "Artisans & entreprises locales",
       partnersText:
@@ -94,7 +94,7 @@ export const dict = {
       title: "Rénovation Appartement Paris :\nUn Accompagnement Sur-Mesure de la Conception à la Maîtrise d'Œuvre",
       h1Title: "Architecte d'Intérieur à Paris :\nNos Prestations Sur-Mesure",
       intro:
-        "Supra Studio est un studio d'architecture d'intérieur et de paysage à Paris, qui conçoit et suit la rénovation d'appartements et de maisons. Notre équipe réunit des compétences en architecture d'intérieur et en architecture paysagère, enrichies par une formation et une expérience en conception architecturale. Quatre missions complémentaires, mobilisables ensemble ou séparément selon les besoins de votre projet.",
+        "Supra Studio est un cabinet d'architecte d'intérieur à Paris, qui conçoit et suit la rénovation d'appartements et de maisons, avec une compétence complémentaire en paysage. Notre équipe réunit des compétences en architecture d'intérieur et en architecture paysagère, enrichies par une formation et une expérience en conception architecturale. Quatre missions complémentaires, mobilisables ensemble ou séparément selon les besoins de votre projet.",
       steps: [
         {
           num: "01",
