@@ -26,8 +26,8 @@ const PROJECTS = [
     facts: ["120 m²", "Transformation complète", "Mobilier sur mesure"],
     ratio: "16 / 9",
     images: [
-      { src: "/assets/images/maison-kleber-bordeaux-facade-jour.jpg", alt: "Façade sur rue de la Maison Kléber" },
-      { src: "/assets/images/maison-kleber-bordeaux-chambre-bureau.jpg", alt: "Chambre avec bureau ouverte sur la lumière" },
+      { src: "/assets/images/maison-kleber-bordeaux-facade-jour.webp", alt: "Façade sur rue de la Maison Kléber" },
+      { src: "/assets/images/maison-kleber-bordeaux-chambre-bureau.webp", alt: "Chambre avec bureau ouverte sur la lumière" },
     ],
   },
   {
@@ -37,8 +37,8 @@ const PROJECTS = [
     facts: ["205 m²", "Réhabilitation", "Patrimoine préservé"],
     ratio: "16 / 9",
     images: [
-      { src: "/assets/images/brasserie-paris-bar-comptoir.jpg", alt: "Bar et comptoir de la brasserie" },
-      { src: "/assets/images/brasserie-paris-salle-restaurant-renovee.jpg", alt: "Salle de restaurant rénovée" },
+      { src: "/assets/images/brasserie-paris-bar-comptoir.webp", alt: "Bar et comptoir de la brasserie" },
+      { src: "/assets/images/brasserie-paris-salle-restaurant-renovee.webp", alt: "Salle de restaurant rénovée" },
     ],
   },
   {
@@ -48,8 +48,8 @@ const PROJECTS = [
     facts: ["81 m²", "Rénovation complète", "Bibliothèque sur mesure"],
     ratio: "16 / 9",
     images: [
-      { src: "/assets/images/casa-duy-rome-renovation-appartement-salon.jpg", alt: "Séjour de Casa Duy" },
-      { src: "/assets/images/casa-duy-rome-bibliotheque-sur-mesure.jpg", alt: "Bibliothèque sur mesure" },
+      { src: "/assets/images/casa-duy-rome-renovation-appartement-salon.webp", alt: "Séjour de Casa Duy" },
+      { src: "/assets/images/casa-duy-rome-bibliotheque-sur-mesure.webp", alt: "Bibliothèque sur mesure" },
     ],
   },
 ];
@@ -141,7 +141,7 @@ export default function VotreProjetPage() {
           <div className="lp-hero-stage">
             <div className="lp-hero-media">
               <img
-                src="/assets/images/architecte-interieur-paris-salon-renove.jpg"
+                src="/assets/images/architecte-interieur-paris-salon-renove.webp"
                 alt="Salon d'un appartement parisien rénové"
                 fetchPriority="high"
               />
@@ -243,7 +243,7 @@ export default function VotreProjetPage() {
           <div className="lp-wrap lp-duo-inner">
             <div className="lp-duo-img">
               <img
-                src="/assets/images/paul-beatrice-fondateurs-supra-studio.jpg"
+                src="/assets/images/paul-beatrice-fondateurs-supra-studio.webp"
                 alt="Paul Cohen et Beatrice Congiu, fondateurs de Supra Studio"
                 loading="lazy"
               />
