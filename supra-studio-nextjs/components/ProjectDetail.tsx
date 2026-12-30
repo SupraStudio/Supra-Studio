@@ -8,6 +8,8 @@ import { PROJECTS } from "@/lib/projects";
 import { localizeProject } from "@/lib/projects.i18n";
 import { getDict, localizedHref, type Lang } from "@/lib/i18n";
 import { imgAlt } from "@/lib/alt";
+import { getArticleBySlug } from "@/lib/journal";
+import { localizeArticle } from "@/lib/journal.i18n";
 import { projectLd, breadcrumbLd, jsonLdScript } from "@/lib/schema";
 
 // Titre « Thème : sous-titre » → libellé discret + titre principal
@@ -50,6 +52,16 @@ export default function ProjectDetail({ slug, lang }: { slug: string; lang: Lang
   if (!raw) notFound();
   const project = localizeProject(raw, lang);
   const t = getDict(lang);
+
+  const readMore: Record<Lang, { label: string; cta: string }> = {
+    fr: { label: "À lire aussi", cta: "Un projet similaire ? Découvrez nos services" },
+    en: { label: "Related reading", cta: "Planning a similar project? Discover our services" },
+    it: { label: "Da leggere anche", cta: "Un progetto simile? Scopri i nostri servizi" },
+  };
+  const relatedArticles = (project.relatedArticles || [])
+    .map((slug) => getArticleBySlug(slug))
+    .filter((a): a is NonNullable<typeof a> => Boolean(a))
+    .map((a) => localizeArticle(a, lang));
 
   const others = PROJECTS.filter((p) => !p.wip && p.slug !== project.slug).map((p) =>
     localizeProject(p, lang)
@@ -295,6 +307,36 @@ export default function ProjectDetail({ slug, lang }: { slug: string; lang: Lang
             )}
           </div>
         </section>
+
+        {relatedArticles.length > 0 && (
+          <section className="pd-more">
+            <div className="wrap">
+              <div className="section-label reveal">
+                <span>{readMore[lang].label}</span>
+              </div>
+              <div className="journal-grid journal-grid-compact reveal">
+                {relatedArticles.slice(0, 2).map((a) => (
+                  <a className="journal-card" href={localizedHref(`/journal/${a.slug}`, lang)} key={a.slug}>
+                    <div className="journal-card-media">
+                      <img src={a.cover} alt={a.title} loading="lazy" />
+                    </div>
+                    <div className="journal-card-body">
+                      <p className="journal-meta">
+                        <span className="journal-category">{a.category}</span>
+                      </p>
+                      <h3 className="journal-card-title">{a.title}</h3>
+                    </div>
+                  </a>
+                ))}
+              </div>
+              <p className="reveal" style={{ marginTop: "2rem" }}>
+                <a href={localizedHref("/services", lang)} className="link-arrow">
+                  {readMore[lang].cta}
+                </a>
+              </p>
+            </div>
+          </section>
+        )}
 
         {others.length > 0 && (
           <section className="pd-more">

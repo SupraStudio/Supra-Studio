@@ -18,6 +18,8 @@ export type Project = {
   locationImage?: string;
   identityTable?: { label: string; value: string }[];
   keywords?: string[];
+  // Articles du Journal à proposer en bas de la page projet (maillage interne), par slug
+  relatedArticles?: string[];
   // Métadonnées SEO personnalisées de la page projet (sinon : valeurs générées automatiquement)
   metaTitle?: string;
   metaDescription?: string;
@@ -26,6 +28,7 @@ export type Project = {
 export const PROJECTS: Project[] = [
   {
     slug: "studio-paris-12e",
+    relatedArticles: ["amenagement-studio-paris-optimiser-30m2", "optimiser-espace-appartement-paris-sans-abattre-cloison", "etapes-renovation-appartement-paris-par-ou-commencer"],
     img: "/assets/images/studio-paris-12e-cuisine-semi-ouverte-alcove.webp",
     images: ["/assets/images/studio-paris-12e-cuisine-semi-ouverte-alcove.webp"],
     cat: "Architecture d'intérieur",
@@ -103,6 +106,7 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "giardino-de-ninno",
+    relatedArticles: ["continuite-visuelle-interieur-jardin-architecture-in-out", "comment-vegetaliser-terrasse-rooftop-urbain-paris", "plu-bioclimatique-paris-paysagiste"],
     img: "/assets/images/jardin-piscine-villa-sabaudia-italie.webp",
     images: ["/assets/images/jardin-piscine-villa-sabaudia-italie.webp"],
     cat: "Paysage",
@@ -183,6 +187,7 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "maison-kleber",
+    relatedArticles: ["renovation-globale-appartement-maison-architecture-interieur", "vision-architecturale-volumes-lumiere-matiere", "materiaux-biosources-architecture-durable-interieur-paysage"],
     img: "/assets/images/maison-kleber-bordeaux-salon-escalier.webp",
     images: [
       "/assets/images/maison-kleber-bordeaux-salon-escalier.webp",
@@ -269,6 +274,7 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "casa-duy",
+    relatedArticles: ["renovation-appartement-ancien-patrimoine-contemporain", "cuisine-ouverte-haut-de-gamme-agencement-sur-mesure", "renovation-globale-appartement-maison-architecture-interieur"],
     img: "/assets/images/casa-duy-rome-renovation-appartement-salon.webp",
     images: ["/assets/images/casa-duy-rome-renovation-appartement-salon.webp"],
     cat: "Architecture d'intérieur",
@@ -337,6 +343,7 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "brasserie",
+    relatedArticles: ["renovation-appartement-ancien-patrimoine-contemporain", "vision-architecturale-volumes-lumiere-matiere", "materiaux-biosources-architecture-durable-interieur-paysage"],
     img: "/assets/images/brasserie-paris-salle-restaurant-renovee.webp",
     images: [
       "/assets/images/brasserie-paris-salle-restaurant-renovee.webp",
