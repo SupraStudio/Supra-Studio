@@ -13,7 +13,7 @@ const FRENCH_SPEAKING_COUNTRIES = new Set([
 ]);
 
 const BOT_PATTERN =
-  /bot|crawl|spider|slurp|bingpreview|facebookexternalhit|whatsapp|telegrambot|discordbot|semrush|ahrefs|mj12bot|pingdom|uptimerobot|google|apis-google/i;
+  /bot|crawl|spider|slurp|bingpreview|facebookexternalhit|whatsapp|telegrambot|discordbot|semrush|ahrefs|mj12bot|pingdom|uptimerobot|google|apis-google|claude|anthropic|chatgpt|openai|perplexity|gemini|cohere|mistral|duckassist|applebot|youbot|petalbot|bytespider|ccbot/i;
 
 function isStaticOrExcludedPath(pathname: string) {
   return (
