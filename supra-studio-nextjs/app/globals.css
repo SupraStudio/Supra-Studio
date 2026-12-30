@@ -2155,6 +2155,28 @@ button { font-family: inherit; cursor: pointer; }
 }
 .ja-main p.ja-note em { font-style: normal; }
 
+/* Réponse courte « En bref » sous le chapô */
+.ja-main .ja-brief {
+  margin: clamp(20px, 2.4vw, 32px) 0 0;
+  padding: 18px 22px 20px;
+  border-left: 2px solid var(--bleu);
+  background: rgba(255, 255, 255, .55);
+}
+.ja-main .ja-brief-label {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--bleu);
+}
+.ja-main .ja-brief-text {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--charbon);
+}
+
 /* FAQ en accordéon */
 .ja-faq { border-top: 1px solid var(--bleu-line); }
 .ja-faq-item { border-bottom: 1px solid var(--bleu-line); }

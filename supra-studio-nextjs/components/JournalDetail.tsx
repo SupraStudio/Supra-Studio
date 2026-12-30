@@ -1,3 +1,4 @@
+import { QUICK_ANSWERS, QUICK_LABEL } from "@/lib/quick-answers";
 import { planClass } from "@/lib/plan";
 import { notFound } from "next/navigation";
 import { Fragment, type ReactNode } from "react";
@@ -209,6 +210,13 @@ export default function JournalDetail({ slug, lang }: { slug: string; lang: Lang
 
               <article className="ja-main">
                 {article.intro && <p className="ja-lead">{renderRichText(article.intro)}</p>}
+
+                {QUICK_ANSWERS[article.slug]?.[lang] && (
+                  <aside className="ja-brief" aria-label={QUICK_LABEL[lang]}>
+                    <p className="ja-brief-label">{QUICK_LABEL[lang]}</p>
+                    <p className="ja-brief-text">{renderRichText(QUICK_ANSWERS[article.slug][lang] as string)}</p>
+                  </aside>
+                )}
 
                 {article.sections ? (
                   article.sections.map((section, i) => (
